@@ -1,6 +1,16 @@
 {
- "built": "2026-11-14",
+ "built": "2026-11-18",
  "items": [
+  {
+   "id": "2026-11-17",
+   "date": "2026-11-17",
+   "title": "Nov 17, 2026: the county legislature took up 50 resolutions",
+   "summary": "On the agenda; the votes are read from the minutes once the county posts them.",
+   "kind": "meeting",
+   "url": "decisions.html#m-2026-11-17",
+   "n": 50,
+   "feed": "decisions"
+  },
   {
    "id": "meeting-2026-10-20",
    "date": "2026-10-20",
@@ -447,16 +457,6 @@
     "Warrant report 9.16.25.pdf"
    ],
    "feed": "warrants"
-  },
-  {
-   "id": "2025-09-16",
-   "date": "2025-09-16",
-   "title": "Sept 16, 2025: the county legislature took up 60 resolutions",
-   "summary": "59 adopted, 1 with no vote recorded; no votes against.",
-   "kind": "meeting",
-   "url": "decisions.html#m-2025-09-16",
-   "n": 60,
-   "feed": "decisions"
   }
  ]
 }

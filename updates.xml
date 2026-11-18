@@ -3,9 +3,16 @@
 <title>Public Ledger updates</title>
 <link href="https://jcurry44.github.io/public-ledger/updates.xml" rel="self"/>
 <link href="https://jcurry44.github.io/public-ledger/"/>
-<updated>2026-11-15T03:41:22Z</updated>
+<updated>2026-11-18T15:45:21Z</updated>
 <id>https://jcurry44.github.io/public-ledger/</id>
 <author><name>Public Ledger</name></author>
+<entry>
+<title>Nov 17, 2026: the county legislature took up 50 resolutions</title>
+<link href="https://jcurry44.github.io/public-ledger/decisions.html#m-2026-11-17"/>
+<id>https://jcurry44.github.io/public-ledger/decisions.html#m-2026-11-17</id>
+<updated>2026-11-17T12:00:00Z</updated>
+<summary>On the agenda; the votes are read from the minutes once the county posts them.</summary>
+</entry>
 <entry>
 <title>Oct 20, 2026: the council approved $1,641,618 in two warrants</title>
 <link href="https://jcurry44.github.io/public-ledger/briefs/warrant-report-10-20-26b.html"/>
@@ -278,12 +285,5 @@
 <id>https://jcurry44.github.io/public-ledger/briefs/warrant-report-9-16-25.html</id>
 <updated>2025-09-16T12:00:00Z</updated>
 <summary>284 claims, tied to the city's printed totals to the cent.</summary>
-</entry>
-<entry>
-<title>Sept 16, 2025: the county legislature took up 60 resolutions</title>
-<link href="https://jcurry44.github.io/public-ledger/decisions.html#m-2025-09-16"/>
-<id>https://jcurry44.github.io/public-ledger/decisions.html#m-2025-09-16</id>
-<updated>2025-09-16T12:00:00Z</updated>
-<summary>59 adopted, 1 with no vote recorded; no votes against.</summary>
 </entry>
 </feed>

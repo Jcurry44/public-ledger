@@ -1,6 +1,6 @@
 {
- "built": "2026-11-14",
- "builtLabel": "11/14/2026",
+ "built": "2026-11-18",
+ "builtLabel": "11/18/2026",
  "site": "https://jcurry44.github.io/public-ledger",
  "pageFeed": {
   "index": "warrants",
@@ -607,19 +607,28 @@
      "exact": true
     }
    ],
-   "grammar": "Through Oct 20, 2026 \u00b7 built Nov 14, 2026"
+   "grammar": "Through Oct 20, 2026 \u00b7 built Nov 18, 2026"
   },
   "decisions": {
    "id": "decisions",
    "label": "County resolutions",
-   "through": "2026-10-20",
-   "throughLabel": "10/20/2026",
-   "count": 6099,
+   "through": "2026-11-17",
+   "throughLabel": "11/17/2026",
+   "count": 6149,
    "cadence": "Legislature meetings",
    "next": null,
    "nextLabel": null,
    "unread": [],
    "items": [
+    {
+     "id": "2026-11-17",
+     "date": "2026-11-17",
+     "title": "Nov 17, 2026: the county legislature took up 50 resolutions",
+     "summary": "On the agenda; the votes are read from the minutes once the county posts them.",
+     "kind": "meeting",
+     "url": "decisions.html#m-2026-11-17",
+     "n": 50
+    },
     {
      "id": "2026-10-20",
      "date": "2026-10-20",
@@ -970,18 +979,9 @@
      "kind": "meeting",
      "url": "decisions.html#m-2024-01-23",
      "n": 58
-    },
-    {
-     "id": "2024-01-02",
-     "date": "2024-01-02",
-     "title": "Jan 2, 2024: the county legislature took up 1 resolution",
-     "summary": "1 adopted; no votes against.",
-     "kind": "meeting",
-     "url": "decisions.html#m-2024-01-02",
-     "n": 1
     }
    ],
-   "grammar": "Through Oct 20, 2026 \u00b7 built Nov 14, 2026"
+   "grammar": "Through Nov 17, 2026 \u00b7 built Nov 18, 2026"
   },
   "osc": {
    "id": "osc",
@@ -1079,7 +1079,7 @@
      "url": "county.html#y=2013"
     }
    ],
-   "grammar": "Through 2024 \u00b7 built Nov 14, 2026"
+   "grammar": "Through 2024 \u00b7 built Nov 18, 2026"
   }
  }
 }
