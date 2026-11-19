@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built": "2026-11-18",
-  "registerThrough": "10/20/2026",
-  "registerWarrants": 52,
-  "registerLines": 12637,
+  "built": "2026-11-19",
+  "registerThrough": "11/17/2026",
+  "registerWarrants": 54,
+  "registerLines": 13360,
   "phrase": "bills approved so far, as a share of the budget",
   "chargeYearRule": "A register line counts toward the year its purchase-order number names (V5-... and 25-... are 2025). Proven on every warrant whose title names a charge year; lines whose PO carries no year keep the warrant's titled year, else its meeting year.",
   "chargeYearProof": [
@@ -145,32 +145,32 @@
    },
    "2026": {
     "TOTAL": {
-     "lines": 5933,
-     "dollars": 22372005.53,
-     "linesJoined": 5500,
-     "dollarsJoined": 11645510.61,
-     "shareLines": 0.927,
-     "shareDollars": 0.5205
+     "lines": 6656,
+     "dollars": 25320816.74,
+     "linesJoined": 6169,
+     "dollarsJoined": 12825327.86,
+     "shareLines": 0.9268,
+     "shareDollars": 0.5065
     },
     "capital project funds": {
-     "lines": 256,
-     "dollars": 10513319.64,
+     "lines": 292,
+     "dollars": 12224401.74,
      "linesJoined": 0,
      "dollarsJoined": 0.0,
      "shareLines": 0.0,
      "shareDollars": 0.0
     },
     "operating (001 General, 002 Water, 004 Sewer)": {
-     "lines": 5515,
-     "dollars": 11648438.78,
-     "linesJoined": 5500,
-     "dollarsJoined": 11645510.61,
-     "shareLines": 0.9973,
-     "shareDollars": 0.9997
+     "lines": 6184,
+     "dollars": 12828256.03,
+     "linesJoined": 6169,
+     "dollarsJoined": 12825327.86,
+     "shareLines": 0.9976,
+     "shareDollars": 0.9998
     },
     "other funds (007)": {
-     "lines": 162,
-     "dollars": 210247.11,
+     "lines": 180,
+     "dollars": 268158.97,
      "linesJoined": 0,
      "dollarsJoined": 0.0,
      "shareLines": 0.0,
@@ -179,32 +179,32 @@
    },
    "all register lines": {
     "TOTAL": {
-     "lines": 12637,
-     "dollars": 42816301.15,
-     "linesJoined": 11843,
-     "dollarsJoined": 23686077.53,
-     "shareLines": 0.9372,
-     "shareDollars": 0.5532
+     "lines": 13360,
+     "dollars": 45765112.36,
+     "linesJoined": 12512,
+     "dollarsJoined": 24865894.78,
+     "shareLines": 0.9365,
+     "shareDollars": 0.5433
     },
     "capital project funds": {
-     "lines": 473,
-     "dollars": 18740753.39,
+     "lines": 509,
+     "dollars": 20451835.49,
      "linesJoined": 0,
      "dollarsJoined": 0.0,
      "shareLines": 0.0,
      "shareDollars": 0.0
     },
     "operating (001 General, 002 Water, 004 Sewer)": {
-     "lines": 11889,
-     "dollars": 23694230.2,
-     "linesJoined": 11843,
-     "dollarsJoined": 23686077.53,
-     "shareLines": 0.9961,
+     "lines": 12558,
+     "dollars": 24874047.45,
+     "linesJoined": 12512,
+     "dollarsJoined": 24865894.78,
+     "shareLines": 0.9963,
      "shareDollars": 0.9997
     },
     "other funds (007)": {
-     "lines": 275,
-     "dollars": 381317.56,
+     "lines": 293,
+     "dollars": 439229.42,
      "linesJoined": 0,
      "dollarsJoined": 0.0,
      "shareLines": 0.0,
@@ -4007,14 +4007,14 @@
   "year2026SoFarVendorPaidFamilies": {
    "accounts": 153,
    "budget2026": 10390978,
-   "bills2026": 9028253.18,
-   "share": 0.8689,
+   "bills2026": 10052524.93,
+   "share": 0.9674,
    "accountShareQuantiles": {
-    "p10": 0.0541,
-    "p25": 0.3994,
-    "p50": 0.701,
-    "p75": 0.9586,
-    "p90": 1.2561
+    "p10": 0.0559,
+    "p25": 0.4695,
+    "p50": 0.7695,
+    "p75": 1.0306,
+    "p90": 1.3487
    },
    "accountShareBands": [
     {
@@ -4023,31 +4023,31 @@
     },
     {
      "band": "under 25%",
-     "accounts": 20
+     "accounts": 16
     },
     {
      "band": "25-50%",
-     "accounts": 17
+     "accounts": 16
     },
     {
      "band": "50-75%",
-     "accounts": 39
+     "accounts": 30
     },
     {
      "band": "75-90%",
-     "accounts": 16
-    },
-    {
-     "band": "90-100%",
-     "accounts": 13
-    },
-    {
-     "band": "100-125%",
      "accounts": 20
     },
     {
+     "band": "90-100%",
+     "accounts": 15
+    },
+    {
+     "band": "100-125%",
+     "accounts": 23
+    },
+    {
      "band": "125% or more",
-     "accounts": 16
+     "accounts": 21
     }
    ],
    "byDepartment": [
@@ -4055,43 +4055,43 @@
      "dept": "001-5110 MAINTENANCE OF STREETS",
      "accounts": 7,
      "budget2026": 1542900,
-     "bills2026": 1501404.13,
-     "share": 0.9731
+     "bills2026": 1730146.78,
+     "share": 1.1214
     },
     {
      "dept": "004-8130 SEWAGE TREATMENT",
      "accounts": 11,
      "budget2026": 1279144,
-     "bills2026": 1614814.85,
-     "share": 1.2624
+     "bills2026": 1751013.28,
+     "share": 1.3689
     },
     {
      "dept": "001-8160 GARBAGE AND REFUSE",
      "accounts": 3,
      "budget2026": 920567,
-     "bills2026": 543827.13,
-     "share": 0.5908
+     "bills2026": 577981.72,
+     "share": 0.6279
     },
     {
      "dept": "001-3410 FIRE PROTECTION",
      "accounts": 14,
      "budget2026": 870223,
-     "bills2026": 485012.57,
-     "share": 0.5573
+     "bills2026": 578812.6,
+     "share": 0.6651
     },
     {
      "dept": "001-5182 STREET LIGHTING",
      "accounts": 1,
      "budget2026": 725000,
-     "bills2026": 651431.27,
-     "share": 0.8985
+     "bills2026": 821035.19,
+     "share": 1.1325
     },
     {
      "dept": "001-3120 POLICE",
      "accounts": 10,
      "budget2026": 636213,
-     "bills2026": 474858.41,
-     "share": 0.7464
+     "bills2026": 511825.62,
+     "share": 0.8045
     },
     {
      "dept": "001-1910 UNALLOCATED INSURANCE",
@@ -4104,15 +4104,15 @@
      "dept": "001-7250 GOLF COURSE",
      "accounts": 5,
      "budget2026": 365750,
-     "bills2026": 319626.03,
-     "share": 0.8739
+     "bills2026": 331216.26,
+     "share": 0.9056
     },
     {
      "dept": "002-8340 WATER DISTRIBUTION",
      "accounts": 7,
      "budget2026": 362581,
-     "bills2026": 436424.44,
-     "share": 1.2037
+     "bills2026": 531934.12,
+     "share": 1.4671
     },
     {
      "dept": "001-5142 SNOW REMOVAL",
@@ -4125,50 +4125,50 @@
      "dept": "004-8120 SANITARY SEWERS",
      "accounts": 4,
      "budget2026": 270000,
-     "bills2026": 204170.96,
-     "share": 0.7562
+     "bills2026": 226741.26,
+     "share": 0.8398
     },
     {
      "dept": "001-7110 PARKS",
      "accounts": 7,
      "budget2026": 258560,
-     "bills2026": 155148.23,
-     "share": 0.6
+     "bills2026": 191928.28,
+     "share": 0.7423
     },
     {
      "dept": "002-8320 WATER SUPPLY AND PUMPING",
      "accounts": 3,
      "budget2026": 243000,
-     "bills2026": 330638.13,
-     "share": 1.3607
+     "bills2026": 359014.4,
+     "share": 1.4774
     },
     {
      "dept": "001-3310 TRAFFIC CONTROL",
      "accounts": 2,
      "budget2026": 220000,
-     "bills2026": 218672.83,
-     "share": 0.994
+     "bills2026": 232548.22,
+     "share": 1.057
     },
     {
      "dept": "002-8330 WATER PURIFICATION",
      "accounts": 4,
      "budget2026": 183000,
-     "bills2026": 158681.38,
-     "share": 0.8671
+     "bills2026": 190864.48,
+     "share": 1.043
     },
     {
      "dept": "001-1930 JUDGEMENTS AND CLAIMS",
      "accounts": 1,
      "budget2026": 175000,
-     "bills2026": 213699.95,
-     "share": 1.2211
+     "bills2026": 239844.18,
+     "share": 1.3705
     },
     {
      "dept": "001-1620 BUILDINGS",
      "accounts": 5,
      "budget2026": 158400,
-     "bills2026": 140896.79,
-     "share": 0.8895
+     "bills2026": 159926.86,
+     "share": 1.0096
     },
     {
      "dept": "001-5410 SIDEWALKS",
@@ -4181,22 +4181,22 @@
      "dept": "001-1315 ACCOUNTING",
      "accounts": 6,
      "budget2026": 134000,
-     "bills2026": 60903.04,
-     "share": 0.4545
+     "bills2026": 60984.8,
+     "share": 0.4551
     },
     {
      "dept": "001-1680 CENTRAL DATA PROCESSING",
      "accounts": 4,
      "budget2026": 108688,
-     "bills2026": 82787.34,
-     "share": 0.7617
+     "bills2026": 96087.94,
+     "share": 0.8841
     },
     {
      "dept": "001-1490 PUBLIC WORKS ADMINISTRATION",
      "accounts": 3,
      "budget2026": 95000,
-     "bills2026": 48032.49,
-     "share": 0.5056
+     "bills2026": 53490.39,
+     "share": 0.5631
     },
     {
      "dept": "001-8091 GRATWICK RIVERSIDE PARK",
@@ -4209,15 +4209,15 @@
      "dept": "001-3620 SAFETY INSPECTION",
      "accounts": 2,
      "budget2026": 76000,
-     "bills2026": 39860.45,
-     "share": 0.5245
+     "bills2026": 44587.42,
+     "share": 0.5867
     },
     {
      "dept": "001-7310 YOUTH PROGRAMS",
      "accounts": 2,
      "budget2026": 63500,
-     "bills2026": 40580.62,
-     "share": 0.6391
+     "bills2026": 42574.42,
+     "share": 0.6705
     },
     {
      "dept": "001-8020 COMMUNITY DEVELOPMENT",
@@ -4237,22 +4237,22 @@
      "dept": "002-8310 WATER ADMINISTRATION",
      "accounts": 1,
      "budget2026": 60000,
-     "bills2026": 63790.28,
-     "share": 1.0632
+     "bills2026": 63915.26,
+     "share": 1.0653
     },
     {
      "dept": "001-1440 ENGINEER",
      "accounts": 3,
      "budget2026": 53700,
-     "bills2026": 14959.46,
-     "share": 0.2786
+     "bills2026": 15867.35,
+     "share": 0.2955
     },
     {
      "dept": "001-6772 PROGRAMS FOR AGING",
      "accounts": 4,
      "budget2026": 40400,
-     "bills2026": 41552.34,
-     "share": 1.0285
+     "bills2026": 43677.45,
+     "share": 1.0811
     },
     {
      "dept": "001-1670 CENTRAL PRINTING AND MAILING",
@@ -4265,36 +4265,36 @@
      "dept": "001-7140 PLAYGROUNDS AND REC CENTERS",
      "accounts": 2,
      "budget2026": 36650,
-     "bills2026": 26138.39,
-     "share": 0.7132
+     "bills2026": 26784.21,
+     "share": 0.7308
     },
     {
      "dept": "001-1650 CENTRAL COMMUNICATION SYSTEM",
      "accounts": 1,
      "budget2026": 36000,
-     "bills2026": 26530.08,
-     "share": 0.7369
+     "bills2026": 29541.16,
+     "share": 0.8206
     },
     {
      "dept": "001-1355 ASSESSMENT",
      "accounts": 2,
      "budget2026": 29020,
-     "bills2026": 9304.83,
-     "share": 0.3206
+     "bills2026": 9516.59,
+     "share": 0.3279
     },
     {
      "dept": "001-3640 EMERGENCY MANAGEMENT",
      "accounts": 4,
      "budget2026": 26500,
-     "bills2026": 2363.4,
-     "share": 0.0892
+     "bills2026": 3663.4,
+     "share": 0.1382
     },
     {
      "dept": "001-1410 CITY CLERK",
      "accounts": 1,
      "budget2026": 25000,
-     "bills2026": 26414.64,
-     "share": 1.0566
+     "bills2026": 28719.56,
+     "share": 1.1488
     },
     {
      "dept": "001-1325 TREASURER",
@@ -4307,15 +4307,15 @@
      "dept": "001-1420 LAW",
      "accounts": 3,
      "budget2026": 21100,
-     "bills2026": 2845.7,
-     "share": 0.1349
+     "bills2026": 2892.31,
+     "share": 0.1371
     },
     {
      "dept": "001-1210 MAYOR",
      "accounts": 4,
      "budget2026": 18500,
-     "bills2026": 17859.66,
-     "share": 0.9654
+     "bills2026": 18440.33,
+     "share": 0.9968
     },
     {
      "dept": "001-8666 CLEARANCE, DEMOLITION, AND REHAB",
@@ -4328,8 +4328,8 @@
      "dept": "001-7989 GATEWAY HARBOR",
      "accounts": 1,
      "budget2026": 13740,
-     "bills2026": 9402.84,
-     "share": 0.6843
+     "bills2026": 9857.89,
+     "share": 0.7175
     },
     {
      "dept": "001-8090 ENVIRONMENTAL CONTROL",
@@ -4342,8 +4342,8 @@
      "dept": "001-7020 PARKS AND REC ADMINISTRATION",
      "accounts": 1,
      "budget2026": 12400,
-     "bills2026": 8803.56,
-     "share": 0.71
+     "bills2026": 8942.98,
+     "share": 0.7212
     },
     {
      "dept": "001-1430 HUMAN RESOURCES - ADMINISTRATION",
@@ -4363,22 +4363,22 @@
      "dept": "001-3510 CONTROL OF ANIMALS",
      "accounts": 1,
      "budget2026": 7200,
-     "bills2026": 5400.0,
-     "share": 0.75
+     "bills2026": 6000.0,
+     "share": 0.8333
     },
     {
      "dept": "001-7010 COUNCIL ON THE ARTS",
      "accounts": 1,
      "budget2026": 5500,
-     "bills2026": 6578.44,
-     "share": 1.1961
+     "bills2026": 6903.38,
+     "share": 1.2552
     },
     {
      "dept": "001-7180 SWIMMING POOLS",
      "accounts": 4,
      "budget2026": 5300,
-     "bills2026": 5028.54,
-     "share": 0.9488
+     "bills2026": 5434.86,
+     "share": 1.0254
     },
     {
      "dept": "001-1950 TAXES ON CITY PROPERTY",
@@ -4416,7 +4416,7 @@
      "share": 0.52
     }
    ],
-   "registerThrough": "10/20/2026"
+   "registerThrough": "11/17/2026"
   }
  },
  "top15Share2026": [
@@ -4444,9 +4444,9 @@
    "name": "FIRE HYDRANTS/SUPPLIES",
    "budget": 45000,
    "proposed2026": 45000,
-   "bills": 129076.45,
-   "claims": 25,
-   "share": 2.8684,
+   "bills": 131907.77,
+   "claims": 27,
+   "share": 2.9313,
    "onWarrants": true,
    "pages": {
     "msg2026": 17,
@@ -4470,6 +4470,38 @@
    }
   },
   {
+   "key": "001-7180-0460",
+   "type": "Expenses",
+   "dept": "SWIMMING POOLS",
+   "name": "UTILITIES",
+   "budget": 1000,
+   "proposed2026": 1000,
+   "bills": 1913.5,
+   "claims": 12,
+   "share": 1.9135,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 16,
+    "sum2027": 37
+   }
+  },
+  {
+   "key": "002-8340-0480",
+   "type": "Expenses",
+   "dept": "WATER DISTRIBUTION",
+   "name": "OPERATIONS",
+   "budget": 190000,
+   "proposed2026": 190000,
+   "bills": 326625.46,
+   "claims": 150,
+   "share": 1.7191,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 17,
+    "sum2027": 42
+   }
+  },
+  {
    "key": "001-1680-0482",
    "type": "Expenses",
    "dept": "CENTRAL DATA PROCESS",
@@ -4487,19 +4519,68 @@
    }
   },
   {
-   "key": "001-7180-0460",
+   "key": "004-8130-0480",
    "type": "Expenses",
-   "dept": "SWIMMING POOLS",
-   "name": "UTILITIES",
-   "budget": 1000,
-   "proposed2026": 1000,
-   "bills": 1507.18,
-   "claims": 11,
-   "share": 1.5072,
+   "dept": "SEWAGE TREATMENT",
+   "name": "OPERATIONS",
+   "budget": 630000,
+   "proposed2026": 630000,
+   "bills": 973754.91,
+   "claims": 263,
+   "share": 1.5456,
    "onWarrants": true,
    "pages": {
-    "msg2026": 16,
-    "sum2027": 37
+    "msg2026": 18,
+    "sum2027": 45
+   }
+  },
+  {
+   "key": "004-8130-0460",
+   "type": "Expenses",
+   "dept": "SEWAGE TREATMENT",
+   "name": "UTILITIES",
+   "budget": 400000,
+   "proposed2026": 400000,
+   "bills": 618059.65,
+   "claims": 36,
+   "share": 1.5451,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 18,
+    "sum2027": 45
+   }
+  },
+  {
+   "key": "004-8120-0460",
+   "type": "Expenses",
+   "dept": "SANITARY SEWERS",
+   "name": "UTILITIES",
+   "budget": 70000,
+   "proposed2026": 70000,
+   "bills": 107628.93,
+   "claims": 92,
+   "share": 1.5376,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 18,
+    "sum2027": 44
+   }
+  },
+  {
+   "key": "002-8320-0460",
+   "type": "Expenses",
+   "dept": "WATER SUPPLY AND PUM",
+   "deptText": "WATER SUPPLY AND PUMPING",
+   "name": "UTILITIES",
+   "budget": 215000,
+   "proposed2026": 215000,
+   "bills": 321737.3,
+   "claims": 26,
+   "share": 1.4965,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 17,
+    "sum2027": 41
    }
   },
   {
@@ -4510,29 +4591,13 @@
    "name": "REPAIRS & MAINTENANCE",
    "budget": 20000,
    "proposed2026": 20000,
-   "bills": 29137.49,
-   "claims": 34,
-   "share": 1.4569,
+   "bills": 29254.44,
+   "claims": 35,
+   "share": 1.4627,
    "onWarrants": true,
    "pages": {
     "msg2026": 17,
     "sum2027": 41
-   }
-  },
-  {
-   "key": "004-8130-0460",
-   "type": "Expenses",
-   "dept": "SEWAGE TREATMENT",
-   "name": "UTILITIES",
-   "budget": 400000,
-   "proposed2026": 400000,
-   "bills": 574911.04,
-   "claims": 33,
-   "share": 1.4373,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 18,
-    "sum2027": 45
    }
   },
   {
@@ -4552,87 +4617,6 @@
    }
   },
   {
-   "key": "004-8130-0480",
-   "type": "Expenses",
-   "dept": "SEWAGE TREATMENT",
-   "name": "OPERATIONS",
-   "budget": 630000,
-   "proposed2026": 630000,
-   "bills": 890233.61,
-   "claims": 241,
-   "share": 1.4131,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 18,
-    "sum2027": 45
-   }
-  },
-  {
-   "key": "004-8120-0460",
-   "type": "Expenses",
-   "dept": "SANITARY SEWERS",
-   "name": "UTILITIES",
-   "budget": 70000,
-   "proposed2026": 70000,
-   "bills": 96058.69,
-   "claims": 77,
-   "share": 1.3723,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 18,
-    "sum2027": 44
-   }
-  },
-  {
-   "key": "002-8320-0460",
-   "type": "Expenses",
-   "dept": "WATER SUPPLY AND PUM",
-   "deptText": "WATER SUPPLY AND PUMPING",
-   "name": "UTILITIES",
-   "budget": 215000,
-   "proposed2026": 215000,
-   "bills": 293477.98,
-   "claims": 23,
-   "share": 1.365,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 17,
-    "sum2027": 41
-   }
-  },
-  {
-   "key": "001-5410-0420",
-   "type": "Expenses",
-   "dept": "SIDEWALKS",
-   "name": "REPAIRS & MAINTENANCE",
-   "budget": 156200,
-   "proposed2026": 156200,
-   "bills": 210285.66,
-   "claims": 7,
-   "share": 1.3463,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 16,
-    "sum2027": 36
-   }
-  },
-  {
-   "key": "001-7180-0480",
-   "type": "Expenses",
-   "dept": "SWIMMING POOLS",
-   "name": "OPERATIONS",
-   "budget": 2000,
-   "proposed2026": 2000,
-   "bills": 2655.0,
-   "claims": 2,
-   "share": 1.3275,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 16,
-    "sum2027": 37
-   }
-  },
-  {
    "key": "001-5110-0480",
    "type": "Expenses",
    "dept": "MAINTENANCE OF STREE",
@@ -4640,9 +4624,9 @@
    "name": "OPERATIONS",
    "budget": 600000,
    "proposed2026": 600000,
-   "bills": 772553.04,
-   "claims": 180,
-   "share": 1.2876,
+   "bills": 857582.42,
+   "claims": 210,
+   "share": 1.4293,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
@@ -4650,19 +4634,36 @@
    }
   },
   {
-   "key": "001-1620-0420",
+   "key": "001-1930-0480",
    "type": "Expenses",
-   "dept": "BUILDINGS",
-   "name": "REPAIRS & MAINTENANCE",
-   "budget": 3500,
-   "proposed2026": 3500,
-   "bills": 4411.12,
-   "claims": 9,
-   "share": 1.2603,
+   "dept": "JUDGEMENTS AND CLAIM",
+   "deptText": "JUDGEMENTS AND CLAIMS",
+   "name": "OPERATIONS",
+   "budget": 175000,
+   "proposed2026": 175000,
+   "bills": 239844.18,
+   "claims": 62,
+   "share": 1.3705,
    "onWarrants": true,
    "pages": {
     "msg2026": 15,
     "sum2027": 33
+   }
+  },
+  {
+   "key": "001-1440-0420",
+   "type": "Expenses",
+   "dept": "ENGINEER",
+   "name": "REPAIRS & MAINTENANCE",
+   "budget": 1000,
+   "proposed2026": 1000,
+   "bills": 1370.44,
+   "claims": 4,
+   "share": 1.3704,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 15,
+    "sum2027": 32
    }
   }
  ],
@@ -4675,9 +4676,9 @@
    "name": "WORKERS COMPENSATION - WORKERS COMPENSA",
    "budget": 1100000,
    "proposed2026": 1100000,
-   "bills": 1359207.75,
-   "claims": 29,
-   "share": 1.2356,
+   "bills": 1392410.68,
+   "claims": 31,
+   "share": 1.2658,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
@@ -4691,9 +4692,9 @@
    "name": "OPERATIONS",
    "budget": 630000,
    "proposed2026": 630000,
-   "bills": 890233.61,
-   "claims": 241,
-   "share": 1.4131,
+   "bills": 973754.91,
+   "claims": 263,
+   "share": 1.5456,
    "onWarrants": true,
    "pages": {
     "msg2026": 18,
@@ -4708,29 +4709,13 @@
    "name": "OPERATIONS",
    "budget": 600000,
    "proposed2026": 600000,
-   "bills": 772553.04,
-   "claims": 180,
-   "share": 1.2876,
+   "bills": 857582.42,
+   "claims": 210,
+   "share": 1.4293,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
     "sum2027": 35
-   }
-  },
-  {
-   "key": "001-9060-0808",
-   "type": "Expenses",
-   "dept": "MEDICAL INSURANCE",
-   "name": "RETIREE MEDICAL INSURANCE",
-   "budget": 2800569,
-   "proposed2026": 2800569,
-   "bills": 655183.01,
-   "claims": 12,
-   "share": 0.2339,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 16,
-    "sum2027": 38
    }
   },
   {
@@ -4740,13 +4725,29 @@
    "name": "UTILITIES",
    "budget": 725000,
    "proposed2026": 725000,
-   "bills": 651431.27,
-   "claims": 12,
-   "share": 0.8985,
+   "bills": 821035.19,
+   "claims": 16,
+   "share": 1.1325,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
     "sum2027": 36
+   }
+  },
+  {
+   "key": "001-9060-0808",
+   "type": "Expenses",
+   "dept": "MEDICAL INSURANCE",
+   "name": "RETIREE MEDICAL INSURANCE",
+   "budget": 2800569,
+   "proposed2026": 2800569,
+   "bills": 727026.31,
+   "claims": 13,
+   "share": 0.2596,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 16,
+    "sum2027": 38
    }
   },
   {
@@ -4756,9 +4757,9 @@
    "name": "UTILITIES",
    "budget": 400000,
    "proposed2026": 400000,
-   "bills": 574911.04,
-   "claims": 33,
-   "share": 1.4373,
+   "bills": 618059.65,
+   "claims": 36,
+   "share": 1.5451,
    "onWarrants": true,
    "pages": {
     "msg2026": 18,
@@ -4772,9 +4773,9 @@
    "name": "OPERATIONS",
    "budget": 834300,
    "proposed2026": 834300,
-   "bills": 543696.38,
-   "claims": 19,
-   "share": 0.6517,
+   "bills": 577850.97,
+   "claims": 22,
+   "share": 0.6926,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
@@ -4789,13 +4790,46 @@
    "name": "REPAIRS & MAINTENANCE",
    "budget": 550000,
    "proposed2026": 550000,
-   "bills": 399939.67,
-   "claims": 452,
-   "share": 0.7272,
+   "bills": 487417.58,
+   "claims": 533,
+   "share": 0.8862,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
     "sum2027": 35
+   }
+  },
+  {
+   "key": "002-8340-0480",
+   "type": "Expenses",
+   "dept": "WATER DISTRIBUTION",
+   "name": "OPERATIONS",
+   "budget": 190000,
+   "proposed2026": 190000,
+   "bills": 326625.46,
+   "claims": 150,
+   "share": 1.7191,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 17,
+    "sum2027": 42
+   }
+  },
+  {
+   "key": "002-8320-0460",
+   "type": "Expenses",
+   "dept": "WATER SUPPLY AND PUM",
+   "deptText": "WATER SUPPLY AND PUMPING",
+   "name": "UTILITIES",
+   "budget": 215000,
+   "proposed2026": 215000,
+   "bills": 321737.3,
+   "claims": 26,
+   "share": 1.4965,
+   "onWarrants": true,
+   "pages": {
+    "msg2026": 17,
+    "sum2027": 41
    }
   },
   {
@@ -4816,32 +4850,15 @@
    }
   },
   {
-   "key": "002-8320-0460",
-   "type": "Expenses",
-   "dept": "WATER SUPPLY AND PUM",
-   "deptText": "WATER SUPPLY AND PUMPING",
-   "name": "UTILITIES",
-   "budget": 215000,
-   "proposed2026": 215000,
-   "bills": 293477.98,
-   "claims": 23,
-   "share": 1.365,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 17,
-    "sum2027": 41
-   }
-  },
-  {
    "key": "001-9060-0807",
    "type": "Expenses",
    "dept": "MEDICAL INSURANCE",
    "name": "MEDICAL INSURANCE - MEDICAL INSURANCE",
    "budget": 4096517,
    "proposed2026": 4096517,
-   "bills": 259540.29,
-   "claims": 74,
-   "share": 0.0634,
+   "bills": 294965.01,
+   "claims": 82,
+   "share": 0.072,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
@@ -4855,9 +4872,9 @@
    "name": "OPERATIONS",
    "budget": 269350,
    "proposed2026": 269350,
-   "bills": 253809.41,
-   "claims": 119,
-   "share": 0.9423,
+   "bills": 259400.16,
+   "claims": 128,
+   "share": 0.9631,
    "onWarrants": true,
    "pages": {
     "msg2026": 16,
@@ -4865,19 +4882,20 @@
    }
   },
   {
-   "key": "002-8340-0480",
+   "key": "001-1930-0480",
    "type": "Expenses",
-   "dept": "WATER DISTRIBUTION",
+   "dept": "JUDGEMENTS AND CLAIM",
+   "deptText": "JUDGEMENTS AND CLAIMS",
    "name": "OPERATIONS",
-   "budget": 190000,
-   "proposed2026": 190000,
-   "bills": 238574.37,
-   "claims": 139,
-   "share": 1.2557,
+   "budget": 175000,
+   "proposed2026": 175000,
+   "bills": 239844.18,
+   "claims": 62,
+   "share": 1.3705,
    "onWarrants": true,
    "pages": {
-    "msg2026": 17,
-    "sum2027": 42
+    "msg2026": 15,
+    "sum2027": 33
    }
   },
   {
@@ -4890,23 +4908,6 @@
    "bills": 232304.77,
    "claims": 7,
    "share": 0.9072,
-   "onWarrants": true,
-   "pages": {
-    "msg2026": 15,
-    "sum2027": 33
-   }
-  },
-  {
-   "key": "001-1930-0480",
-   "type": "Expenses",
-   "dept": "JUDGEMENTS AND CLAIM",
-   "deptText": "JUDGEMENTS AND CLAIMS",
-   "name": "OPERATIONS",
-   "budget": 175000,
-   "proposed2026": 175000,
-   "bills": 213699.95,
-   "claims": 56,
-   "share": 1.2211,
    "onWarrants": true,
    "pages": {
     "msg2026": 15,
@@ -6301,9 +6302,9 @@
     "name": "ADMINISTRATION",
     "budget": 5500,
     "proposed2026": 5500,
-    "bills": 4859.66,
-    "claims": 63,
-    "share": 0.8836,
+    "bills": 5440.33,
+    "claims": 69,
+    "share": 0.9892,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6381,9 +6382,9 @@
     "name": "ADMINISTRATION",
     "budget": 17000,
     "proposed2026": 17000,
-    "bills": 13000.49,
-    "claims": 32,
-    "share": 0.7647,
+    "bills": 13082.25,
+    "claims": 36,
+    "share": 0.7695,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6557,9 +6558,9 @@
     "name": "ADMINISTRATION",
     "budget": 11000,
     "proposed2026": 11000,
-    "bills": 1505.89,
-    "claims": 18,
-    "share": 0.1369,
+    "bills": 1717.65,
+    "claims": 20,
+    "share": 0.1562,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6672,9 +6673,9 @@
     "name": "ADMINISTRATION",
     "budget": 25000,
     "proposed2026": 25000,
-    "bills": 26414.64,
-    "claims": 72,
-    "share": 1.0566,
+    "bills": 28719.56,
+    "claims": 84,
+    "share": 1.1488,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6720,9 +6721,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 1100,
     "proposed2026": 1100,
-    "bills": 1132.62,
-    "claims": 13,
-    "share": 1.0297,
+    "bills": 1179.23,
+    "claims": 14,
+    "share": 1.072,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6800,9 +6801,9 @@
     "name": "ADMINISTRATION",
     "budget": 15000,
     "proposed2026": 15000,
-    "bills": 6723.42,
-    "claims": 35,
-    "share": 0.4482,
+    "bills": 6890.35,
+    "claims": 37,
+    "share": 0.4594,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6816,9 +6817,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 1000,
     "proposed2026": 1000,
-    "bills": 804.48,
-    "claims": 3,
-    "share": 0.8045,
+    "bills": 1370.44,
+    "claims": 4,
+    "share": 1.3704,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6832,9 +6833,9 @@
     "name": "OPERATIONS",
     "budget": 37700,
     "proposed2026": 37700,
-    "bills": 7431.56,
-    "claims": 3,
-    "share": 0.1971,
+    "bills": 7606.56,
+    "claims": 4,
+    "share": 0.2018,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6882,9 +6883,9 @@
     "name": "ADMINISTRATION",
     "budget": 30000,
     "proposed2026": 30000,
-    "bills": 10575.16,
-    "claims": 51,
-    "share": 0.3525,
+    "bills": 12252.77,
+    "claims": 60,
+    "share": 0.4084,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6899,9 +6900,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 5000,
     "proposed2026": 5000,
-    "bills": 2383.28,
-    "claims": 9,
-    "share": 0.4767,
+    "bills": 4106.56,
+    "claims": 13,
+    "share": 0.8213,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6916,9 +6917,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 60000,
     "proposed2026": 60000,
-    "bills": 35074.05,
-    "claims": 35,
-    "share": 0.5846,
+    "bills": 37131.06,
+    "claims": 39,
+    "share": 0.6189,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6948,9 +6949,9 @@
     "name": "ADMINISTRATION",
     "budget": 1400,
     "proposed2026": 1400,
-    "bills": 47.59,
-    "claims": 3,
-    "share": 0.034,
+    "bills": 78.35,
+    "claims": 5,
+    "share": 0.056,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6980,9 +6981,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 75000,
     "proposed2026": 75000,
-    "bills": 46361.7,
-    "claims": 144,
-    "share": 0.6182,
+    "bills": 60695.13,
+    "claims": 148,
+    "share": 0.8093,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -6996,9 +6997,9 @@
     "name": "UTILITIES",
     "budget": 70000,
     "proposed2026": 70000,
-    "bills": 82154.28,
-    "claims": 81,
-    "share": 1.1736,
+    "bills": 85716.64,
+    "claims": 89,
+    "share": 1.2245,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7012,9 +7013,9 @@
     "name": "OPERATIONS",
     "budget": 8500,
     "proposed2026": 8500,
-    "bills": 7922.1,
-    "claims": 19,
-    "share": 0.932,
+    "bills": 9025.62,
+    "claims": 22,
+    "share": 1.0618,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7029,9 +7030,9 @@
     "name": "ADMINISTRATION",
     "budget": 36000,
     "proposed2026": 36000,
-    "bills": 26530.08,
-    "claims": 8,
-    "share": 0.7369,
+    "bills": 29541.16,
+    "claims": 9,
+    "share": 0.8206,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7080,9 +7081,9 @@
     "name": "OPERATIONS",
     "budget": 55000,
     "proposed2026": 55000,
-    "bills": 51119.96,
-    "claims": 18,
-    "share": 0.9295,
+    "bills": 59609.96,
+    "claims": 20,
+    "share": 1.0838,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7114,9 +7115,9 @@
     "name": "CENTRAL DATA PROCESSING - SHARED SOFTWAR",
     "budget": 27600,
     "proposed2026": 27600,
-    "bills": 14300.86,
-    "claims": 13,
-    "share": 0.5181,
+    "bills": 19111.46,
+    "claims": 15,
+    "share": 0.6924,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7148,9 +7149,9 @@
     "name": "OPERATIONS",
     "budget": 175000,
     "proposed2026": 175000,
-    "bills": 213699.95,
-    "claims": 56,
-    "share": 1.2211,
+    "bills": 239844.18,
+    "claims": 62,
+    "share": 1.3705,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7213,9 +7214,9 @@
     "name": "PERSONAL SERVICES",
     "budget": 7526644,
     "proposed2026": 7526644,
-    "bills": 147.0,
-    "claims": 1,
-    "share": 0.0,
+    "bills": 417.0,
+    "claims": 3,
+    "share": 0.0001,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7293,9 +7294,9 @@
     "name": "PUBLIC SAFETY EQUIPMENT",
     "budget": 2000,
     "proposed2026": 2000,
-    "bills": 882.47,
-    "claims": 5,
-    "share": 0.4412,
+    "bills": 973.46,
+    "claims": 7,
+    "share": 0.4867,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7309,9 +7310,9 @@
     "name": "SWAT TEAM EQUIPMENT",
     "budget": 6000,
     "proposed2026": 6000,
-    "bills": 4040.94,
-    "claims": 15,
-    "share": 0.6735,
+    "bills": 4923.21,
+    "claims": 18,
+    "share": 0.8205,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7325,9 +7326,9 @@
     "name": "ADMINISTRATION",
     "budget": 86915,
     "proposed2026": 86915,
-    "bills": 49476.53,
-    "claims": 128,
-    "share": 0.5693,
+    "bills": 57001.24,
+    "claims": 141,
+    "share": 0.6558,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7341,9 +7342,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 89700,
     "proposed2026": 89700,
-    "bills": 55165.56,
-    "claims": 207,
-    "share": 0.615,
+    "bills": 76282.94,
+    "claims": 228,
+    "share": 0.8504,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7357,9 +7358,9 @@
     "name": "OPERATIONS",
     "budget": 150040,
     "proposed2026": 150040,
-    "bills": 96804.35,
-    "claims": 226,
-    "share": 0.6452,
+    "bills": 104156.21,
+    "claims": 259,
+    "share": 0.6942,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7405,9 +7406,9 @@
     "name": "UTILITIES",
     "budget": 30000,
     "proposed2026": 30000,
-    "bills": 32878.81,
-    "claims": 89,
-    "share": 1.096,
+    "bills": 39996.72,
+    "claims": 113,
+    "share": 1.3332,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7421,9 +7422,9 @@
     "name": "OPERATIONS",
     "budget": 190000,
     "proposed2026": 190000,
-    "bills": 185794.02,
-    "claims": 119,
-    "share": 0.9779,
+    "bills": 192551.5,
+    "claims": 141,
+    "share": 1.0134,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7501,9 +7502,9 @@
     "name": "PUBLIC SAFETY EQUIPMENT",
     "budget": 25000,
     "proposed2026": 25000,
-    "bills": 17509.44,
-    "claims": 15,
-    "share": 0.7004,
+    "bills": 18754.47,
+    "claims": 18,
+    "share": 0.7502,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7581,9 +7582,9 @@
     "name": "ADMINISTRATION",
     "budget": 90000,
     "proposed2026": 90000,
-    "bills": 41058.68,
-    "claims": 126,
-    "share": 0.4562,
+    "bills": 43987.23,
+    "claims": 143,
+    "share": 0.4887,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7597,9 +7598,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 95000,
     "proposed2026": 95000,
-    "bills": 60711.3,
-    "claims": 111,
-    "share": 0.6391,
+    "bills": 75837.71,
+    "claims": 143,
+    "share": 0.7983,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7613,9 +7614,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 95000,
     "proposed2026": 95000,
-    "bills": 18370.93,
-    "claims": 56,
-    "share": 0.1934,
+    "bills": 85846.24,
+    "claims": 62,
+    "share": 0.9036,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7629,9 +7630,9 @@
     "name": "UTILITIES",
     "budget": 57500,
     "proposed2026": 57500,
-    "bills": 35163.45,
-    "claims": 55,
-    "share": 0.6115,
+    "bills": 37305.76,
+    "claims": 63,
+    "share": 0.6488,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7645,9 +7646,9 @@
     "name": "OPERATIONS",
     "budget": 140000,
     "proposed2026": 140000,
-    "bills": 43993.32,
-    "claims": 177,
-    "share": 0.3142,
+    "bills": 48875.74,
+    "claims": 194,
+    "share": 0.3491,
     "onWarrants": true,
     "pages": {
      "msg2026": 15,
@@ -7693,9 +7694,9 @@
     "name": "OPERATIONS",
     "budget": 7200,
     "proposed2026": 7200,
-    "bills": 5400.0,
-    "claims": 8,
-    "share": 0.75,
+    "bills": 6000.0,
+    "claims": 9,
+    "share": 0.8333,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7725,9 +7726,9 @@
     "name": "ADMINISTRATION",
     "budget": 39000,
     "proposed2026": 39000,
-    "bills": 25340.79,
-    "claims": 37,
-    "share": 0.6498,
+    "bills": 27427.76,
+    "claims": 44,
+    "share": 0.7033,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7757,9 +7758,9 @@
     "name": "OPERATIONS",
     "budget": 37000,
     "proposed2026": 37000,
-    "bills": 14519.66,
-    "claims": 20,
-    "share": 0.3924,
+    "bills": 17159.66,
+    "claims": 25,
+    "share": 0.4638,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7842,9 +7843,9 @@
     "name": "OPERATIONS",
     "budget": 8000,
     "proposed2026": 8000,
-    "bills": 1595.78,
-    "claims": 12,
-    "share": 0.1995,
+    "bills": 2895.78,
+    "claims": 13,
+    "share": 0.362,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7876,9 +7877,9 @@
     "name": "PUBLIC SAFETY EQUIPMENT",
     "budget": 15500,
     "proposed2026": 15500,
-    "bills": 11423.09,
-    "claims": 16,
-    "share": 0.737,
+    "bills": 16062.89,
+    "claims": 28,
+    "share": 1.0363,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7893,9 +7894,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 550000,
     "proposed2026": 550000,
-    "bills": 399939.67,
-    "claims": 452,
-    "share": 0.7272,
+    "bills": 487417.58,
+    "claims": 533,
+    "share": 0.8862,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7910,9 +7911,9 @@
     "name": "ROAD RESURFACING",
     "budget": 150000,
     "proposed2026": 150000,
-    "bills": 122623.15,
-    "claims": 35,
-    "share": 0.8175,
+    "bills": 158608.12,
+    "claims": 42,
+    "share": 1.0574,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7927,9 +7928,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 12000,
     "proposed2026": 12000,
-    "bills": 7918.61,
-    "claims": 14,
-    "share": 0.6599,
+    "bills": 8863.43,
+    "claims": 17,
+    "share": 0.7386,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7944,9 +7945,9 @@
     "name": "UTILITIES",
     "budget": 40400,
     "proposed2026": 40400,
-    "bills": 37665.57,
-    "claims": 23,
-    "share": 0.9323,
+    "bills": 39331.34,
+    "claims": 26,
+    "share": 0.9735,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7961,9 +7962,9 @@
     "name": "OPERATIONS",
     "budget": 600000,
     "proposed2026": 600000,
-    "bills": 772553.04,
-    "claims": 180,
-    "share": 1.2876,
+    "bills": 857582.42,
+    "claims": 210,
+    "share": 1.4293,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -7978,9 +7979,9 @@
     "name": "MAINTENANCE OF STREETS - EQUIPMENT RENTA",
     "budget": 175000,
     "proposed2026": 175000,
-    "bills": 149281.0,
-    "claims": 8,
-    "share": 0.853,
+    "bills": 162281.0,
+    "claims": 9,
+    "share": 0.9273,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8026,9 +8027,9 @@
     "name": "UTILITIES",
     "budget": 725000,
     "proposed2026": 725000,
-    "bills": 651431.27,
-    "claims": 12,
-    "share": 0.8985,
+    "bills": 821035.19,
+    "claims": 16,
+    "share": 1.1325,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8138,9 +8139,9 @@
     "name": "UTILITIES",
     "budget": 17500,
     "proposed2026": 17500,
-    "bills": 20144.04,
-    "claims": 30,
-    "share": 1.1511,
+    "bills": 21696.81,
+    "claims": 34,
+    "share": 1.2398,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8154,9 +8155,9 @@
     "name": "OPERATIONS",
     "budget": 20900,
     "proposed2026": 20900,
-    "bills": 15806.35,
-    "claims": 46,
-    "share": 0.7563,
+    "bills": 16378.69,
+    "claims": 50,
+    "share": 0.7837,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8170,9 +8171,9 @@
     "name": "UTILITIES",
     "budget": 5500,
     "proposed2026": 5500,
-    "bills": 6578.44,
-    "claims": 23,
-    "share": 1.1961,
+    "bills": 6903.38,
+    "claims": 25,
+    "share": 1.2552,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8204,9 +8205,9 @@
     "name": "ADMINISTRATION",
     "budget": 12400,
     "proposed2026": 12400,
-    "bills": 8803.56,
-    "claims": 36,
-    "share": 0.71,
+    "bills": 8942.98,
+    "claims": 37,
+    "share": 0.7212,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8252,9 +8253,9 @@
     "name": "ADMINISTRATION",
     "budget": 3160,
     "proposed2026": 3160,
-    "bills": 2596.92,
-    "claims": 28,
-    "share": 0.8218,
+    "bills": 2706.92,
+    "claims": 29,
+    "share": 0.8566,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8268,9 +8269,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 21000,
     "proposed2026": 21000,
-    "bills": 18240.33,
-    "claims": 59,
-    "share": 0.8686,
+    "bills": 20633.1,
+    "claims": 64,
+    "share": 0.9825,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8284,9 +8285,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 58300,
     "proposed2026": 58300,
-    "bills": 43260.17,
-    "claims": 67,
-    "share": 0.742,
+    "bills": 44854.93,
+    "claims": 73,
+    "share": 0.7694,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8300,9 +8301,9 @@
     "name": "UTILITIES",
     "budget": 30000,
     "proposed2026": 30000,
-    "bills": 31902.53,
-    "claims": 82,
-    "share": 1.0634,
+    "bills": 35205.92,
+    "claims": 93,
+    "share": 1.1735,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8316,9 +8317,9 @@
     "name": "OPERATIONS",
     "budget": 107800,
     "proposed2026": 120300,
-    "bills": 45292.0,
-    "claims": 52,
-    "share": 0.4201,
+    "bills": 65526.13,
+    "claims": 59,
+    "share": 0.6078,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8332,9 +8333,9 @@
     "name": "PARKS - TREE PLANTING PROGRAM",
     "budget": 11000,
     "proposed2026": 11000,
-    "bills": 271.88,
-    "claims": 1,
-    "share": 0.0247,
+    "bills": 9416.88,
+    "claims": 5,
+    "share": 0.8561,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8366,9 +8367,9 @@
     "name": "ADMINISTRATION",
     "budget": 4000,
     "proposed2026": 4000,
-    "bills": 2500.0,
-    "claims": 11,
-    "share": 0.625,
+    "bills": 2620.0,
+    "claims": 12,
+    "share": 0.655,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8383,9 +8384,9 @@
     "name": "OPERATIONS",
     "budget": 32650,
     "proposed2026": 32650,
-    "bills": 23638.39,
-    "claims": 50,
-    "share": 0.724,
+    "bills": 24164.21,
+    "claims": 52,
+    "share": 0.7401,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8447,9 +8448,9 @@
     "name": "UTILITIES",
     "budget": 1000,
     "proposed2026": 1000,
-    "bills": 1507.18,
-    "claims": 11,
-    "share": 1.5072,
+    "bills": 1913.5,
+    "claims": 12,
+    "share": 1.9135,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8495,9 +8496,9 @@
     "name": "ADMINISTRATION",
     "budget": 10400,
     "proposed2026": 10400,
-    "bills": 7301.27,
-    "claims": 22,
-    "share": 0.702,
+    "bills": 7876.42,
+    "claims": 25,
+    "share": 0.7573,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8511,9 +8512,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 33000,
     "proposed2026": 33000,
-    "bills": 25582.65,
-    "claims": 61,
-    "share": 0.7752,
+    "bills": 28246.21,
+    "claims": 73,
+    "share": 0.8559,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8527,9 +8528,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 21000,
     "proposed2026": 21000,
-    "bills": 11180.73,
-    "claims": 45,
-    "share": 0.5324,
+    "bills": 13202.04,
+    "claims": 48,
+    "share": 0.6287,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8543,9 +8544,9 @@
     "name": "UTILITIES",
     "budget": 32000,
     "proposed2026": 32000,
-    "bills": 21751.97,
-    "claims": 38,
-    "share": 0.6797,
+    "bills": 22491.43,
+    "claims": 41,
+    "share": 0.7029,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8559,9 +8560,9 @@
     "name": "OPERATIONS",
     "budget": 269350,
     "proposed2026": 269350,
-    "bills": 253809.41,
-    "claims": 119,
-    "share": 0.9423,
+    "bills": 259400.16,
+    "claims": 128,
+    "share": 0.9631,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8607,9 +8608,9 @@
     "name": "OPERATIONS",
     "budget": 63100,
     "proposed2026": 63100,
-    "bills": 40580.62,
-    "claims": 97,
-    "share": 0.6431,
+    "bills": 42574.42,
+    "claims": 100,
+    "share": 0.6747,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8639,9 +8640,9 @@
     "name": "OPERATIONS",
     "budget": 13740,
     "proposed2026": 13740,
-    "bills": 9402.84,
-    "claims": 40,
-    "share": 0.6843,
+    "bills": 9857.89,
+    "claims": 43,
+    "share": 0.7175,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8788,9 +8789,9 @@
     "name": "OPERATIONS",
     "budget": 834300,
     "proposed2026": 834300,
-    "bills": 543696.38,
-    "claims": 19,
-    "share": 0.6517,
+    "bills": 577850.97,
+    "claims": 22,
+    "share": 0.6926,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8887,9 +8888,9 @@
     "name": "WORKERS COMPENSATION - WORKERS COMPENSA",
     "budget": 1100000,
     "proposed2026": 1100000,
-    "bills": 1359207.75,
-    "claims": 29,
-    "share": 1.2356,
+    "bills": 1392410.68,
+    "claims": 31,
+    "share": 1.2658,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8920,9 +8921,9 @@
     "name": "LIFE INSURANCE - LIFE INSURANCE",
     "budget": 35000,
     "proposed2026": 35000,
-    "bills": 27774.0,
-    "claims": 10,
-    "share": 0.7935,
+    "bills": 30572.0,
+    "claims": 11,
+    "share": 0.8735,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8953,9 +8954,9 @@
     "name": "MEDICAL INSURANCE - MEDICAL INSURANCE",
     "budget": 4096517,
     "proposed2026": 4096517,
-    "bills": 259540.29,
-    "claims": 74,
-    "share": 0.0634,
+    "bills": 294965.01,
+    "claims": 82,
+    "share": 0.072,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -8969,9 +8970,9 @@
     "name": "RETIREE MEDICAL INSURANCE",
     "budget": 2800569,
     "proposed2026": 2800569,
-    "bills": 655183.01,
-    "claims": 12,
-    "share": 0.2339,
+    "bills": 727026.31,
+    "claims": 13,
+    "share": 0.2596,
     "onWarrants": true,
     "pages": {
      "msg2026": 16,
@@ -9212,9 +9213,9 @@
     "name": "ADMINISTRATION",
     "budget": 60000,
     "proposed2026": 60000,
-    "bills": 63790.28,
-    "claims": 24,
-    "share": 1.0632,
+    "bills": 63915.26,
+    "claims": 26,
+    "share": 1.0653,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9262,9 +9263,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 20000,
     "proposed2026": 20000,
-    "bills": 29137.49,
-    "claims": 34,
-    "share": 1.4569,
+    "bills": 29254.44,
+    "claims": 35,
+    "share": 1.4627,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9279,9 +9280,9 @@
     "name": "UTILITIES",
     "budget": 215000,
     "proposed2026": 215000,
-    "bills": 293477.98,
-    "claims": 23,
-    "share": 1.365,
+    "bills": 321737.3,
+    "claims": 26,
+    "share": 1.4965,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9311,9 +9312,9 @@
     "name": "LABORATORY EQUIPMENT",
     "budget": 15000,
     "proposed2026": 15000,
-    "bills": 17751.75,
-    "claims": 45,
-    "share": 1.1834,
+    "bills": 19629.37,
+    "claims": 46,
+    "share": 1.3086,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9327,9 +9328,9 @@
     "name": "ADMINISTRATION",
     "budget": 11000,
     "proposed2026": 11000,
-    "bills": 12240.27,
-    "claims": 60,
-    "share": 1.1128,
+    "bills": 13228.72,
+    "claims": 64,
+    "share": 1.2026,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9343,9 +9344,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 12000,
     "proposed2026": 12000,
-    "bills": 13958.19,
-    "claims": 30,
-    "share": 1.1632,
+    "bills": 14220.25,
+    "claims": 34,
+    "share": 1.185,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9359,9 +9360,9 @@
     "name": "OPERATIONS",
     "budget": 145000,
     "proposed2026": 145000,
-    "bills": 114731.17,
-    "claims": 73,
-    "share": 0.7912,
+    "bills": 143786.14,
+    "claims": 80,
+    "share": 0.9916,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9391,9 +9392,9 @@
     "name": "FIRE HYDRANTS/SUPPLIES",
     "budget": 45000,
     "proposed2026": 45000,
-    "bills": 129076.45,
-    "claims": 25,
-    "share": 2.8684,
+    "bills": 131907.77,
+    "claims": 27,
+    "share": 2.9313,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9439,9 +9440,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 45000,
     "proposed2026": 45000,
-    "bills": 28847.82,
-    "claims": 32,
-    "share": 0.6411,
+    "bills": 29314.74,
+    "claims": 33,
+    "share": 0.6514,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9455,9 +9456,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 2500,
     "proposed2026": 2500,
-    "bills": 139.9,
-    "claims": 1,
-    "share": 0.056,
+    "bills": 777.27,
+    "claims": 2,
+    "share": 0.3109,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9471,9 +9472,9 @@
     "name": "UTILITIES",
     "budget": 50000,
     "proposed2026": 50000,
-    "bills": 37005.9,
-    "claims": 49,
-    "share": 0.7401,
+    "bills": 40528.88,
+    "claims": 57,
+    "share": 0.8106,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9487,9 +9488,9 @@
     "name": "OPERATIONS",
     "budget": 190000,
     "proposed2026": 190000,
-    "bills": 238574.37,
-    "claims": 139,
-    "share": 1.2557,
+    "bills": 326625.46,
+    "claims": 150,
+    "share": 1.7191,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9536,9 +9537,9 @@
     "name": "WORKERS COMPENSATION - WORKERS COMPENSA",
     "budget": 75000,
     "proposed2026": 75000,
-    "bills": 43201.43,
-    "claims": 23,
-    "share": 0.576,
+    "bills": 45495.99,
+    "claims": 25,
+    "share": 0.6066,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9552,9 +9553,9 @@
     "name": "LIFE INSURANCE - LIFE INSURANCE",
     "budget": 5000,
     "proposed2026": 5000,
-    "bills": 2050.0,
-    "claims": 10,
-    "share": 0.41,
+    "bills": 2265.0,
+    "claims": 11,
+    "share": 0.453,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9568,9 +9569,9 @@
     "name": "MEDICAL INSURANCE - MEDICAL INSURANCE",
     "budget": 249900,
     "proposed2026": 249900,
-    "bills": 20409.61,
-    "claims": 9,
-    "share": 0.0817,
+    "bills": 22943.47,
+    "claims": 10,
+    "share": 0.0918,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9584,9 +9585,9 @@
     "name": "RETIREE MEDICAL INSURANCE",
     "budget": 83200,
     "proposed2026": 83200,
-    "bills": 21433.5,
-    "claims": 9,
-    "share": 0.2576,
+    "bills": 23468.6,
+    "claims": 10,
+    "share": 0.2821,
     "onWarrants": true,
     "pages": {
      "msg2026": 17,
@@ -9828,9 +9829,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 80000,
     "proposed2026": 80000,
-    "bills": 29194.62,
-    "claims": 26,
-    "share": 0.3649,
+    "bills": 34910.43,
+    "claims": 36,
+    "share": 0.4364,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9844,9 +9845,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 55000,
     "proposed2026": 55000,
-    "bills": 50331.67,
-    "claims": 37,
-    "share": 0.9151,
+    "bills": 51616.92,
+    "claims": 40,
+    "share": 0.9385,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9860,9 +9861,9 @@
     "name": "UTILITIES",
     "budget": 70000,
     "proposed2026": 70000,
-    "bills": 96058.69,
-    "claims": 77,
-    "share": 1.3723,
+    "bills": 107628.93,
+    "claims": 92,
+    "share": 1.5376,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9876,9 +9877,9 @@
     "name": "OPERATIONS",
     "budget": 65000,
     "proposed2026": 65000,
-    "bills": 28585.98,
-    "claims": 6,
-    "share": 0.4398,
+    "bills": 32584.98,
+    "claims": 7,
+    "share": 0.5013,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9908,9 +9909,9 @@
     "name": "MAINTENANCE TOOLS",
     "budget": 12000,
     "proposed2026": 12000,
-    "bills": 8000.63,
-    "claims": 17,
-    "share": 0.6667,
+    "bills": 8766.42,
+    "claims": 19,
+    "share": 0.7305,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9924,9 +9925,9 @@
     "name": "MAINTENANCE EQUIPMENT",
     "budget": 10000,
     "proposed2026": 10000,
-    "bills": 9377.49,
-    "claims": 19,
-    "share": 0.9377,
+    "bills": 9806.38,
+    "claims": 21,
+    "share": 0.9806,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9940,9 +9941,9 @@
     "name": "PUBLIC SAFETY EQUIPMENT",
     "budget": 5000,
     "proposed2026": 5000,
-    "bills": 4520.65,
-    "claims": 5,
-    "share": 0.9041,
+    "bills": 4705.32,
+    "claims": 6,
+    "share": 0.9411,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9972,9 +9973,9 @@
     "name": "I P P EQUIPMENT",
     "budget": 15000,
     "proposed2026": 15000,
-    "bills": 13575.99,
-    "claims": 40,
-    "share": 0.9051,
+    "bills": 17297.34,
+    "claims": 46,
+    "share": 1.1532,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -9988,9 +9989,9 @@
     "name": "ADMINISTRATION",
     "budget": 15000,
     "proposed2026": 15000,
-    "bills": 11955.62,
-    "claims": 40,
-    "share": 0.797,
+    "bills": 13834.38,
+    "claims": 45,
+    "share": 0.9223,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10004,9 +10005,9 @@
     "name": "REPAIRS & MAINTENANCE",
     "budget": 65000,
     "proposed2026": 65000,
-    "bills": 75387.28,
-    "claims": 92,
-    "share": 1.1598,
+    "bills": 77882.47,
+    "claims": 102,
+    "share": 1.1982,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10020,9 +10021,9 @@
     "name": "BUILDING & GROUNDS",
     "budget": 15000,
     "proposed2026": 15000,
-    "bills": 8720.52,
-    "claims": 31,
-    "share": 0.5814,
+    "bills": 8774.39,
+    "claims": 33,
+    "share": 0.585,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10036,9 +10037,9 @@
     "name": "UTILITIES",
     "budget": 400000,
     "proposed2026": 400000,
-    "bills": 574911.04,
-    "claims": 33,
-    "share": 1.4373,
+    "bills": 618059.65,
+    "claims": 36,
+    "share": 1.5451,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10052,9 +10053,9 @@
     "name": "OPERATIONS",
     "budget": 630000,
     "proposed2026": 630000,
-    "bills": 890233.61,
-    "claims": 241,
-    "share": 1.4131,
+    "bills": 973754.91,
+    "claims": 263,
+    "share": 1.5456,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10117,9 +10118,9 @@
     "name": "WORKERS COMPENSATION - WORKERS COMPENSA",
     "budget": 40000,
     "proposed2026": 40000,
-    "bills": 847.96,
-    "claims": 8,
-    "share": 0.0212,
+    "bills": 914.26,
+    "claims": 10,
+    "share": 0.0229,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10133,9 +10134,9 @@
     "name": "LIFE INSURANCE - LIFE INSURANCE",
     "budget": 5000,
     "proposed2026": 5000,
-    "bills": 3300.0,
-    "claims": 10,
-    "share": 0.66,
+    "bills": 3630.0,
+    "claims": 11,
+    "share": 0.726,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10149,9 +10150,9 @@
     "name": "MEDICAL INSURANCE - MEDICAL INSURANCE",
     "budget": 482929,
     "proposed2026": 482929,
-    "bills": 19335.42,
-    "claims": 9,
-    "share": 0.04,
+    "bills": 21507.3,
+    "claims": 10,
+    "share": 0.0445,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,
@@ -10165,9 +10166,9 @@
     "name": "RETIREE MEDICAL INSURANCE",
     "budget": 20960,
     "proposed2026": 20960,
-    "bills": 21368.55,
-    "claims": 9,
-    "share": 1.0195,
+    "bills": 23728.4,
+    "claims": 10,
+    "share": 1.1321,
     "onWarrants": true,
     "pages": {
      "msg2026": 18,

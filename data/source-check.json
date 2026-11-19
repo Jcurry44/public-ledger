@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-18",
+ "checkedAt": "2026-11-19",
  "source": "https://www.northtonawanda.gov/accounting",
  "posted": [
   {
@@ -87,12 +87,6 @@
    "card": true
   },
   {
-   "name": "Warrant Report 10.20.26a.pdf",
-   "url": "https://www.northtonawanda.gov/documents/Warrant%20of%20Claims/2026/Warrant%20Report%2010.20.26a.pdf",
-   "date": "2026-10-20",
-   "card": false
-  },
-  {
    "name": "Warrant Report 6.16.26.pdf",
    "url": "https://www.northtonawanda.gov/documents/Warrant%20of%20Claims/2026/Warrant%20Report%206.16.26.pdf",
    "date": "2026-06-16",
@@ -165,9 +159,27 @@
    "card": true
   },
   {
+   "name": "Warrant Report 10.20.26a.pdf",
+   "url": "https://www.northtonawanda.gov/documents/Warrant%20of%20Claims/2026/Warrant%20Report%2010.20.26a.pdf",
+   "date": "2026-10-20",
+   "card": false
+  },
+  {
    "name": "Warrant Report 10.20.26b.pdf",
    "url": "https://www.northtonawanda.gov/documents/Warrant%20of%20Claims/2026/Warrant%20Report%2010.20.26b.pdf",
    "date": "2026-10-20",
+   "card": false
+  },
+  {
+   "name": "Warrant Report 11.4.26.pdf",
+   "url": "https://www.northtonawanda.gov/documents/Warrant%20of%20Claims/2026/Warrant%20Report%2011.4.26.pdf",
+   "date": "2026-11-04",
+   "card": false
+  },
+  {
+   "name": "Warrant report 11.17.26.pdf",
+   "url": "https://www.northtonawanda.gov/documents/Warrant%20of%20Claims/2026/Warrant%20report%2011.17.26.pdf",
+   "date": "2026-11-17",
    "card": false
   }
  ]
