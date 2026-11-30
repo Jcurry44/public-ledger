@@ -1,6 +1,6 @@
 {
- "built": "2026-11-19",
- "builtLabel": "11/19/2026",
+ "built": "2026-11-30",
+ "builtLabel": "11/30/2026",
  "site": "https://jcurry44.github.io/public-ledger",
  "pageFeed": {
   "index": "warrants",
@@ -629,7 +629,7 @@
      "exact": true
     }
    ],
-   "grammar": "Through Nov 17, 2026 \u00b7 built Nov 19, 2026"
+   "grammar": "Through Nov 17, 2026 \u00b7 built Nov 30, 2026"
   },
   "decisions": {
    "id": "decisions",
@@ -1003,7 +1003,7 @@
      "n": 58
     }
    ],
-   "grammar": "Through Nov 17, 2026 \u00b7 built Nov 19, 2026"
+   "grammar": "Through Nov 17, 2026 \u00b7 built Nov 30, 2026"
   },
   "osc": {
    "id": "osc",
@@ -1101,7 +1101,7 @@
      "url": "county.html#y=2013"
     }
    ],
-   "grammar": "Through 2024 \u00b7 built Nov 19, 2026"
+   "grammar": "Through 2024 \u00b7 built Nov 30, 2026"
   }
  }
 }
