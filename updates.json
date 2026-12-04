@@ -1,6 +1,18 @@
 {
- "built": "2026-12-02",
+ "built": "2026-12-04",
  "items": [
+  {
+   "id": "meeting-2026-12-01",
+   "date": "2026-12-01",
+   "kind": "meeting",
+   "title": "Dec 1, 2026: the council approved $1,597,929 in claims",
+   "summary": "258 claims, tied to the city's printed totals to the cent.",
+   "url": "briefs/warrant-report-12-1-26.html",
+   "docs": [
+    "Warrant Report 12.1.26.pdf"
+   ],
+   "feed": "warrants"
+  },
   {
    "id": "meeting-2026-11-17",
    "date": "2026-11-17",
@@ -447,16 +459,6 @@
     "Warrant Report 11.5.25.pdf"
    ],
    "feed": "warrants"
-  },
-  {
-   "id": "2025-10-21",
-   "date": "2025-10-21",
-   "title": "Oct 21, 2025: the county legislature took up 50 resolutions",
-   "summary": "50 adopted; no votes against.",
-   "kind": "meeting",
-   "url": "decisions.html#m-2025-10-21",
-   "n": 50,
-   "feed": "decisions"
   }
  ]
 }

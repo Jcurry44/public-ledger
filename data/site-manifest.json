@@ -1,6 +1,6 @@
 {
- "built": "2026-12-02",
- "builtLabel": "12/02/2026",
+ "built": "2026-12-04",
+ "builtLabel": "12/04/2026",
  "site": "https://jcurry44.github.io/public-ledger",
  "pageFeed": {
   "index": "warrants",
@@ -20,14 +20,25 @@
   "warrants": {
    "id": "warrants",
    "label": "City warrants",
-   "through": "2026-11-17",
-   "throughLabel": "11/17/2026",
-   "count": 54,
+   "through": "2026-12-01",
+   "throughLabel": "12/01/2026",
+   "count": 55,
    "cadence": "1st or 3rd Tuesday (measured)",
-   "next": "2026-12-01",
-   "nextLabel": "Tue, Dec 1",
+   "next": "2026-12-15",
+   "nextLabel": "Tue, Dec 15",
    "unread": [],
    "items": [
+    {
+     "id": "Warrant Report 12.1.26.pdf",
+     "date": "2026-12-01",
+     "title": "Dec 1, 2026: council approved claims totalling $1,597,929",
+     "summary": "258 claims, tied to the city's printed totals to the cent",
+     "kind": "warrant",
+     "url": "briefs/warrant-report-12-1-26.html",
+     "lines": 258,
+     "sumE": 1587733.04,
+     "exact": true
+    },
     {
      "id": "Warrant report 11.17.26.pdf",
      "date": "2026-11-17",
@@ -629,7 +640,7 @@
      "exact": true
     }
    ],
-   "grammar": "Through Nov 17, 2026 \u00b7 built Dec 2, 2026"
+   "grammar": "Through Dec 1, 2026 \u00b7 built Dec 4, 2026"
   },
   "decisions": {
    "id": "decisions",
@@ -1003,7 +1014,7 @@
      "n": 58
     }
    ],
-   "grammar": "Through Nov 17, 2026 \u00b7 built Dec 2, 2026"
+   "grammar": "Through Nov 17, 2026 \u00b7 built Dec 4, 2026"
   },
   "osc": {
    "id": "osc",
@@ -1101,7 +1112,7 @@
      "url": "county.html#y=2013"
     }
    ],
-   "grammar": "Through 2024 \u00b7 built Dec 2, 2026"
+   "grammar": "Through 2024 \u00b7 built Dec 4, 2026"
   }
  }
 }
