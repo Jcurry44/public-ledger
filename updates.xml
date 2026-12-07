@@ -3,15 +3,29 @@
 <title>Public Ledger updates</title>
 <link href="https://jcurry44.github.io/public-ledger/updates.xml" rel="self"/>
 <link href="https://jcurry44.github.io/public-ledger/"/>
-<updated>2026-12-04T11:29:19Z</updated>
+<updated>2026-12-07T11:30:14Z</updated>
 <id>https://jcurry44.github.io/public-ledger/</id>
 <author><name>Public Ledger</name></author>
+<entry>
+<title>Dec 8, 2026: the county legislature took up 9 resolutions</title>
+<link href="https://jcurry44.github.io/public-ledger/decisions.html#m-2026-12-08"/>
+<id>https://jcurry44.github.io/public-ledger/decisions.html#m-2026-12-08</id>
+<updated>2026-12-08T12:00:00Z</updated>
+<summary>On the agenda; the votes are read from the minutes once the county posts them.</summary>
+</entry>
 <entry>
 <title>Dec 1, 2026: the council approved $1,597,929 in claims</title>
 <link href="https://jcurry44.github.io/public-ledger/briefs/warrant-report-12-1-26.html"/>
 <id>https://jcurry44.github.io/public-ledger/briefs/warrant-report-12-1-26.html</id>
 <updated>2026-12-01T12:00:00Z</updated>
 <summary>258 claims, tied to the city's printed totals to the cent.</summary>
+</entry>
+<entry>
+<title>Nov 24, 2026: the county legislature took up 4 resolutions</title>
+<link href="https://jcurry44.github.io/public-ledger/decisions.html#m-2026-11-24"/>
+<id>https://jcurry44.github.io/public-ledger/decisions.html#m-2026-11-24</id>
+<updated>2026-11-24T12:00:00Z</updated>
+<summary>4 adopted; no votes against.</summary>
 </entry>
 <entry>
 <title>Nov 17, 2026: the council approved $1,534,485 in claims</title>
@@ -21,11 +35,11 @@
 <summary>309 claims, tied to the city's printed totals to the cent.</summary>
 </entry>
 <entry>
-<title>Nov 17, 2026: the county legislature took up 50 resolutions</title>
+<title>Nov 17, 2026: the county legislature took up 52 resolutions</title>
 <link href="https://jcurry44.github.io/public-ledger/decisions.html#m-2026-11-17"/>
 <id>https://jcurry44.github.io/public-ledger/decisions.html#m-2026-11-17</id>
 <updated>2026-11-17T12:00:00Z</updated>
-<summary>On the agenda; the votes are read from the minutes once the county posts them.</summary>
+<summary>52 adopted; no votes against.</summary>
 </entry>
 <entry>
 <title>Nov 4, 2026: the council approved $1,414,326 in claims</title>
@@ -271,19 +285,5 @@
 <id>https://jcurry44.github.io/public-ledger/briefs/warrant-report-11-18-25.html</id>
 <updated>2025-11-18T12:00:00Z</updated>
 <summary>328 claims, tied to the city's printed totals to the cent.</summary>
-</entry>
-<entry>
-<title>Nov 18, 2025: the county legislature took up 54 resolutions</title>
-<link href="https://jcurry44.github.io/public-ledger/decisions.html#m-2025-11-18"/>
-<id>https://jcurry44.github.io/public-ledger/decisions.html#m-2025-11-18</id>
-<updated>2025-11-18T12:00:00Z</updated>
-<summary>54 adopted; no votes against.</summary>
-</entry>
-<entry>
-<title>Nov 5, 2025: the council approved $1,172,617 in claims</title>
-<link href="https://jcurry44.github.io/public-ledger/briefs/warrant-report-11-5-25.html"/>
-<id>https://jcurry44.github.io/public-ledger/briefs/warrant-report-11-5-25.html</id>
-<updated>2025-11-05T12:00:00Z</updated>
-<summary>285 claims, tied to the city's printed totals to the cent.</summary>
 </entry>
 </feed>

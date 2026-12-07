@@ -6694,6 +6694,109 @@
    },
    "header_line": "IL-180-26 From: Legislators Christopher J. McKimmie, Shawn A. Foti, Michael A. Hill, Randy R. Bradt, Richard L. Andres, David E. Godfrey, Irene M. Myers, Jesse P. Gooch, Anthony J. Nemi, Richard E. Abbott, Michael A. Casale, Sam R. Farruggia, Jeffrey Elder, Christopher A. Robins and Carla L. Speranza",
    "minutes_file": "2026_10-20-26_Meeting_Minutes.pdf"
+  },
+  {
+   "id": "IL-186-26",
+   "date": "2026-11-17",
+   "kind": "added",
+   "before": {
+    "sp": [
+     "Elder"
+    ]
+   },
+   "after": {
+    "sp": [
+     "Elder",
+     "Hill",
+     "Robins",
+     "Speranza",
+     "Farruggia",
+     "Bradt",
+     "Andres",
+     "Godfrey",
+     "Myers",
+     "Gooch",
+     "Nemi",
+     "Abbott",
+     "Casale",
+     "Foti",
+     "McKimmie"
+    ],
+    "cms": "Legislators Jeffrey Elder, Michael A. Hill, Christopher A. Robins, Carla L. Speranza"
+   },
+   "header_line": "IL-186-26 From: Legislators Jeffrey Elder, Michael A. Hill, Christopher A. Robins, Carla L. Speranza, Sam R. Farruggia, Randy R. Bradt, Richard L. Andres, David E. Godfrey, Myers, Gooch, Anthony J. Nemi, Richard E. Abbott, Michael A. Casale, Shawn A. Foti and Christopher J. McKimmie",
+   "minutes_file": "2026_11-17-26_MEETING_MINUTES.pdf"
+  },
+  {
+   "id": "IL-187-26",
+   "date": "2026-11-17",
+   "kind": "partial-union",
+   "before": {
+    "sp": [
+     "McKimmie",
+     "Hill",
+     "Bradt",
+     "Foti"
+    ]
+   },
+   "after": {
+    "sp": [
+     "McKimmie",
+     "Hill",
+     "Bradt",
+     "Foti",
+     "Andres",
+     "Godfrey",
+     "Myers",
+     "Gooch",
+     "Nemi",
+     "Abbott",
+     "Casale",
+     "Farruggia",
+     "Elder",
+     "Speranza"
+    ],
+    "cms": "Legislators Christopher J. McKimmie, Michael A. Hill, Randy R. Bradt, Shawn A Foti"
+   },
+   "header_line": "IL-187-26 From: Legislators Christopher J. McKimmie, Michael A. Hill, Randy R. Bradt, Shawn A Foti, Richard L. Andres, David E. Godfrey, Irene M. Myers, Jesse P. Gooch, Anthony J. Nemi, Richard E. Abbott, Michael A. Casale, Sam R. Farruggia, Jeffrey Elder, Christopher A. Speranza and Carla L. Speranza",
+   "minutes_file": "2026_11-17-26_MEETING_MINUTES.pdf"
+  },
+  {
+   "id": "IL-188-26",
+   "date": "2026-11-17",
+   "kind": "partial-union",
+   "before": {
+    "sp": [
+     "McKimmie",
+     "Hill",
+     "Bradt",
+     "Foti"
+    ]
+   },
+   "after": {
+    "sp": [
+     "McKimmie",
+     "Hill",
+     "Bradt",
+     "Foti",
+     "Andres",
+     "Godfrey",
+     "Myers",
+     "Gooch",
+     "Nemi",
+     "Abbott",
+     "Casale",
+     "Farruggia",
+     "Elder",
+     "Speranza"
+    ],
+    "cms": "Legislators Christopher J. McKimmie, Michael A. Hill, Randy R. Bradt, Shawn A Foti"
+   },
+   "header_line": "IL-188-26 From: Legislators Christopher J. McK.immie, Michael A. Hill, Randy R. Bradt, Shawn A Foti, Richard L. Andres, David E. Godfrey, Irene M. Myers, Jesse P. Gooch, Anthony J. Nemi, Richard E. Abbott, Michael A. Casale, Sam R. Farruggia, Jeffrey Elder, Christopher A. Speranza and Carla L. Speranza",
+   "minutes_file": "2026_11-17-26_MEETING_MINUTES.pdf",
+   "fuzzy_names": [
+    "McK.immie->McKimmie"
+   ]
   }
  ],
  "conflicts": [],
@@ -7081,6 +7184,22 @@
    "unresolved": [
     "Christopher"
    ]
+  },
+  {
+   "id": "IL-187-26",
+   "date": "2026-11-17",
+   "header": "Legislators Christopher J. McKimmie, Michael A. Hill, Randy R. Bradt, Shawn A Foti, Richard L. Andres, David E. Godfrey, Irene M. Myers, Jesse P. Gooch, Anthony J. Nemi, Richard E. Abbott, Michael A. Casale, Sam R. Farruggia, Jeffrey Elder, Christopher A. Speranza and Carla L. Speranza",
+   "unresolved": [
+    "given name does not match: Christopher A. Speranza"
+   ]
+  },
+  {
+   "id": "IL-188-26",
+   "date": "2026-11-17",
+   "header": "Legislators Christopher J. McK.immie, Michael A. Hill, Randy R. Bradt, Shawn A Foti, Richard L. Andres, David E. Godfrey, Irene M. Myers, Jesse P. Gooch, Anthony J. Nemi, Richard E. Abbott, Michael A. Casale, Sam R. Farruggia, Jeffrey Elder, Christopher A. Speranza and Carla L. Speranza",
+   "unresolved": [
+    "given name does not match: Christopher A. Speranza"
+   ]
   }
  ],
  "roster": [
@@ -7114,6 +7233,6 @@
   "Wydysh",
   "Zona"
  ],
- "rows_with_header": 1300,
- "skipped_title_mismatch": 10
+ "rows_with_header": 1308,
+ "skipped_title_mismatch": 11
 }

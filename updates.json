@@ -1,6 +1,16 @@
 {
- "built": "2026-12-04",
+ "built": "2026-12-07",
  "items": [
+  {
+   "id": "2026-12-08",
+   "date": "2026-12-08",
+   "title": "Dec 8, 2026: the county legislature took up 9 resolutions",
+   "summary": "On the agenda; the votes are read from the minutes once the county posts them.",
+   "kind": "meeting",
+   "url": "decisions.html#m-2026-12-08",
+   "n": 9,
+   "feed": "decisions"
+  },
   {
    "id": "meeting-2026-12-01",
    "date": "2026-12-01",
@@ -12,6 +22,16 @@
     "Warrant Report 12.1.26.pdf"
    ],
    "feed": "warrants"
+  },
+  {
+   "id": "2026-11-24",
+   "date": "2026-11-24",
+   "title": "Nov 24, 2026: the county legislature took up 4 resolutions",
+   "summary": "4 adopted; no votes against.",
+   "kind": "meeting",
+   "url": "decisions.html#m-2026-11-24",
+   "n": 4,
+   "feed": "decisions"
   },
   {
    "id": "meeting-2026-11-17",
@@ -28,11 +48,11 @@
   {
    "id": "2026-11-17",
    "date": "2026-11-17",
-   "title": "Nov 17, 2026: the county legislature took up 50 resolutions",
-   "summary": "On the agenda; the votes are read from the minutes once the county posts them.",
+   "title": "Nov 17, 2026: the county legislature took up 52 resolutions",
+   "summary": "52 adopted; no votes against.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-11-17",
-   "n": 50,
+   "n": 52,
    "feed": "decisions"
   },
   {
@@ -435,28 +455,6 @@
    "url": "briefs/warrant-report-11-18-25.html",
    "docs": [
     "Warrant Report 11.18.25.pdf"
-   ],
-   "feed": "warrants"
-  },
-  {
-   "id": "2025-11-18",
-   "date": "2025-11-18",
-   "title": "Nov 18, 2025: the county legislature took up 54 resolutions",
-   "summary": "54 adopted; no votes against.",
-   "kind": "meeting",
-   "url": "decisions.html#m-2025-11-18",
-   "n": 54,
-   "feed": "decisions"
-  },
-  {
-   "id": "meeting-2025-11-05",
-   "date": "2025-11-05",
-   "kind": "meeting",
-   "title": "Nov 5, 2025: the council approved $1,172,617 in claims",
-   "summary": "285 claims, tied to the city's printed totals to the cent.",
-   "url": "briefs/warrant-report-11-5-25.html",
-   "docs": [
-    "Warrant Report 11.5.25.pdf"
    ],
    "feed": "warrants"
   }

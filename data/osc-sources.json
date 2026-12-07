@@ -19,7 +19,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -47,7 +47,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -75,7 +75,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2024
     }
@@ -103,7 +103,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -131,7 +131,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -159,7 +159,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -187,7 +187,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -215,7 +215,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -243,7 +243,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -271,7 +271,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -299,7 +299,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -327,7 +327,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -355,7 +355,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -383,7 +383,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2024
     }
@@ -411,7 +411,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -439,7 +439,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -467,7 +467,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -495,7 +495,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -523,7 +523,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -551,7 +551,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -579,7 +579,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -593,13 +593,13 @@
    "class": "village",
    "code": "290468105490",
    "extract": {
-    "bytes": 525245,
+    "bytes": 525373,
     "path": "data/out/osc-extract-village-youngstown.csv",
-    "rows": 4197
+    "rows": 4198
    },
    "file": "village_all_years.zip",
    "name": "Village of Youngstown",
-   "rows": 4197,
+   "rows": 4198,
    "snapshot": [
     {
      "date": "2023-12-29",
@@ -607,7 +607,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -620,14 +620,14 @@
  },
  "files": {
   "city": {
-   "bytes": 12528103,
-   "downloaded": "2026-11-09",
+   "bytes": 12566259,
+   "downloaded": "2026-12-07",
    "emptyYears": [],
    "file": "city_all_years.zip",
    "firstMember": "1995_City.csv",
    "lastMember": "2026_City.csv",
    "members": 32,
-   "sha256": "7d2a492fde30409a9d55b493e7cdf0454488d462e1ebb9dba38f909830cb16b1",
+   "sha256": "a8556eec4e61b8f5dfcf9a2248e9eaa2f7894df8ce0b049fcc1d9c175b38b4bb",
    "snapshot": [
     {
      "date": "2023-12-29",
@@ -635,7 +635,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -643,8 +643,8 @@
    "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/city_all_years.zip"
   },
   "county": {
-   "bytes": 18877343,
-   "downloaded": "2026-11-09",
+   "bytes": 18877747,
+   "downloaded": "2026-12-07",
    "emptyYears": [
     2026
    ],
@@ -652,7 +652,7 @@
    "firstMember": "1995_County.csv",
    "lastMember": "2026_County.csv",
    "members": 32,
-   "sha256": "9f64eab11faabd586a7e808fd47546b1ffe1bd012bd668de833990c742d9681e",
+   "sha256": "58ca589525f58bad475dd28b92660fadb6bf9ba57a5c16c526cbbab264f8f7bc",
    "snapshot": [
     {
      "date": "2023-12-29",
@@ -660,7 +660,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -668,14 +668,14 @@
    "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/county_all_years.zip"
   },
   "schooldistrict": {
-   "bytes": 111999017,
-   "downloaded": "2026-11-09",
+   "bytes": 112029027,
+   "downloaded": "2026-12-07",
    "emptyYears": [],
    "file": "schooldistrict_all_years.zip",
    "firstMember": "1995_SchoolDistrict.csv",
    "lastMember": "2026_SchoolDistrict.csv",
    "members": 32,
-   "sha256": "0e9a1670d3dfd9fb842af638b20a8d3ea936562f8ace5140ba4151bd88ed2f53",
+   "sha256": "f464b2ad3cbb4af8b871fb244923b7d158c237671375f25a853037dc989f1c25",
    "snapshot": [
     {
      "date": "2023-12-29",
@@ -683,7 +683,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }
@@ -691,8 +691,8 @@
    "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/schooldistrict_all_years.zip"
   },
   "town": {
-   "bytes": 86298971,
-   "downloaded": "2026-11-09",
+   "bytes": 86332275,
+   "downloaded": "2026-12-07",
    "emptyYears": [
     2026
    ],
@@ -700,7 +700,7 @@
    "firstMember": "1995_Town.csv",
    "lastMember": "2026_Town.csv",
    "members": 32,
-   "sha256": "1b8c6a43640f99db0c7bfa91e58bac8929a24103b70ea69666d86861d39c6bc0",
+   "sha256": "0a374c45a195b199f81098b36c14a2990394e86e2531b2edaa1287d5830a2523",
    "snapshot": [
     {
      "date": "2023-12-29",
@@ -708,7 +708,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2025
     }
@@ -716,14 +716,14 @@
    "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/town_all_years.zip"
   },
   "village": {
-   "bytes": 46599161,
-   "downloaded": "2026-11-09",
+   "bytes": 46698254,
+   "downloaded": "2026-12-07",
    "emptyYears": [],
    "file": "village_all_years.zip",
    "firstMember": "1995_Village.csv",
    "lastMember": "2026_Village.csv",
    "members": 32,
-   "sha256": "8b37ad2279fefb540323802ca9a2c8f409f1012865a9b6e474684c9299526c64",
+   "sha256": "ac6cd13a1fd57933ce067446d1481c5efb66805007205cb81485f9e6b3980087",
    "snapshot": [
     {
      "date": "2023-12-29",
@@ -731,7 +731,7 @@
      "to": 2012
     },
     {
-     "date": "2026-10-30",
+     "date": "2026-11-30",
      "from": 2013,
      "to": 2026
     }

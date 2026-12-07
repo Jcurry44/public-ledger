@@ -1,12 +1,12 @@
 {
  "note": "Per-meeting vote-record coverage for the Niagara County Legislature. matched = every vote source was readable (native text layer, or a partial one that still covered every row); scan-recovered = image-only minutes read by local OCR (votes flagged, tallies bounded by the 15-seat chamber); scan-unreadable = image-only minutes OCR could not read; never-posted = the county posted later meetings' minutes but never this meeting's; minutes-pending = the agenda is posted and the meeting is newer than the newest minutes the county has posted, so the minutes have simply not followed yet (it is not counted as a gap, and moves to matched when they appear). Votes are parsed, never inferred - a gap is reported as a gap.",
  "totals": {
-  "minutes_frontier": "2026-10-20",
-  "resolutions": 6149,
-  "votes_matched": 5883,
-  "pct_matched": 95.7,
+  "minutes_frontier": "2026-11-24",
+  "resolutions": 6164,
+  "votes_matched": 5939,
+  "pct_matched": 96.3,
   "meetings": {
-   "matched": 163,
+   "matched": 165,
    "scan-recovered": 16,
    "never-posted": 2,
    "scan-unreadable": 2,
@@ -14,12 +14,12 @@
   },
   "rows": {
    "matched": [
-    5382,
-    5524
+    5438,
+    5580
    ],
    "minutes-pending": [
     0,
-    50
+    9
    ],
    "never-posted": [
     0,
@@ -1319,10 +1319,24 @@
   },
   {
    "date": "2026-11-17",
-   "status": "minutes-pending",
-   "res": 50,
-   "voted": 0,
+   "status": "matched",
+   "res": 52,
+   "voted": 52,
    "src": "https://www.niagaracounty.gov/Document_center/Department/G-L/Legislature/Agenda%20&%20Minutes/2026/11-17-26%20AGENDAS%20AND%20MEETINGS.pdf?t=202611121628410"
+  },
+  {
+   "date": "2026-11-24",
+   "status": "matched",
+   "res": 4,
+   "voted": 4,
+   "src": "https://www.niagaracounty.gov/Document_center/Department/G-L/Legislature/Agenda%20&%20Minutes/2026/11-24-26%20notice%20for%20special%20meeting.pdf?t=202611191636260"
+  },
+  {
+   "date": "2026-12-08",
+   "status": "minutes-pending",
+   "res": 9,
+   "voted": 0,
+   "src": "https://www.niagaracounty.gov/Document_center/Department/G-L/12-8-26%20AGENDAS%20AND%20RESOLUTIONS.pdf?t=202612031530200"
   }
  ]
 }
