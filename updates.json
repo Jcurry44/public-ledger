@@ -1,11 +1,11 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-12",
  "items": [
   {
    "id": "2026-12-08",
    "date": "2026-12-08",
-   "title": "Dec 8, 2026: the county legislature took up 9 resolutions",
-   "summary": "On the agenda; the votes are read from the minutes once the county posts them.",
+   "title": "Dec 8, 2026: 9 resolutions on the county legislature\u2019s agenda",
+   "summary": "No outcomes verified yet. Public Ledger checks the county minutes for votes.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-12-08",
    "n": 9,
@@ -21,13 +21,15 @@
    "docs": [
     "Warrant Report 12.1.26.pdf"
    ],
+   "report": "feed/meetings/2026-12-01.txt",
+   "graphic": "feed/meetings/2026-12-01.png",
    "feed": "warrants"
   },
   {
    "id": "2026-11-24",
    "date": "2026-11-24",
-   "title": "Nov 24, 2026: the county legislature took up 4 resolutions",
-   "summary": "4 adopted; no votes against.",
+   "title": "Nov 24, 2026: county legislature results for 4 resolutions",
+   "summary": "4 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-11-24",
    "n": 4,
@@ -43,13 +45,15 @@
    "docs": [
     "Warrant report 11.17.26.pdf"
    ],
+   "report": "feed/meetings/2026-11-17.txt",
+   "graphic": "feed/meetings/2026-11-17.png",
    "feed": "warrants"
   },
   {
    "id": "2026-11-17",
    "date": "2026-11-17",
-   "title": "Nov 17, 2026: the county legislature took up 52 resolutions",
-   "summary": "52 adopted; no votes against.",
+   "title": "Nov 17, 2026: county legislature results for 52 resolutions",
+   "summary": "52 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-11-17",
    "n": 52,
@@ -65,6 +69,8 @@
    "docs": [
     "Warrant Report 11.4.26.pdf"
    ],
+   "report": "feed/meetings/2026-11-04.txt",
+   "graphic": "feed/meetings/2026-11-04.png",
    "feed": "warrants"
   },
   {
@@ -78,13 +84,15 @@
     "Warrant Report 10.20.26b.pdf",
     "Warrant Report 10.20.26a.pdf"
    ],
+   "report": "feed/meetings/2026-10-20.txt",
+   "graphic": "feed/meetings/2026-10-20.png",
    "feed": "warrants"
   },
   {
    "id": "2026-10-20",
    "date": "2026-10-20",
-   "title": "Oct 20, 2026: the county legislature took up 54 resolutions",
-   "summary": "54 adopted; 1 with votes against.",
+   "title": "Oct 20, 2026: county legislature results for 54 resolutions",
+   "summary": "54 adopted. 1 had votes against.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-10-20",
    "n": 54,
@@ -101,13 +109,15 @@
     "Warrant report 10.6.26.pdf",
     "Warrant Report 10.6.26 VISA.pdf"
    ],
+   "report": "feed/meetings/2026-10-06.txt",
+   "graphic": "feed/meetings/2026-10-06.png",
    "feed": "warrants"
   },
   {
    "id": "2026-09-22",
    "date": "2026-09-22",
-   "title": "Sept 22, 2026: the county legislature took up 97 resolutions",
-   "summary": "95 adopted, 2 with no vote recorded; no votes against.",
+   "title": "Sept 22, 2026: partial county legislature results for 97 resolutions",
+   "summary": "95 adopted, 2 with an unverified outcome. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-09-22",
    "n": 97,
@@ -123,6 +133,8 @@
    "docs": [
     "Warrant report 9.15.26.pdf"
    ],
+   "report": "feed/meetings/2026-09-15.txt",
+   "graphic": "feed/meetings/2026-09-15.png",
    "feed": "warrants"
   },
   {
@@ -136,6 +148,8 @@
     "warrant report 9.1.26.pdf",
     "warrant report 9.1.26 - VISA.pdf"
    ],
+   "report": "feed/meetings/2026-09-01.txt",
+   "graphic": "feed/meetings/2026-09-01.png",
    "feed": "warrants"
   },
   {
@@ -148,6 +162,8 @@
    "docs": [
     "Warrant report 8.18.26.pdf"
    ],
+   "report": "feed/meetings/2026-08-18.txt",
+   "graphic": "feed/meetings/2026-08-18.png",
    "feed": "warrants"
   },
   {
@@ -161,13 +177,15 @@
     "Warrant report 8.4.26.pdf",
     "Warrant report 8.4.26 VISA.pdf"
    ],
+   "report": "feed/meetings/2026-08-04.txt",
+   "graphic": "feed/meetings/2026-08-04.png",
    "feed": "warrants"
   },
   {
    "id": "2026-08-04",
    "date": "2026-08-04",
-   "title": "Aug 4, 2026: the county legislature took up 62 resolutions",
-   "summary": "61 adopted, 1 with no vote recorded; no votes against.",
+   "title": "Aug 4, 2026: partial county legislature results for 62 resolutions",
+   "summary": "61 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-08-04",
    "n": 62,
@@ -183,6 +201,8 @@
    "docs": [
     "Warrant Report 7.21.26.pdf"
    ],
+   "report": "feed/meetings/2026-07-21.txt",
+   "graphic": "feed/meetings/2026-07-21.png",
    "feed": "warrants"
   },
   {
@@ -196,6 +216,8 @@
     "Warrant report 7.7.26.pdf",
     "Warrant Report 7.7.26 - VISA.pdf"
    ],
+   "report": "feed/meetings/2026-07-07.txt",
+   "graphic": "feed/meetings/2026-07-07.png",
    "feed": "warrants"
   },
   {
@@ -208,13 +230,15 @@
    "docs": [
     "Warrant Report 6.16.26.pdf"
    ],
+   "report": "feed/meetings/2026-06-16.txt",
+   "graphic": "feed/meetings/2026-06-16.png",
    "feed": "warrants"
   },
   {
    "id": "2026-06-16",
    "date": "2026-06-16",
-   "title": "June 16, 2026: the county legislature took up 54 resolutions",
-   "summary": "53 adopted, 1 with no vote recorded; 1 with votes against.",
+   "title": "June 16, 2026: partial county legislature results for 54 resolutions",
+   "summary": "53 adopted, 1 with an unverified outcome. 1 had votes against.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-06-16",
    "n": 54,
@@ -231,13 +255,15 @@
     "Warrant Report 6.2.26.pdf",
     "Warrant Report 6.2.26 VISA.pdf"
    ],
+   "report": "feed/meetings/2026-06-02.txt",
+   "graphic": "feed/meetings/2026-06-02.png",
    "feed": "warrants"
   },
   {
    "id": "2026-05-28",
    "date": "2026-05-28",
-   "title": "May 28, 2026: the county legislature took up 3 resolutions",
-   "summary": "2 adopted, 1 with no vote recorded; no votes against.",
+   "title": "May 28, 2026: partial county legislature results for 3 resolutions",
+   "summary": "2 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-05-28",
    "n": 3,
@@ -253,13 +279,15 @@
    "docs": [
     "Warrant Report 5.19.26.pdf"
    ],
+   "report": "feed/meetings/2026-05-19.txt",
+   "graphic": "feed/meetings/2026-05-19.png",
    "feed": "warrants"
   },
   {
    "id": "2026-05-19",
    "date": "2026-05-19",
-   "title": "May 19, 2026: the county legislature took up 38 resolutions",
-   "summary": "38 adopted; no votes against.",
+   "title": "May 19, 2026: county legislature results for 38 resolutions",
+   "summary": "38 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-05-19",
    "n": 38,
@@ -276,13 +304,15 @@
     "Warrant Report 5.5.26.pdf",
     "Warrant Report 5.5.26 - VISA.pdf"
    ],
+   "report": "feed/meetings/2026-05-05.txt",
+   "graphic": "feed/meetings/2026-05-05.png",
    "feed": "warrants"
   },
   {
    "id": "2026-05-05",
    "date": "2026-05-05",
-   "title": "May 5, 2026: the county legislature took up 10 resolutions",
-   "summary": "10 adopted; no votes against.",
+   "title": "May 5, 2026: county legislature results for 10 resolutions",
+   "summary": "10 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-05-05",
    "n": 10,
@@ -298,13 +328,15 @@
    "docs": [
     "Warrant Report 4.21.26.pdf"
    ],
+   "report": "feed/meetings/2026-04-21.txt",
+   "graphic": "feed/meetings/2026-04-21.png",
    "feed": "warrants"
   },
   {
    "id": "2026-04-21",
    "date": "2026-04-21",
-   "title": "Apr 21, 2026: the county legislature took up 67 resolutions",
-   "summary": "67 adopted; no votes against.",
+   "title": "Apr 21, 2026: county legislature results for 67 resolutions",
+   "summary": "67 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-04-21",
    "n": 67,
@@ -321,13 +353,15 @@
     "Warrant Report 4.7.26.pdf",
     "Warrant Report 4.7.26 VISA.pdf"
    ],
+   "report": "feed/meetings/2026-04-07.txt",
+   "graphic": "feed/meetings/2026-04-07.png",
    "feed": "warrants"
   },
   {
    "id": "2026-03-24",
    "date": "2026-03-24",
-   "title": "Mar 24, 2026: the county legislature took up 82 resolutions",
-   "summary": "82 adopted; no votes against.",
+   "title": "Mar 24, 2026: county legislature results for 82 resolutions",
+   "summary": "82 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-03-24",
    "n": 82,
@@ -343,6 +377,8 @@
    "docs": [
     "Warrant Report 3.17.26.pdf"
    ],
+   "report": "feed/meetings/2026-03-17.txt",
+   "graphic": "feed/meetings/2026-03-17.png",
    "feed": "warrants"
   },
   {
@@ -355,6 +391,8 @@
    "docs": [
     "Warrant Report 3.3.26 - 2026.pdf"
    ],
+   "report": "feed/meetings/2026-03-03.txt",
+   "graphic": "feed/meetings/2026-03-03.png",
    "feed": "warrants"
   },
   {
@@ -367,13 +405,15 @@
    "docs": [
     "Warrant Report 2.17.26 - 2026.pdf"
    ],
+   "report": "feed/meetings/2026-02-17.txt",
+   "graphic": "feed/meetings/2026-02-17.png",
    "feed": "warrants"
   },
   {
    "id": "2026-02-17",
    "date": "2026-02-17",
-   "title": "Feb 17, 2026: the county legislature took up 74 resolutions",
-   "summary": "74 adopted; no votes against.",
+   "title": "Feb 17, 2026: county legislature results for 74 resolutions",
+   "summary": "74 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-02-17",
    "n": 74,
@@ -390,6 +430,8 @@
     "Warrant Report 2.3.26-2025 Charges.pdf",
     "Warrant Report 2.3.26-2026 Charges.pdf"
    ],
+   "report": "feed/meetings/2026-02-03.txt",
+   "graphic": "feed/meetings/2026-02-03.png",
    "feed": "warrants"
   },
   {
@@ -402,13 +444,15 @@
    "docs": [
     "Warrant Report 1.20.26 - 2026.pdf"
    ],
+   "report": "feed/meetings/2026-01-20.txt",
+   "graphic": "feed/meetings/2026-01-20.png",
    "feed": "warrants"
   },
   {
    "id": "2026-01-20",
    "date": "2026-01-20",
-   "title": "Jan 20, 2026: the county legislature took up 45 resolutions",
-   "summary": "45 adopted; no votes against.",
+   "title": "Jan 20, 2026: county legislature results for 45 resolutions",
+   "summary": "45 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2026-01-20",
    "n": 45,
@@ -417,8 +461,8 @@
   {
    "id": "2025-12-09",
    "date": "2025-12-09",
-   "title": "Dec 9, 2025: the county legislature took up 13 resolutions",
-   "summary": "12 adopted, 1 rejected; 2 with votes against.",
+   "title": "Dec 9, 2025: county legislature results for 13 resolutions",
+   "summary": "12 adopted, 1 rejected. 2 had votes against.",
    "kind": "meeting",
    "url": "decisions.html#m-2025-12-09",
    "n": 13,
@@ -434,13 +478,15 @@
    "docs": [
     "Warrant Report 12.2.25.pdf"
    ],
+   "report": "feed/meetings/2025-12-02.txt",
+   "graphic": "feed/meetings/2025-12-02.png",
    "feed": "warrants"
   },
   {
    "id": "2025-12-02",
    "date": "2025-12-02",
-   "title": "Dec 2, 2025: the county legislature took up 21 resolutions",
-   "summary": "21 adopted; no votes against.",
+   "title": "Dec 2, 2025: county legislature results for 21 resolutions",
+   "summary": "21 adopted. No opposing votes among the verified results.",
    "kind": "meeting",
    "url": "decisions.html#m-2025-12-02",
    "n": 21,
@@ -456,6 +502,8 @@
    "docs": [
     "Warrant Report 11.18.25.pdf"
    ],
+   "report": "feed/meetings/2025-11-18.txt",
+   "graphic": "feed/meetings/2025-11-18.png",
    "feed": "warrants"
   }
  ]

@@ -1,0 +1,262 @@
+@media screen{
+/* Shared ink, paper and data accents. The print styles keep their own palette. */
+:root {
+  --pl-navy:#102b47;
+  --pl-lede:linear-gradient(106deg,#102b47 0%,#173c58 63%,#16505d 125%);
+  --pl-white:#fffcf6;
+  --pl-pale:#d7e6ee;
+  --pl-mint:#9fe4d7;
+  --pl-gold:#fac77d;
+  --pl-hairline:#e1f1fa42;
+  --pl-teal:#12696b;
+  --pl-amber:#995b0b;
+  --pl-edge:inset 0 0 0 1px #cedce71c,0 2px 3px #102b4712;
+}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme="light"]) {--pl-teal:var(--pl-mint);--pl-amber:var(--pl-gold)}
+}
+:root[data-theme="dark"] {--pl-teal:var(--pl-mint);--pl-amber:var(--pl-gold)}
+.pl-mast .pl-edition {
+  color:var(--pl-teal);
+  border-color:color-mix(in srgb,var(--pl-teal) 32%,transparent);
+  background:color-mix(in srgb,var(--pl-teal) 6%,var(--card));
+}
+.pl-mast .pl-dateline .pl-fol {text-decoration-color:var(--pl-amber)}
+main .pl-kick,main .pl-kick a {color:var(--pl-amber)}
+main h1.pl-h1 {letter-spacing:-.035em}
+main .pl-toc a[aria-current],main .pl-toc .on>a {border-color:var(--pl-amber)}
+main .pl-btns .pl-btn {border-radius:9px}
+@media (hover:hover) {
+  .pl-mast .pl-mark:hover,.pl-foot a:hover {color:var(--pl-teal)}
+}
+
+/* Shared city views can be entered through an anchor on the front page, too.
+   Keep this sheet scoped to their actual sections and the two standalone pages. */
+@media(max-width:420px) {
+  /* The section heading is directly below this rail. Retain the current name in the button's accessible label. */
+  :root[data-home] .rail.pl-sn .pl-sec-cur {
+    position:absolute;
+    width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);
+  }
+  :root[data-home] .rail.pl-sn .pl-sec-btn {justify-content:flex-end}
+  :root[data-home] .rail.pl-sn .rhome {border-right:0}
+}
+#secs > :is(#taxes,#explore,#money,#recon) > .sched,
+#main .fo-report .fo-date,
+#main .pl-om-page label,
+#explore #qForm .q-l,
+#main #sQL .pl-om-h {
+  color:var(--pl-amber);
+  font:600 12px/1.4 var(--font-sans);
+  text-transform:uppercase;
+  letter-spacing:.095em;
+}
+#secs > :is(#taxes,#explore,#money) {padding-top:clamp(18px,2vw,26px)}
+#secs > :is(#taxes,#explore,#recon) > h2,
+#secs > #money .fh2 h2,
+#main:has(> .pl-om-page,> .fo-report) .head h1.pl-h1 {
+  font:600 clamp(28px,3.3vw,44px)/1.12 var(--font-serif);
+  letter-spacing:-.035em;
+  text-wrap:balance;
+  margin:0 0 10px;
+}
+#secs > #money .fh2 h2 {font-size:clamp(25px,2.9vw,39px);max-width:37ch}
+#secs > :is(#explore,#recon) > .lede,
+#secs > #money .fh2 .lede,
+#main .fo-top .fo-lede {max-width:86ch;font-size:16px;line-height:1.48;color:var(--muted);margin:0 0 16px}
+#secs > #money .fh2 {align-items:flex-end;gap:0 16px;margin-bottom:16px}
+#secs > #money .fh2 .lede {margin-bottom:0}
+#secs > #money .fh2 .lede-x {flex:none}
+#secs > :is(#taxes,#explore,#money,#recon) :is(.panel,.fcard,.tbox,.rf),
+#main .fo-how {border-radius:14px;box-shadow:none}
+
+/* The same dark reading surface for a single answer or task on each page. */
+#money #hero,
+#taxes #tbOut .tb-total,
+#explore #qForm,
+#recon .gatebox,
+#main .fo-report,
+#main .pl-om-page {
+  background:var(--pl-lede);
+  color:var(--pl-white);
+  border:0;
+  border-radius:clamp(12px,1.2vw,16px);
+  box-shadow:inset 0 0 0 1px #c8eaf21a,0 1px 3px #091c2d1f;
+}
+#explore #qForm,
+#taxes #tbOut .tb-total,
+#recon .gatebox,
+#main .fo-report,
+#main .pl-om-page {padding:clamp(16px,2vw,26px) clamp(16px,2.4vw,32px)}
+#recon .gatebox a,#explore #qForm a,#main #council-report a {
+  color:var(--pl-mint);
+  text-decoration-color:currentColor;
+  text-underline-offset:3px;
+}
+#recon .gatebox :focus-visible,#explore #qForm :focus-visible,
+#main #council-report :focus-visible,#main .pl-om-page input:focus {
+  outline:2px solid var(--pl-gold);
+  outline-offset:2px;
+}
+
+/* Home estimate. Keep the controls in light/dark paper and the comparison
+   bands in their own categorical colors, consistent with the historical chart. */
+#secs #taxes > .panel[data-hgroup="tax"] {padding:0;background:none;border:0;box-shadow:none}
+#taxes > .panel[data-hgroup="tax"] > h3 {display:flex;flex-flow:row wrap;align-items:baseline;gap:2px 14px;justify-content:space-between;margin:4px 0 0}
+#taxes > .panel[data-hgroup="tax"] > .sub {max-width:none;margin:3px 0 14px}
+#secs #taxes #tbYear {color:var(--pl-amber);margin:0;white-space:nowrap;width:auto;flex-basis:auto}
+#taxes #tbFind .combo input,#taxes #tbValue {font-size:17px}
+#taxes #tbFind .combo input {background:var(--card)}
+#taxes #tbFind .opts li span {white-space:normal;overflow-wrap:anywhere}
+#taxes .tb-top {align-items:start}
+#taxes .tb-controls > :is(.tb-vrow,#tbCity) {align-self:stretch}
+#taxes .tb-controls > #tbCity {max-width:100%}
+#taxes .tb-top #tbFind {margin-top:0}
+#taxes .tb-pre .pill.on {background:var(--pl-navy);color:var(--pl-white);border-color:var(--pl-teal)}
+#taxes #tbOut .tb-total {margin:4px 0 16px}
+#taxes #tbOut .tb-total .tb-close {
+  font:600 clamp(32px,3.65vw,48px)/1.1 var(--font-serif);
+  letter-spacing:-.035em;
+  white-space:normal;overflow-wrap:anywhere;
+  color:var(--pl-white);padding:0;border:0;
+}
+#taxes #tbOut .tb-total small {color:var(--pl-mint);font-size:16px;line-height:1.42;margin-top:6px}
+#taxes #tbOut .tb-total .tb-basis {color:var(--pl-pale);font-size:14px}
+#taxes #tbOut .tb-part .v {font:600 21px/1.25 var(--font-serif)}
+#taxes #tbOut .tb-parts {margin-block:12px}
+@media (min-width:760px) {
+  #taxes #tbOut .tb-total {display:grid;grid-template-columns:minmax(22%,max-content) 1fr;gap:6px clamp(20px,2.6vw,36px);align-items:center}
+  #taxes #tbOut .tb-total .tb-close {grid-row:1/3;border-right:1px solid var(--pl-hairline);padding-right:24px}
+  #taxes #tbOut .tb-total small {margin:0}
+}
+@media (max-width:640px) {
+  #taxes .tb-top {margin:0}
+  #taxes .tb-controls {gap:6px}
+  #taxes #tbFind .tb-src {font-size:14px;line-height:1.45}
+  #taxes .tb-vrow {gap:6px;width:100%}
+  #taxes .tb-vrow .tb-val {flex:1;min-width:122px}
+  #taxes .tb-vrow #tbValue {min-width:0;width:100%;max-width:12ch}
+  #taxes .tb-pre {gap:4px}
+  #taxes .tb-pre .pill {padding-inline:8px}
+  #taxes #tbCity {width:100%}
+}
+
+/* Annual filings. Keep the revenue/expenditure distinction visible for all years. */
+#money #hero > :is(.fs-c,.fs-y){border-color:var(--pl-hairline);background:transparent}
+#money #hero .fs-c {padding-block:clamp(14px,2vw,28px)}
+#money #hero .fs-n {color:var(--pl-white);font-size:clamp(21px,2.36vw,32px);line-height:1.18;letter-spacing:-.03em}
+#money #hero #heroRev {color:var(--pl-mint)}
+#money #hero #heroExp {color:var(--pl-gold)}
+#money #hero :is(.fs-l,#heroNote,#heroNetK) {color:var(--pl-pale);line-height:1.4}
+#money #hero .fs-l {margin-top:6px}
+@media(hover:hover) {
+  #money #hero .fs-c:hover {background:#effaff0c}
+}
+#money #hero .fs-y :is(button,select){background:#0a1b303d;border:1px solid #cbe2eb77;color:var(--pl-white);color-scheme:dark}
+#money #hero .fs-y option {background:var(--pl-navy);color:var(--pl-white)}
+@media(hover:hover) {
+  #money #hero .fs-y button:enabled:hover {background:#effaff1f}
+}
+#money #hero .fs-y button:disabled {opacity:.58}
+#money #hero :focus-visible {outline:2px solid var(--pl-gold);outline-offset:-3px}
+@media (max-width:640px){
+  #secs #money .fh2 {align-items:start;gap:0;margin-bottom:8px}
+  #secs #money .fh2 .lede-x {position:relative;min-height:46px;margin:14px 0 0}
+  #money #hero .fs-n {font-size:clamp(17px,5.33vw,24px)}
+  #money #hero .fs-c {padding-inline:clamp(10px,3vw,16px)}
+}
+
+/* Claim search stays above the actual rows on both phones and wide screens. */
+#explore #qForm {flex:1 1 100%;gap:6px;box-sizing:border-box}
+#secs > #explore > .lede {max-width:105ch}
+#explore #qForm .q-l,#main .pl-om-page label {color:var(--pl-gold)}
+#explore #qForm #qHint,#main .pl-om-page .pl-om-hint {color:var(--pl-pale);line-height:1.45}
+#explore #qForm #q,#main .pl-om-page #sQ {
+  color:var(--pl-navy);background:var(--pl-white);border:1px solid #fff3;
+  min-height:46px;padding:8px 14px;font-size:17px;border-radius:9px;color-scheme:light;
+}
+#main .pl-om-page #sQ::placeholder {color:#516375}
+#explore #rowsFirst .rf-h {margin:4px 0 8px;font-weight:500}
+#explore #rowsFirst :is(.rf-v,.rf-p) {font-weight:600;font-size:16px}
+#explore #rowsFirst .rf-s {color:var(--pl-teal)}
+@media(hover:hover) {
+  #explore #rowsFirst .rf-a:hover {background:color-mix(in srgb,var(--pl-teal) 7%,var(--card))}
+}
+@media(min-width:840px){
+  #explore #qForm {display:grid;grid-template-columns:2fr 3fr;column-gap:24px;align-items:center}
+  #explore #qForm #q {grid-column:2;grid-row:1/3;min-height:50px}
+  #explore #filtWrap select {flex:1 1 26%;min-height:42px}
+  #explore #filtWrap .pill {min-height:42px;padding-inline:16px}
+  #explore #rowsFirst .rf-a {grid-template-columns:1.2fr 1.25fr minmax(160px,auto) minmax(112px,auto);align-items:center;padding:15px 20px;gap:16px}
+  #explore #rowsFirst .rf-d {grid-column:2;grid-row:1}
+  #explore #rowsFirst .rf-s {grid-column:3;grid-row:1;margin:0}
+  #explore #rowsFirst .rf-v {grid-column:4;grid-row:1;text-align:right}
+}
+
+/* Verification. The verdict and coverage dates can be compared side by side. */
+#secs #recon {background:none;border:0;padding:0;margin:24px 0 16px;box-shadow:none}
+#secs #recon > .sched {display:none}
+#recon .gatebox {margin:0 0 20px}
+#recon .gatebox .gateline {
+  background:transparent;box-shadow:none;border:0;padding:0;margin:0;color:var(--pl-mint);
+  font-size:16px;line-height:1.52;max-width:none;
+}
+#recon .gatebox .gateline a {color:var(--pl-white)}
+#recon .gatebox :is(.recline,.recline .pl-sep,#lastRun,.tailx){color:var(--pl-pale);max-width:none}
+#recon .gatebox :is(b,summary) {color:var(--pl-white)}
+#recon .gatebox .recline {margin-top:16px;align-content:start}
+#recon .gatebox .recline>span::after {color:var(--pl-pale)}
+#recon .gatebox #lastRunFold {grid-column:1/-1;border-top:1px solid var(--pl-hairline);padding-top:10px}
+#recon .gatebox #lastRunFold>summary,#recon .gatebox #lastRunFold>summary b {color:var(--pl-gold)}
+#recon .gatebox details summary::before,#recon .gatebox details summary::after,
+#recon .gatebox details summary::marker {color:var(--pl-gold)}
+#recon .gatebox .tailx,#recon .gatebox .tailx>summary {border-color:var(--pl-hairline)}
+#recon .gatebox details.tailx>p {color:var(--pl-pale)}
+@media(min-width:840px){
+  #recon .gatebox {display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+  #recon .gatebox .recline {margin:0;border-left:1px solid var(--pl-hairline);padding-left:28px}
+}
+
+/* Search. The initial directory uses the available width. Live results stay
+   in one list so keyboard order agrees with visual order. */
+#main:has(> .pl-om-page) > :is(.head,.pl-om-page,#sQL) {width:100%;max-width:none;box-sizing:border-box}
+#main .pl-om-page {margin:16px 0 12px}
+#main .pl-om-page label {margin-bottom:10px}
+#main .pl-om-page .pl-om-hint {margin:10px 0 0;font-size:15px}
+#main #sQL .pl-om-h {padding:10px 0 6px;margin:0}
+#main #sQL .pl-om-g {margin-top:0}
+#main #sQL .pl-om-r {padding:12px 14px;border-bottom:1px solid var(--rule);border-radius:0}
+#main #sQL .pl-om-r[aria-selected=true] {box-shadow:inset 3px 0 var(--pl-teal)}
+#main #sQL .pl-om-v {color:var(--pl-teal)}
+@media (min-width:720px) {
+  #main:has(#sQ:placeholder-shown) #sQL .pl-om-g {display:grid;gap:0 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+  #main:has(#sQ:placeholder-shown) #sQL .pl-om-h {grid-column:1/-1}
+}
+
+/* The latest council report reads as one summary, with links to older reports
+   kept in their existing disclosure. */
+#main .fo-report {margin:0 0 22px}
+#main .fo-report .fo-date {color:var(--pl-gold);margin:0 0 8px;text-wrap:balance}
+#main .fo-report .fo-date time {white-space:nowrap}
+#main .fo-report h2.pl-h2 {font:600 clamp(24px,2.8vw,38px)/1.14 var(--font-serif);color:var(--pl-white);letter-spacing:-.03em;text-wrap:balance}
+#main .fo-report .fo-summary {color:var(--pl-pale);font-size:15px}
+#main .fo-pair {gap:12px 32px}
+#main .fo-pair section {border-top-color:var(--pl-hairline);padding:14px 0 0}
+#main .fo-pair h3,#main .fo-report summary {color:var(--pl-white)}
+#main .fo-pair p {color:var(--pl-pale);font-size:15px}
+#main .fo-pair strong {color:var(--pl-mint);font:600 clamp(21px,2vw,26px)/1.25 var(--font-serif)}
+#main #council-report .fo-pair a {color:var(--pl-white);text-decoration-color:var(--pl-mint);font-size:15px}
+#main .fo-links {border-top:1px solid var(--pl-hairline);padding-top:6px;gap:0 18px}
+#main .fo-files {font-size:15px}
+#main .fo-report .fo-history li {border-color:var(--pl-hairline)}
+#main .fo-log .fo-when time {color:var(--pl-teal)}
+@media(max-width:640px){
+  #main:has(> .pl-om-page,> .fo-report) {padding-top:20px}
+  #main .fo-report .fo-date {font-size:12px;letter-spacing:.045em}
+  #main .fo-pair {gap:6px;margin:12px 0 8px}
+  #main .fo-pair section {padding-top:10px}
+  #main .fo-pair p {margin:2px 0}
+  #main .fo-links,#main .fo-history li {gap:0 14px;font-size:14px}
+}
+
+}

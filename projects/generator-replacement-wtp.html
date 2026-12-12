@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Generator Replacement – WTP | Public Ledger</title>
+<meta name="description" content="North Tonawanda approved $951,622.74 for Generator Replacement – WTP across 23 bills through Dec 1, 2026. See each source page.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Public Ledger">
+<meta property="og:title" content="Generator Replacement – WTP | Public Ledger">
+<meta property="og:description" content="North Tonawanda approved $951,622.74 for Generator Replacement – WTP across 23 bills through Dec 1, 2026. See each source page.">
+<meta property="og:url" content="https://jcurry44.github.io/public-ledger/projects/generator-replacement-wtp.html">
+<meta property="og:image" content="https://jcurry44.github.io/public-ledger/og/projects/generator-replacement-wtp.png?v=2026-12-01-95162274">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Generator Replacement – WTP | Public Ledger">
+<meta name="twitter:description" content="North Tonawanda approved $951,622.74 for Generator Replacement – WTP across 23 bills through Dec 1, 2026. See each source page.">
+<meta name="twitter:image" content="https://jcurry44.github.io/public-ledger/og/projects/generator-replacement-wtp.png?v=2026-12-01-95162274">
+<meta property="og:image:alt" content="North Tonawanda approved $951,622.74 for Generator Replacement – WTP across 23 bills through Dec 1, 2026. See each source page.">
+<meta name="twitter:image:alt" content="North Tonawanda approved $951,622.74 for Generator Replacement – WTP across 23 bills through Dec 1, 2026. See each source page.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1b3a5c">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0c0f">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b3a5c'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='34' fill='%23f6f4ef'%3EPL%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem("pl-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}
+
+(function(){
+var D=document, PL=window.PL=window.PL||{};
+if(PL.share) return;
+function coarse(){ try{ return matchMedia('(pointer:coarse)').matches; }catch(e){ return false; } }
+var tt=null, tc=null;
+function toastEl(){
+var t=D.getElementById('plToast');
+if(!t){ t=D.createElement('div'); t.className='pl-toast'; t.id='plToast'; t.setAttribute('role','status'); t.setAttribute('aria-live','polite');
+t.setAttribute('data-pl-keep',''); (D.body||D.documentElement).appendChild(t); t._plNew=1; }
+return t;
+}
+PL.toast=function(msg,ms){
+var t=toastEl(), wait=t._plNew?40:0; t._plNew=0;
+setTimeout(function(){ clearTimeout(tt); clearTimeout(tc); t.textContent=msg; t.classList.add('show');
+tt=setTimeout(function(){ t.classList.remove('show'); tc=setTimeout(function(){ t.textContent=''; },400); },ms||2600); },wait);
+};
+var box=null;
+function field(s){
+if(!box){
+box=D.createElement('div'); box.className='pl-cpf'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Copy it from here');
+box.setAttribute('data-pl-keep','');
+box.innerHTML='<input class="pl-cpf-i" readonly aria-label="The text to copy"><button type="button" class="pl-pill pl-cpf-x">Done</button>';
+D.body.appendChild(box);
+box.querySelector('button').addEventListener('click',shut);
+box.addEventListener('keydown',function(e){ if(e.key==='Escape'){ e.preventDefault(); e.stopPropagation(); shut(); } });
+}
+var i=box.querySelector('input');
+if(box.hidden!==false||!box._back) box._back=D.activeElement;
+i.value=s; box.hidden=false; i.focus(); i.select(); try{ i.setSelectionRange(0,s.length); }catch(e){}
+}
+function shut(){ if(!box) return; box.hidden=true; var b=box._back; box._back=null; if(b&&b.focus&&D.documentElement.contains(b)) b.focus(); }
+function linkish(s){ return /^(https?:|mailto:|\.{0,2}\/|[\w.-]+\.html\b)/i.test(s); }
+PL.copyText=function(s,msg){
+s=String(s); var lk=linkish(s);
+return new Promise(function(res){
+function ok(){ PL.toast(msg||(lk?'Link copied':'Copied')); res(true); }
+function legacy(){
+var a=D.activeElement, ta=D.createElement('textarea'), did=false;
+ta.value=s; ta.setAttribute('readonly',''); ta.style.cssText='position:fixed;left:-9999px;top:0;opacity:0';
+D.body.appendChild(ta); ta.select();
+try{ did=D.execCommand('copy'); }catch(e){}
+D.body.removeChild(ta);
+if(a&&a.focus){ try{ a.focus({preventScroll:true}); }catch(e){} }
+if(did){ ok(); return; }
+field(s);
+PL.toast('Couldn’t copy: '+(lk?'the link':'the text')+' is selected, '+(coarse()?'press and hold it to copy':'copy it with your keyboard'),7000);
+res(false);
+}
+if(navigator.clipboard&&navigator.clipboard.writeText){ try{ navigator.clipboard.writeText(s).then(ok,legacy); }catch(e){ legacy(); } }
+else legacy();
+});
+};
+PL.focusTo=function(el,o){
+o=o||{}; if(typeof el==='string') el=D.querySelector(el); if(!el) return null;
+var H='h1,h2,h3,h4,h5,h6,[role=heading]', t=el.matches&&el.matches(H)?el:[].filter.call(el.querySelectorAll(H),function(h){ return h.getClientRects().length; })[0]||el;
+if(!t.hasAttribute('tabindex')) t.setAttribute('tabindex','-1');
+t.focus({preventScroll:true});
+if(o.scroll){ var r=D.querySelector('.rail'), h=r&&getComputedStyle(r).position==='sticky'?r.offsetHeight:0;
+window.scrollTo({top:Math.max(0,t.getBoundingClientRect().top+window.scrollY-h-12),behavior:'instant'}); }
+return t;
+};
+var SITE='https://jcurry44.github.io/public-ledger/';
+function siteRoot(){
+var m=D.querySelector('header.pl-mast[data-root]'), here=location.href.split('#')[0].split('?')[0];
+if(m) return new URL(m.getAttribute('data-root')||'./',here);
+var c=D.querySelector('link[rel=canonical]'), h=c&&c.getAttribute('href')||'';
+if(h.indexOf(SITE)!==0) return null;
+var path=h.slice(SITE.length), lp=new URL(here).pathname;
+if(!path) return new URL(lp.replace(/[^\/]*$/,''),here);
+return lp.slice(-path.length)===path?new URL(lp.slice(0,lp.length-path.length),here):null;
+}
+PL.canonURL=function(u){
+var here=location.href, x;
+try{ x=new URL(u||here,here); }catch(e){ return u||here; }
+if(x.href.indexOf(SITE)===0) return x.href;
+var r=null; try{ r=siteRoot(); }catch(e){ r=null; }
+if(!r||x.protocol!==r.protocol||x.host!==r.host||x.pathname.indexOf(r.pathname)!==0) return x.href;
+var rel=x.pathname.slice(r.pathname.length);
+return SITE+(rel==='index.html'?'':rel)+x.search+x.hash;
+};
+PL.share=function(o){
+o=o||{};
+var url=PL.canonURL(o.url||location.href), data={title:o.title||D.title,url:url}, sheet=!!navigator.share&&!navigator.webdriver&&coarse();
+if(o.text) data.text=o.text;
+try{ if(sheet&&navigator.canShare&&!navigator.canShare(data)) sheet=false; }catch(e){ sheet=false; }
+function copy(){ return PL.copyText(url,'Link copied').then(function(k){ return k?'copied':'selected'; }); }
+if(!sheet) return copy();
+return navigator.share(data).then(function(){ PL.toast('Shared'); return 'shared'; },
+function(e){ return e&&e.name==='AbortError'?'cancelled':copy(); });
+};
+PL.shareLink=function(title,url){ return PL.share({title:title,url:url||location.href}); };      
+var ON='This part of the page didn’t load: the connection may have dropped.', OFF='You’re offline: this part needs a connection.';
+function said(){ return navigator.onLine===false?OFF:ON; }
+var KEEP=/^(TABLE|TBODY|THEAD|TFOOT|TR|UL|OL|DL|SELECT|svg|g)$/;
+PL.dataFail=function(el,retry,o){
+if(typeof el==='string') el=D.querySelector(el);
+el=el||D.getElementById('main')||D.body; o=o||{};
+var b=D.createElement('div'), p=D.createElement('p'), k=D.createElement('button'), beside=!o.head&&KEEP.test(el.tagName);
+b.className='pl-fail'; b.setAttribute('role','status'); p.className='pl-fail-t'; p.textContent=said();
+k.type='button'; k.className='pl-pill pl-fail-b'; k.textContent='Try again'; b.appendChild(p); b.appendChild(k);
+function reset(){ if(b.isConnected){ k.disabled=false; k.textContent='Try again'; p.textContent=said(); } }
+k.addEventListener('click',function(){
+if(typeof retry!=='function'){ location.reload(); return; }
+k.disabled=true; k.textContent='Trying again…';
+var t=setTimeout(reset,10000), r;
+try{ r=retry(); }catch(e){ clearTimeout(t); reset(); return; }
+if(r&&typeof r.then==='function') r.then(function(){ clearTimeout(t); if(beside&&b.isConnected) b.remove(); },function(){ clearTimeout(t); reset(); });
+else if(beside&&el.childNodes.length){ clearTimeout(t); b.remove(); }
+});
+if(o.head) el.insertBefore(b,el.firstChild);
+else if(beside){ var at=/^(TBODY|THEAD|TFOOT|TR)$/.test(el.tagName)?el.closest('table'):el.tagName==='g'?el.ownerSVGElement:el; at=at||el;
+var x=at.previousElementSibling; if(x&&x.className==='pl-fail') x.remove(); el.innerHTML=''; at.parentNode.insertBefore(b,at); }
+else{ el.innerHTML=''; el.appendChild(b); }
+try{ b.dispatchEvent(new CustomEvent('pl:fail',{bubbles:true})); }catch(e){}
+return b;
+};
+PL.LOADMS=15000;
+PL.getJSON=function(url){
+var ac=typeof AbortController==='function'?new AbortController():null, tm=null;
+var late=new Promise(function(res,rej){ tm=setTimeout(function(){ try{ if(ac) ac.abort(); }catch(e){}
+rej(new Error(url+' did not arrive in '+Math.round(PL.LOADMS/1000)+' s')); },PL.LOADMS); });
+var got=fetch(url,ac?{signal:ac.signal}:undefined).then(function(r){ if(!r.ok) throw new Error(url+' '+r.status); return r.json(); });
+return Promise.race([got,late]).then(function(v){ clearTimeout(tm); return v; },function(e){ clearTimeout(tm); throw e; });
+};
+PL.loadJSON=function(url,part,retry){
+function go(){ if(location.protocol==='file:') return Promise.reject(new Error(url));
+return PL.getJSON(url); }
+return go().catch(function(e){ if(part) PL.dataFail(part,typeof retry==='function'?retry:null); throw e; });
+};
+function reword(){ [].forEach.call(D.querySelectorAll('.pl-fail'),function(b){ var k=b.querySelector('button'), p=b.querySelector('.pl-fail-t');
+if(p&&!(k&&k.disabled)) p.textContent=said(); }); }
+addEventListener('online',reword); addEventListener('offline',reword);
+var miss=[], tm=null;
+function sweep(){
+tm=null; var list=miss; miss=[];
+if(!list.length||D.querySelector('.pl-fail,[data-pl-retry]')||D.documentElement.hasAttribute('data-pl-failed')) return;
+var main=D.getElementById('main')||D.querySelector('main'), done=[];
+list.forEach(function(s){ var t=(s.closest&&(s.closest('[data-part]')||s.closest('main section')))||main;
+if(!t||done.indexOf(t)>=0) return; done.push(t); place(t); });
+}
+function layerOpen(){ var a=D.querySelectorAll('[aria-modal=true]'), i, r;
+for(i=0;i<a.length;i++){ r=a[i].getBoundingClientRect(); if(r.width>0&&r.height>0&&getComputedStyle(a[i]).visibility!=='hidden') return a[i]; } return null; }
+function place(t){
+var m=layerOpen();
+if(!m||m.contains(t)){ PL.dataFail(t,null,{head:true}); return; }
+var c=[m].concat([].slice.call(m.querySelectorAll('div,section,article'))).filter(function(e){ return /(auto|scroll)/.test(getComputedStyle(e).overflowY); })[0]||m;
+var b=PL.dataFail(c,null,{head:true}), iv=setInterval(function(){
+if(!b.isConnected){ clearInterval(iv); return; }
+if(!b.getClientRects().length){ clearInterval(iv); t.insertBefore(b,t.firstChild); } },400);
+}
+function noop(){}
+function stand(){
+if(!PL.tip){ PL.tip=function(){ return {show:noop,move:noop,hide:noop,visible:function(){ return false; }}; }; PL.tip.plStub=1; }
+if(!PL.hl) PL.hl={set:noop,clear:noop,on:{},off:{},bind:function(){ return noop; },plStub:1,
+hoverable:function(){ try{ return matchMedia('(hover:hover)').matches; }catch(e){ return false; } }};
+if(!PL.layer){ PL.layer=function(o){
+o=o||{}; var real=null, L={o:o};
+function R(){ if(!real&&PL.layer&&!PL.layer.plStub) real=PL.layer(o); return real; }
+try{ Object.defineProperty(L,'pushed',{enumerable:true,get:function(){ var r=R(); return r?r.pushed:false; },set:function(v){ var r=R(); if(r) r.pushed=v; }}); }catch(e){}
+['push','pop','swallow','sub','subBack','modal','unmodal','open','close'].forEach(function(k){ L[k]=function(){ var r=R(); return r?r[k].apply(r,arguments):false; }; });
+(PL._layers=PL._layers||[]).push(L);
+return L; };
+PL.layer.plStub=1; }
+if(!PL.hydrate){ PL.hydrate=function(id,html){ var el=D.getElementById(id); if(el) el.innerHTML=html; }; PL.hydrate.report=noop; }
+if(!PL.jump) PL.jump=function(el,block){ if(el&&el.scrollIntoView) el.scrollIntoView({block:block||'start'}); };
+if(!PL.say) PL.say=noop;
+if(!PL.scrubber) PL.scrubber=noop;
+if(!PL.sparks){ PL.sparks=noop; PL.sparks.axis=PL.sparks.brk=function(){ return ''; }; }
+if(!PL.chartSpot) PL.chartSpot=function(){ return null; };
+if(!PL.refLabel) PL.refLabel=function(o){ return {svg:'',key:(o&&o.text)||''}; };
+if(!PL.trendTab) PL.trendTab=noop;
+if(!PL.mixTab) PL.mixTab=noop;
+if(!PL.fitMin) PL.fitMin=function(){ return 0; };
+if(!PL.refit) PL.refit=function(fn){ try{ fn(); }catch(e){} };
+if(!PL.numword) PL.numword=function(n){      
+var O='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),
+T='  twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+n=Math.round(n); if(!(n>=0&&n<100)) return String(n); return n<20?O[n]:T[Math.floor(n/10)]+(n%10?'-'+O[n%10]:''); };
+if(!PL.capword) PL.capword=function(s){ s=String(s); return s.charAt(0).toUpperCase()+s.slice(1); };
+}
+addEventListener('error',function(e){
+var s=e.target, src=s&&s.tagName==='SCRIPT'?s.getAttribute('src')||'':null;
+if(src===null||!(s.hasAttribute('data-pl-payload')||/(^|\/)assets\/x-[^\/?#]+\.js([?#]|$)/.test(src))) return;
+try{ stand(); }catch(x){}
+miss.push(s);
+if(!tm) tm=setTimeout(sweep,D.readyState==='complete'?600:2500);
+},true);
+})();
+</script>
+<link rel="stylesheet" href="assets/x-project.765162807f.css" data-pl-css="full"><link rel="alternate" type="application/atom+xml" title="Public Ledger updates" href="../updates.xml"><link rel="alternate" type="application/json" title="Public Ledger updates (JSON)" href="../updates.json">
+<link rel="canonical" href="https://jcurry44.github.io/public-ledger/projects/generator-replacement-wtp.html">
+<link rel="stylesheet" href="../assets/x-edition-ledger.b800fb4794.css" data-pl-edition>
+</head><body>
+<div class="page">
+<a class="pl-skip" href="#main">Skip to content</a><header class="pl-mast" data-variant="sheet" data-root="../"><div class="wrap pl-mast-in"><div class="pl-brand"><div class="pl-brandrow"><a class="pl-mark" href="../index.html">Public <b>Ledger</b></a><span class="pl-edition">Capital projects</span></div></div><div class="pl-side"><div class="pl-dateline"><span>Bills through Dec 1</span><span><span data-pl-built="2026-12-12" data-pl-short="updated">updated <b>Dec 12</b></span></span><span class="pl-dk"><a class="pl-fol" href="../follow.html" title="Each new warrant and county meeting, newest first, and the feed for a reader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4.5 11a8.5 8.5 0 0 1 8.5 8.5M4.5 4.5a15 15 0 0 1 15 15"/><circle cx="5.5" cy="18.5" r="1.4" fill="currentColor" stroke="none"/></svg><span>Follow updates</span></a></span></div><div class="pl-dateline pl-dl-ph"><span>Bills through Dec 1</span><span><span data-pl-built="2026-12-12" data-pl-short="updated">updated <b>Dec 12</b></span></span></div><div class="pl-acts"><a class="pl-homebtn" href="../index.html" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11.2 12 4l8.5 7.2"/><path d="M5.8 9.4V20h12.4V9.4"/><path d="M10 20v-5.2h4V20"/></svg></a><form class="pl-omni" role="search" action="../search.html" method="get"><label class="pl-vh" for="plQ">Search Public Ledger</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input id="plQ" type="search" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="plQL" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Search everything"><kbd aria-hidden="true">/</kbd><div class="pl-om-l" id="plQL" role="listbox" aria-label="Search results" hidden></div><p class="pl-vh" id="plQLS" role="status" aria-live="polite"></p></form><a class="pl-searchbtn" href="../search.html" data-sx aria-label="Search Public Ledger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></a><nav class="pl-switch" id="plSwitch" aria-label="Public Ledger pages" data-pl-foot><div class="pl-group"><button class="pl-verb" type="button" aria-expanded="false" aria-controls="plm-city">City<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pl-menu" id="plm-city" role="group" aria-label="City"><div class="pl-kick">City</div><a class="pl-dest" href="../index.html" data-parts><span class="pl-dl">City money</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">North Tonawanda<span class="pl-ds2"> &middot; filings 1995–2024 · claims through Dec 1</span></span></a><div class="pl-subs" role="group" aria-label="Parts of City money"><a class="pl-part" href="../claims.html">Every claim</a><a class="pl-part" href="../taxes.html">Tax estimate</a><a class="pl-part" href="../finances.html">Annual filings</a><a class="pl-part" href="../budget.html">City budget</a></div><a class="pl-dest" href="../projects/index.html" aria-current="page"><span class="pl-dl">Capital projects</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">follow a project, see new approvals and check the bills</span></a><a class="pl-dest" href="../briefs/index.html"><span class="pl-dl">Council briefs</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">55 warrants<span class="pl-ds2"> &middot; one printable page each</span></span></a><a class="pl-dest" href="../payees/index.html"><span class="pl-dl">Every payee</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">903 named payees<span class="pl-ds2"> &middot; a page for each</span></span></a><a class="pl-dest" href="../audit.html"><span class="pl-dl">Exception report</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">questions, not findings<span class="pl-ds2"> &middot; independent, from the public record</span></span></a></div></div><div class="pl-group"><button class="pl-verb" type="button" aria-expanded="false" aria-controls="plm-county">County<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pl-menu" id="plm-county" role="group" aria-label="County"><div class="pl-kick">County</div><a class="pl-dest" href="../decisions.html"><span class="pl-dl">Every resolution</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">the County's 6,164 resolutions<span class="pl-ds2"> &middot; votes read through Nov 24 · Dec 8 agenda posted</span></span></a><a class="pl-dest" href="../legislators.html"><span class="pl-dl">The legislators</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">every member's record<span class="pl-ds2"> &middot; votes since 2015</span></span></a><a class="pl-dest" href="../county.html"><span class="pl-dl">County money</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">Niagara County<span class="pl-ds2"> &middot; filings 1995–2025</span></span></a><a class="pl-dest" href="../atlas.html"><span class="pl-dl">Towns &amp; cities</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">the county and 20 cities, towns and villages<span class="pl-ds2"> &middot; each from its own filings</span></span></a><a class="pl-dest" href="../school.html"><span class="pl-dl">School district</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">North Tonawanda City School District<span class="pl-ds2"> &middot; FY2026</span></span></a></div></div><div class="pl-group pl-half"><button class="pl-verb" type="button" aria-expanded="false" aria-controls="plm-checks">How it’s checked<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pl-menu" id="plm-checks" role="group" aria-label="How it’s checked"><div class="pl-kick">How it’s checked</div><a class="pl-part pl-xp" href="../checks.html"><span class="pl-dl">How it’s checked</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">55 of 55 warrants tie to the penny<span class="pl-ds2"> &middot; 6 read from scans</span></span></a><a class="pl-dest" href="../corrections.html"><span class="pl-dl">Corrections</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">how an error is fixed<span class="pl-ds2"> &middot; every correction so far</span></span></a></div></div><a class="pl-about" href="../about.html">About</a><div class="pl-sheet-fresh" role="group" aria-label="How current this page is"><span class="pl-kick">Data as of</span><div class="pl-dateline pl-dl-sheet"><span>Bills through Dec 1</span><span><span data-pl-built="2026-12-12" data-pl-short="updated">updated <b>Dec 12</b></span></span></div></div><div class="pl-sheet-bar"><a class="pl-sheet-primary" href="../search.html" data-sx><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>Search</a><button class="pl-theme pl-theme-ic" type="button" aria-label="Switch theme"><svg class="pl-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z"/></svg><svg class="pl-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg></button><button class="pl-close pl-sheet-done" type="button">Done</button></div></nav><div class="pl-scrim" id="plScrim" hidden data-pl-keep></div><button class="pl-theme" id="theme" type="button" aria-label="Switch theme" title="Light / dark"><svg class="pl-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z"/></svg><svg class="pl-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg></button><button class="pl-go" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="plSwitch" aria-label="Go to any Public Ledger page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></div></header>
+<main id="main" class="wrap read">
+<article class="pj pj-detail"><div class="pj-top"><div class="pj-path"><a href="index.html"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m10 5-7 7 7 7M3 12h18"/></svg> Capital projects</a> <span aria-hidden="true">/</span> Fund 619</div><div class="pj-actions" hidden><button class="pl-pill" type="button" id="pjFollow" data-key="619|Generator Repacement_WTP" aria-pressed="false" aria-describedby="pjPrivacy"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg><span>Follow</span></button><button type="button" class="pl-pill" id="pjCopy" data-url="https://jcurry44.github.io/public-ledger/projects/generator-replacement-wtp.html" aria-label="Copy link"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-3 2-2a5 5 0 0 1 7 7l-3 3m-4 4-2 2a5 5 0 0 1-7-7l3-3"/></svg><span>Copy link</span></button></div><h1 class="pl-h1">Generator Replacement – WTP</h1></div><div class="pj-followed" hidden><span id="pjPrivacy">Saved on this device only.</span> <a href="index.html#following">View followed projects →</a></div><span role="status" class="pj-status"></span><section class="pj-totals" aria-label="Council approvals"><div class="pj-total"><span>Total approved</span><strong>$951,622.74</strong><small>23 bills since Jan 21, 2025</small></div><div class="pj-latest"><span>Latest meeting</span><strong>+$2,285.85</strong><small>Dec 1, 2026 · 1 bill</small></div><div class="pj-history" data-points="[[&quot;Jan 21, 2025&quot;,&quot;$8,283.00&quot;,0.0,89.337],[&quot;Mar 4, 2025&quot;,&quot;$11,311.00&quot;,5.0,89.095],[&quot;Apr 1, 2025&quot;,&quot;$17,781.56&quot;,10.0,88.577],[&quot;June 3, 2025&quot;,&quot;$20,831.56&quot;,15.0,88.333],[&quot;June 17, 2025&quot;,&quot;$27,917.56&quot;,20.0,87.767],[&quot;Aug 5, 2025&quot;,&quot;$99,352.56&quot;,25.0,82.052],[&quot;Oct 7, 2025&quot;,&quot;$100,529.56&quot;,30.0,81.958],[&quot;Dec 2, 2025&quot;,&quot;$102,225.56&quot;,35.0,81.822],[&quot;Jan 20, 2026&quot;,&quot;$134,613.06&quot;,40.0,79.231],[&quot;Feb 17, 2026&quot;,&quot;$223,200.56&quot;,45.0,72.144],[&quot;Apr 7, 2026&quot;,&quot;$234,927.59&quot;,50.0,71.206],[&quot;Apr 21, 2026&quot;,&quot;$305,417.59&quot;,55.0,65.567],[&quot;May 5, 2026&quot;,&quot;$720,974.05&quot;,60.0,32.322],[&quot;May 19, 2026&quot;,&quot;$750,186.55&quot;,65.0,29.985],[&quot;June 2, 2026&quot;,&quot;$777,706.83&quot;,70.0,27.783],[&quot;June 16, 2026&quot;,&quot;$818,746.83&quot;,75.0,24.5],[&quot;July 21, 2026&quot;,&quot;$823,592.93&quot;,80.0,24.113],[&quot;Aug 4, 2026&quot;,&quot;$937,512.33&quot;,85.0,14.999],[&quot;Sept 1, 2026&quot;,&quot;$938,744.83&quot;,90.0,14.9],[&quot;Nov 4, 2026&quot;,&quot;$949,336.89&quot;,95.0,14.053],[&quot;Dec 1, 2026&quot;,&quot;$951,622.74&quot;,100.0,13.87]]"><div class="pj-histhead"><span>Running total by meeting</span><span class="pj-readout" aria-hidden="true"></span></div><div class="pj-plot"><div class="pj-scale"><span>$1M</span><span>$500K</span><span>$0</span></div><div class="pj-graph"><svg aria-hidden="true" viewBox="0 0 480 100" preserveAspectRatio="none"><defs><linearGradient id="pjWash" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#efbb72" stop-opacity=".32"/><stop offset="1" stop-color="#efbb72" stop-opacity=".02"/></linearGradient></defs><path d="M0 10H480 M0 50H480 M0 90H480" stroke="#c8dce7" stroke-opacity=".32" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/><path d="M0.00,89.34 L24.00,89.10 L48.00,88.58 L72.00,88.33 L96.00,87.77 L120.00,82.05 L144.00,81.96 L168.00,81.82 L192.00,79.23 L216.00,72.14 L240.00,71.21 L264.00,65.57 L288.00,32.32 L312.00,29.99 L336.00,27.78 L360.00,24.50 L384.00,24.11 L408.00,15.00 L432.00,14.90 L456.00,14.05 L480.00,13.87 L480 90H0Z" fill="url(#pjWash)"/><path d="M0.00,89.34 L24.00,89.10 L48.00,88.58 L72.00,88.33 L96.00,87.77 L120.00,82.05 L144.00,81.96 L168.00,81.82 L192.00,79.23 L216.00,72.14 L240.00,71.21 L264.00,65.57 L288.00,32.32 L312.00,29.99 L336.00,27.78 L360.00,24.50 L384.00,24.11 L408.00,15.00 L432.00,14.90 L456.00,14.05 L480.00,13.87" fill="none" stroke="#fac77d" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="pj-dots" aria-hidden="true"><i style="left:0.0%;top:89.337%"></i><i style="left:5.0%;top:89.095%"></i><i style="left:10.0%;top:88.577%"></i><i style="left:15.0%;top:88.333%"></i><i style="left:20.0%;top:87.767%"></i><i style="left:25.0%;top:82.052%"></i><i style="left:30.0%;top:81.958%"></i><i style="left:35.0%;top:81.822%"></i><i style="left:40.0%;top:79.231%"></i><i style="left:45.0%;top:72.144%"></i><i style="left:50.0%;top:71.206%"></i><i style="left:55.0%;top:65.567%"></i><i style="left:60.0%;top:32.322%"></i><i style="left:65.0%;top:29.985%"></i><i style="left:70.0%;top:27.783%"></i><i style="left:75.0%;top:24.5%"></i><i style="left:80.0%;top:24.113%"></i><i style="left:85.0%;top:14.999%"></i><i style="left:90.0%;top:14.9%"></i><i style="left:95.0%;top:14.053%"></i><i style="left:100.0%;top:13.87%"></i></span><button class="pj-scrub" type="button" hidden aria-controls="pj-meetings" aria-label="Explore the meetings" aria-describedby="pjInstructions"></button><span class="pl-vh" id="pjInstructions">Use the arrow keys to choose a meeting and Enter to open its bills.</span></div><div class="pj-dates"><span>Jan 21, 2025</span><span>Apr 7, 2026</span><span>Dec 1, 2026</span></div></div></div></section><div class="pj-body"><div class="pj-bills"><div class="pj-switch" role="group" aria-label="View approvals" hidden><button type="button" data-view="latest" aria-controls="pj-latest">Latest bills</button><button type="button" data-view="meetings" aria-controls="pj-meetings">21 meetings</button><button type="button" data-view="payees" aria-controls="pj-payees">3 payees</button></div><section id="pj-latest" data-panel="latest" aria-label="Latest bills"><h2 class="pj-title">Latest bills</h2><details class="pj-entry" open><summary><span class="pj-label"><b>Nussbaumer &amp; Clarke Inc</b><span class="pj-meta">City record · page 12 of 21</span></span><b class="pj-num">$2,285.85</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg></summary><div class="pj-evidence"><a class="pj-receipt" href="../receipt.html?d=warrant-report-12-1-26&amp;po=V6-04154&amp;i=1#page=12"><span class="pj-document"><span><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6m-6 4h5"/></svg> Warrant report · Dec 1, 2026</span><span>PO V6-04154 · Line 1</span></span><span class="pj-scan" aria-hidden="true"><span style="aspect-ratio:792/33.10"><img alt="" src="../receipts/warrant-report-12-1-26/p12.webp" loading="lazy" style="top:-731.118%"></span></span><span class="pj-document"><span>Account 619-8397-0440</span><b>Open page 12 <svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></b></span></a></div></details></section><section id="pj-meetings" data-panel="meetings" aria-label="21 meetings"><h2 class="pj-title">21 meetings</h2><details class="pj-entry"><summary><span class="pj-label"><b>Dec 1, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$2,285.85</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:0.550%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-12-1-26&amp;po=V6-04154&amp;i=1#page=12"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$2,285.85</b><span class="pj-meta">PO V6-04154 · Line 1 · <b>Open page 12 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-12-1-26.html">Council brief · Dec 1, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Nov 4, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$10,592.06</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:2.549%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-11-4-26&amp;po=V6-03771&amp;i=1#page=15"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$10,592.06</b><span class="pj-meta">PO V6-03771 · Line 1 · <b>Open page 15 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-11-4-26.html">Council brief · Nov 4, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Sept 1, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$1,232.50</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:0.297%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-9-1-26&amp;po=V6-02918&amp;i=1#page=14"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$1,232.50</b><span class="pj-meta">PO V6-02918 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-9-1-26.html">Council brief · Sept 1, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Aug 4, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$113,919.40</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:27.414%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-8-4-26&amp;po=V6-02437&amp;i=1#page=6"><span>Goodwin Electric Corporation</span><b class="pj-num">$113,919.40</b><span class="pj-meta">PO V6-02437 · Line 1 · <b>Open page 6 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-8-4-26.html">Council brief · Aug 4, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>July 21, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$4,846.10</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:1.166%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-7-21-26&amp;po=V6-02275&amp;i=1#page=13"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$4,846.10</b><span class="pj-meta">PO V6-02275 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-7-21-26.html">Council brief · July 21, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>June 16, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$41,040.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:9.876%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-6-16-26&amp;po=V6-01743&amp;i=1#page=8"><span>Goodwin Electric Corporation</span><b class="pj-num">$41,040.00</b><span class="pj-meta">PO V6-01743 · Line 1 · <b>Open page 8 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-6-16-26.html">Council brief · June 16, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>June 2, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$27,520.28</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:6.623%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-6-2-26&amp;po=V6-01619&amp;i=1#page=10"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$27,520.28</b><span class="pj-meta">PO V6-01619 · Line 1 · <b>Open page 10 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-6-2-26.html">Council brief · June 2, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>May 19, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$29,212.50</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:7.030%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-5-19-26&amp;po=V6-01466&amp;i=1#page=13"><span>STC Construction Inc</span><b class="pj-num">$29,212.50</b><span class="pj-meta">PO V6-01466 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-5-19-26.html">Council brief · May 19, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>May 5, 2026</b><span class="pj-meta">2 bills</span></span><b class="pj-num">$415,556.46</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:100.000%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-5-5-26&amp;po=V6-01213&amp;i=1#page=7"><span>Goodwin Electric Corporation</span><b class="pj-num">$387,600.00</b><span class="pj-meta">PO V6-01213 · Line 1 · <b>Open page 7 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-5-5-26&amp;po=V6-01265&amp;i=1#page=14"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$27,956.46</b><span class="pj-meta">PO V6-01265 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-5-5-26.html">Council brief · May 5, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Apr 21, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$70,490.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:16.963%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-4-21-26&amp;po=V6-01094&amp;i=1#page=14"><span>STC Construction Inc</span><b class="pj-num">$70,490.00</b><span class="pj-meta">PO V6-01094 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-4-21-26.html">Council brief · Apr 21, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Apr 7, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$11,727.03</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:2.822%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-4-7-26&amp;po=V6-00829&amp;i=1#page=13"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$11,727.03</b><span class="pj-meta">PO V6-00829 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-4-7-26.html">Council brief · Apr 7, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Feb 17, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$88,587.50</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:21.318%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-2-17-26-2026&amp;po=V6-00373&amp;i=1#page=10"><span>STC Construction Inc</span><b class="pj-num">$88,587.50</b><span class="pj-meta">PO V6-00373 · Line 1 · <b>Open page 10 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-2-17-26-2026.html">Council brief · Feb 17, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Jan 20, 2026</b><span class="pj-meta">2 bills</span></span><b class="pj-num">$32,387.50</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:7.794%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-1-20-26-2026&amp;po=V6-00103&amp;i=1#page=9"><span>STC Construction Inc</span><b class="pj-num">$31,682.50</b><span class="pj-meta">PO V6-00103 · Line 1 · <b>Open page 9 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-1-20-26-2026&amp;po=V6-00097&amp;i=1#page=8"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$705.00</b><span class="pj-meta">PO V6-00097 · Line 1 · <b>Open page 8 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-1-20-26-2026.html">Council brief · Jan 20, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Dec 2, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$1,696.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:0.408%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-12-2-25&amp;po=V5-04447&amp;i=1#page=11"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$1,696.00</b><span class="pj-meta">PO V5-04447 · Line 1 · <b>Open page 11 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-12-2-25.html">Council brief · Dec 2, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Oct 7, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$1,177.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:0.283%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-10-7-25&amp;po=V5-03667&amp;i=1#page=16"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$1,177.00</b><span class="pj-meta">PO V5-03667 · Line 1 · <b>Open page 16 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-10-7-25.html">Council brief · Oct 7, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Aug 5, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$71,435.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:17.190%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-8-5-25&amp;po=V5-02785&amp;i=1#page=19"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$71,435.00</b><span class="pj-meta">PO V5-02785 · Line 1 · <b>Open page 19 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-8-5-25.html">Council brief · Aug 5, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>June 17, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$7,086.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:1.705%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-6-17-25&amp;po=V5-02127&amp;i=1#page=14"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$7,086.00</b><span class="pj-meta">PO V5-02127 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-6-17-25.html">Council brief · June 17, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>June 3, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$3,050.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:0.734%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-6-3-25&amp;po=V5-01929&amp;i=1#page=13"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$3,050.00</b><span class="pj-meta">PO V5-01929 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-6-3-25.html">Council brief · June 3, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Apr 1, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$6,470.56</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:1.557%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-4-1-25&amp;po=V5-01050&amp;i=1#page=10"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$6,470.56</b><span class="pj-meta">PO V5-01050 · Line 1 · scanned page · <b>Open page 10 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-4-1-25.html">Council brief · Apr 1, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Mar 4, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$3,028.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:0.729%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-3-4-25&amp;po=V5-00609&amp;i=1#page=13"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$3,028.00</b><span class="pj-meta">PO V5-00609 · Line 1 · scanned page · <b>Open page 13 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-3-4-25.html">Council brief · Mar 4, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Jan 21, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$8,283.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:1.993%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-1-21-25&amp;po=V4-04950&amp;i=1#page=8"><span>Nussbaumer &amp; Clarke Inc</span><b class="pj-num">$8,283.00</b><span class="pj-meta">PO V4-04950 · Line 1 · scanned page · <b>Open page 8 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-1-21-25.html">Council brief · Jan 21, 2025 →</a></div></details></section><section id="pj-payees" data-panel="payees" aria-label="3 payees"><h2 class="pj-title">3 payees</h2><details class="pj-entry"><summary><span class="pj-label"><b>Goodwin Electric Corporation</b><span class="pj-meta">3 bills</span></span><b class="pj-num">$542,559.40</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:100.000%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-8-4-26&amp;po=V6-02437&amp;i=1#page=6"><span>Aug 4, 2026</span><b class="pj-num">$113,919.40</b><span class="pj-meta">PO V6-02437 · Line 1 · <b>Open page 6 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-6-16-26&amp;po=V6-01743&amp;i=1#page=8"><span>June 16, 2026</span><b class="pj-num">$41,040.00</b><span class="pj-meta">PO V6-01743 · Line 1 · <b>Open page 8 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-5-5-26&amp;po=V6-01213&amp;i=1#page=7"><span>May 5, 2026</span><b class="pj-num">$387,600.00</b><span class="pj-meta">PO V6-01213 · Line 1 · <b>Open page 7 →</b></span></a><a class="pj-more" href="../payees/goodwin-electric-corporation.html">Payee profile →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>STC Construction Inc</b><span class="pj-meta">4 bills</span></span><b class="pj-num">$219,972.50</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:40.543%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-5-19-26&amp;po=V6-01466&amp;i=1#page=13"><span>May 19, 2026</span><b class="pj-num">$29,212.50</b><span class="pj-meta">PO V6-01466 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-4-21-26&amp;po=V6-01094&amp;i=1#page=14"><span>Apr 21, 2026</span><b class="pj-num">$70,490.00</b><span class="pj-meta">PO V6-01094 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-2-17-26-2026&amp;po=V6-00373&amp;i=1#page=10"><span>Feb 17, 2026</span><b class="pj-num">$88,587.50</b><span class="pj-meta">PO V6-00373 · Line 1 · <b>Open page 10 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-1-20-26-2026&amp;po=V6-00103&amp;i=1#page=9"><span>Jan 20, 2026</span><b class="pj-num">$31,682.50</b><span class="pj-meta">PO V6-00103 · Line 1 · <b>Open page 9 →</b></span></a><a class="pj-more" href="../payees/stc-construction-inc.html">Payee profile →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Nussbaumer &amp; Clarke Inc</b><span class="pj-meta">16 bills</span></span><b class="pj-num">$189,090.84</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:34.852%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-12-1-26&amp;po=V6-04154&amp;i=1#page=12"><span>Dec 1, 2026</span><b class="pj-num">$2,285.85</b><span class="pj-meta">PO V6-04154 · Line 1 · <b>Open page 12 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-11-4-26&amp;po=V6-03771&amp;i=1#page=15"><span>Nov 4, 2026</span><b class="pj-num">$10,592.06</b><span class="pj-meta">PO V6-03771 · Line 1 · <b>Open page 15 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-9-1-26&amp;po=V6-02918&amp;i=1#page=14"><span>Sept 1, 2026</span><b class="pj-num">$1,232.50</b><span class="pj-meta">PO V6-02918 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-7-21-26&amp;po=V6-02275&amp;i=1#page=13"><span>July 21, 2026</span><b class="pj-num">$4,846.10</b><span class="pj-meta">PO V6-02275 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-6-2-26&amp;po=V6-01619&amp;i=1#page=10"><span>June 2, 2026</span><b class="pj-num">$27,520.28</b><span class="pj-meta">PO V6-01619 · Line 1 · <b>Open page 10 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-5-5-26&amp;po=V6-01265&amp;i=1#page=14"><span>May 5, 2026</span><b class="pj-num">$27,956.46</b><span class="pj-meta">PO V6-01265 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-4-7-26&amp;po=V6-00829&amp;i=1#page=13"><span>Apr 7, 2026</span><b class="pj-num">$11,727.03</b><span class="pj-meta">PO V6-00829 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-1-20-26-2026&amp;po=V6-00097&amp;i=1#page=8"><span>Jan 20, 2026</span><b class="pj-num">$705.00</b><span class="pj-meta">PO V6-00097 · Line 1 · <b>Open page 8 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-12-2-25&amp;po=V5-04447&amp;i=1#page=11"><span>Dec 2, 2025</span><b class="pj-num">$1,696.00</b><span class="pj-meta">PO V5-04447 · Line 1 · <b>Open page 11 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-10-7-25&amp;po=V5-03667&amp;i=1#page=16"><span>Oct 7, 2025</span><b class="pj-num">$1,177.00</b><span class="pj-meta">PO V5-03667 · Line 1 · <b>Open page 16 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-8-5-25&amp;po=V5-02785&amp;i=1#page=19"><span>Aug 5, 2025</span><b class="pj-num">$71,435.00</b><span class="pj-meta">PO V5-02785 · Line 1 · <b>Open page 19 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-6-17-25&amp;po=V5-02127&amp;i=1#page=14"><span>June 17, 2025</span><b class="pj-num">$7,086.00</b><span class="pj-meta">PO V5-02127 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-6-3-25&amp;po=V5-01929&amp;i=1#page=13"><span>June 3, 2025</span><b class="pj-num">$3,050.00</b><span class="pj-meta">PO V5-01929 · Line 1 · <b>Open page 13 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-4-1-25&amp;po=V5-01050&amp;i=1#page=10"><span>Apr 1, 2025</span><b class="pj-num">$6,470.56</b><span class="pj-meta">PO V5-01050 · Line 1 · scanned page · <b>Open page 10 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-3-4-25&amp;po=V5-00609&amp;i=1#page=13"><span>Mar 4, 2025</span><b class="pj-num">$3,028.00</b><span class="pj-meta">PO V5-00609 · Line 1 · scanned page · <b>Open page 13 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-1-21-25&amp;po=V4-04950&amp;i=1#page=8"><span>Jan 21, 2025</span><b class="pj-num">$8,283.00</b><span class="pj-meta">PO V4-04950 · Line 1 · scanned page · <b>Open page 8 →</b></span></a><a class="pj-more" href="../payees/nussbaumer-clarke-inc.html">Payee profile →</a></div></details></section><div class="pj-links"><a href="../claims.html?proj=619%7CGenerator%20Repacement_WTP">All 23 bills in the register <svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div><aside class="pj-rank" aria-labelledby="pjRank"><h2 id="pjRank">By payee</h2><p>Share of the approved total</p><div><a href="#pj-payees" data-recipient="0"><span class="pj-rank-name">Goodwin Electric Corporation</span><b>$542,559.40</b><span class="pj-rail" aria-hidden="true"><span style="width:57.0141%"></span></span><span class="pj-rate">57%</span></a><a href="#pj-payees" data-recipient="1"><span class="pj-rank-name">STC Construction Inc</span><b>$219,972.50</b><span class="pj-rail" aria-hidden="true"><span style="width:23.1155%"></span></span><span class="pj-rate">23%</span></a><a href="#pj-payees" data-recipient="2"><span class="pj-rank-name">Nussbaumer &amp; Clarke Inc</span><b>$189,090.84</b><span class="pj-rail" aria-hidden="true"><span style="width:19.8704%"></span></span><span class="pj-rate">20%</span></a></div><a class="pj-all" href="#pj-payees">See all 3 payees <svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></aside></div><aside class="pj-note"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 8 12 3l8 5M4 9h16M6 12v5m6-5v5m6-5v5M3 20h18"/></svg><span>These bills show what the council approved. Payments, project budgets and final costs are separate records.</span></aside><p class="po">North Tonawanda · https://jcurry44.github.io/public-ledger/projects/generator-replacement-wtp.html</p></article><footer class="pl-foot wrap" id="about">
+<p class="pl-foot-c"><span>Also on Public Ledger:</span><a href="../index.html">City money</a><a href="../projects/index.html">Capital projects</a><a href="../claims.html">Every claim</a><a href="../payees/index.html">Every payee</a><a href="../brief.html">Council briefs</a></p>
+<details class="pl-fold"><summary>How this page was built</summary><p>These totals include credits and all approvals recorded here under fund 619, “Generator Repacement_WTP”, from Jan 21, 2025 through Dec 1, 2026. The City may shorten a name on its forms. The register groups matching descriptions within a fund.</p><p>Each bill opens on the page of the City’s report where it appears. A scanned report has no outline around the line. <a href="../checks.html">How the totals are verified</a></p></details>
+<p><b><a href="../about.html">About this site</a>.</b> Built by Joe Curry<span class="pl-foot-indep">, a North Tonawanda resident, from public records published by the City of North Tonawanda and Niagara County. Not affiliated with, endorsed by, or produced for either</span>. No one has paid for any of this site: no sponsor, no donations, and GitHub Pages hosts it for free. Every figure links to its source &mdash; <span class="pl-cx"><a class="pl-correct" href="../corrections.html" data-pl-correct>Report a correction</a> <button type="button" class="pl-cx-copy" data-pl-correct-copy>or copy it</button><span class="pl-cx-said" role="status" aria-live="polite"></span></span>.</p>
+<p class="pl-foot-x"><a class="pl-fol" href="../follow.html" title="Each new warrant and county meeting, newest first, and the feed for a reader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4.5 11a8.5 8.5 0 0 1 8.5 8.5M4.5 4.5a15 15 0 0 1 15 15"/><circle cx="5.5" cy="18.5" r="1.4" fill="currentColor" stroke="none"/></svg><span>Follow updates</span></a><a href="../words.html">Plain words</a></p><p class="pl-foot-x"><span class="pl-foot-xk">Explore:</span><a href="../contested.html">A quiz on the record</a><a href="../poster.html">Every resolution, one mark each</a></p>
+<p class="pl-foot-u pl-foot-np">No ads, no analytics, no cookies.</p>
+</footer>
+</main>
+</div>
+<script src="assets/x-project.b621ace630.js" data-pl-bundle="x"></script>
+<script>
+/* Project pages need no data requests. Without JS all three views remain readable. */
+(function () {
+  'use strict';
+  const root = document.querySelector('.pj');
+  const storageKey = 'pl-follow-projects';
+  const ret = window.PL && PL.ret;
+  const saved = (ret && ret.saved && ret.saved.s) || {};
+  const status = root.querySelector('.pj-status');
+  const follow = root.querySelector('#pjFollow');
+  function followed() {
+    try {
+      const value = JSON.parse(localStorage.getItem(storageKey) || '[]');
+      return new Set(Array.isArray(value) ? value.filter(k => typeof k === 'string') : []);
+    } catch (_) {
+      return new Set();
+    }
+  }
+  function refreshOnReturn(update) {
+    window.addEventListener('pageshow', update);
+    window.addEventListener('storage', e => {
+      if (e.key === storageKey || !e.key) update();
+    });
+  }
+  if (follow) {
+    const copy = root.querySelector('#pjCopy');
+    const buttons = [...root.querySelectorAll('[data-view]')];
+    const panels = [...root.querySelectorAll('[data-panel]')];
+    const key = follow.dataset.key;
+    let view;
+    function choose(requested) {
+      view = buttons.some(b => b.dataset.view === requested) ? requested : 'latest';
+      for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.view === view));
+      for (const panel of panels) {
+        panel.hidden = panel.dataset.panel !== view;
+        panel.querySelector('.pj-title').hidden = true;
+      }
+    }
+    for (const b of buttons) b.addEventListener('click', () => choose(b.dataset.view));
+    function showGroup(viewName, i) {
+      choose(viewName);
+      const panel = root.querySelector('#pj-' + viewName);
+      const entries = [...panel.querySelectorAll('details')];
+      const target = entries[i];
+      if (!target) return;
+      entries.forEach(el => { el.open = el === target; });
+      const summary = target.querySelector('summary');
+      summary.focus({preventScroll:true});
+      const r = summary.getBoundingClientRect();
+      if (r.top < 100 || r.bottom + 90 > window.innerHeight) {
+        summary.scrollIntoView({block:'center'});
+      }
+    }
+    for (const link of root.querySelectorAll('.pj-rank a')) {
+      link.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+        e.preventDefault();
+        if (link.dataset.recipient !== undefined) showGroup('payees', +link.dataset.recipient);
+        else {
+          choose('payees');
+          root.querySelector('button[data-view="payees"]').focus();
+        }
+      });
+    }
+    const historyChart = root.querySelector('.pj-history');
+    if (historyChart) {
+      const points = JSON.parse(historyChart.dataset.points);
+      const marks = historyChart.querySelectorAll('.pj-dots i');
+      const scrub = historyChart.querySelector('.pj-scrub');
+      const output = historyChart.querySelector('.pj-readout');
+      const last = points.length - 1;
+      let index = last;
+      function highlight(i, active=true) {
+        marks[index].classList.remove('is-current');
+        index = Math.max(0, Math.min(last, i));
+        const [day, amount, x] = points[index];
+        historyChart.style.setProperty('--pj-x', x + '%');
+        marks[index].classList.add('is-current');
+        output.classList.toggle('is-active', active);
+        output.textContent = active ? day + ' · ' + amount : points.length + ' meetings';
+        scrub.setAttribute('aria-label', day + ', cumulative approvals ' + amount + '. Open this meeting’s bills');
+      }
+      function nearest(e) {
+        const box = scrub.getBoundingClientRect();
+        return Math.round((e.clientX - box.left) * last / box.width);
+      }
+      scrub.hidden = false;
+      highlight(last, false);
+      scrub.addEventListener('pointermove', e => {
+        if (e.pointerType !== 'touch') highlight(nearest(e));
+      });
+      scrub.addEventListener('pointerleave', () => {
+        if (!scrub.matches(':focus-visible')) highlight(last, false);
+      });
+      scrub.addEventListener('focus', () => highlight(index));
+      scrub.addEventListener('blur', () => highlight(last, false));
+      scrub.addEventListener('keydown', e => {
+        const next = {ArrowRight:index+1,ArrowLeft:index-1,Home:0,End:last}[e.key];
+        if (next !== undefined) { e.preventDefault(); highlight(next); }
+      });
+      scrub.addEventListener('click', e => {
+        if (e.detail) highlight(nearest(e));
+        showGroup('meetings', last - index);
+      });
+    }
+    choose(saved.view || new URLSearchParams(location.search).get('view'));
+    if (ret) ret.keep(() => ({view}));
+    root.querySelector('.pj-switch').hidden = false;
+    function refresh() {
+      const on = followed().has(key);
+      follow.setAttribute('aria-pressed', String(on));
+      follow.querySelector('span').textContent = on ? 'Following' : 'Follow';
+      follow.title = on ? 'Stop following this project' : 'Follow this project on this device';
+      root.querySelector('.pj-followed').hidden = !on;
+    }
+    follow.addEventListener('click', () => {
+      const selection = followed();
+      const wasOn = selection.has(key);
+      if (wasOn) selection.delete(key);
+      else selection.add(key);
+      try {
+        localStorage.setItem(storageKey, JSON.stringify([...selection]));
+        status.textContent = '';
+        refresh();
+        if (window.PL && PL.toast) PL.toast(wasOn ? 'Project removed from Following' : 'Following on this device');
+      } catch (_) {
+        status.textContent = 'This browser can’t save your selection. Bookmark this page to return to it.';
+      }
+    });
+    copy.addEventListener('click', () => {
+      const url = copy.dataset.url + (view === 'latest' ? '' : '?view=' + view);
+      PL.copyText(url, 'Project link copied');
+    });
+    copy.hidden = !(window.PL && PL.copyText);
+    refresh();
+    refreshOnReturn(refresh);
+    root.querySelector('.pj-actions').hidden = false;
+    return;
+  }
+
+  const query = root.querySelector('#pjSearch');
+  const filters = [...root.querySelectorAll('[data-filter]')];
+  const list = [...root.querySelectorAll('.pj-list li')];
+  const empty = root.querySelector('.pj-empty');
+  const normalize = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const labels = list.map(row => normalize(row.dataset.key + ' ' + row.querySelector('b').textContent));
+  let onlyFollowing = location.hash === '#following';
+  function filter() {
+    const set = followed();
+    const terms = normalize(query.value).split(' ');
+    let matches = 0, count = 0;
+    list.forEach((row, i) => {
+      const on = set.has(row.dataset.key);
+      if (on) count++;
+      row.hidden = (onlyFollowing && !on) || !terms.every(word => labels[i].includes(word));
+      if (!row.hidden) matches++;
+    });
+    filters.forEach(b => b.setAttribute('aria-pressed', String((b.dataset.filter === 'following') === onlyFollowing)));
+    filters[1].textContent = 'Following (' + count + ')';
+    status.textContent = matches + (matches === 1 ? ' project' : ' projects') + ' shown';
+    empty.hidden = matches > 0;
+    empty.querySelector('span').textContent = onlyFollowing && !count
+      ? 'Open a project and select Follow to keep it here on this device.' : 'No projects match this search.';
+  }
+  function select(following) {
+    onlyFollowing = following;
+    try { history.replaceState(history.state, '', location.pathname + location.search + (following ? '#following' : '')); }
+    catch (_) { /* file: browsing can disallow updates to the address. */ }
+    filter();
+  }
+  filters.forEach(b => b.addEventListener('click', () => select(b.dataset.filter === 'following')));
+  empty.querySelector('button').addEventListener('click', () => {
+    query.value = '';
+    select(false);
+    query.focus();
+  });
+  query.value = saved.query || '';
+  query.addEventListener('input', filter);
+  window.addEventListener('hashchange', () => {
+    onlyFollowing = location.hash === '#following';
+    filter();
+  });
+  if (ret) ret.keep(() => ({query: query.value}));
+  status.classList.add('pl-vh');
+  root.querySelector('.pj-tools').hidden = false;
+  refreshOnReturn(filter);
+  filter();
+})();
+
+</script>
+</body></html>

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oliver Street Walkability | Public Ledger</title>
+<meta name="description" content="North Tonawanda approved $116,229.67 for Oliver Street Walkability across 11 bills through Nov 4, 2026. See each source page.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Public Ledger">
+<meta property="og:title" content="Oliver Street Walkability | Public Ledger">
+<meta property="og:description" content="North Tonawanda approved $116,229.67 for Oliver Street Walkability across 11 bills through Nov 4, 2026. See each source page.">
+<meta property="og:url" content="https://jcurry44.github.io/public-ledger/projects/oliver-street-walkability.html">
+<meta property="og:image" content="https://jcurry44.github.io/public-ledger/og/projects/oliver-street-walkability.png?v=2026-11-04-11622967">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Oliver Street Walkability | Public Ledger">
+<meta name="twitter:description" content="North Tonawanda approved $116,229.67 for Oliver Street Walkability across 11 bills through Nov 4, 2026. See each source page.">
+<meta name="twitter:image" content="https://jcurry44.github.io/public-ledger/og/projects/oliver-street-walkability.png?v=2026-11-04-11622967">
+<meta property="og:image:alt" content="North Tonawanda approved $116,229.67 for Oliver Street Walkability across 11 bills through Nov 4, 2026. See each source page.">
+<meta name="twitter:image:alt" content="North Tonawanda approved $116,229.67 for Oliver Street Walkability across 11 bills through Nov 4, 2026. See each source page.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1b3a5c">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0c0f">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b3a5c'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='34' fill='%23f6f4ef'%3EPL%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem("pl-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}
+
+(function(){
+var D=document, PL=window.PL=window.PL||{};
+if(PL.share) return;
+function coarse(){ try{ return matchMedia('(pointer:coarse)').matches; }catch(e){ return false; } }
+var tt=null, tc=null;
+function toastEl(){
+var t=D.getElementById('plToast');
+if(!t){ t=D.createElement('div'); t.className='pl-toast'; t.id='plToast'; t.setAttribute('role','status'); t.setAttribute('aria-live','polite');
+t.setAttribute('data-pl-keep',''); (D.body||D.documentElement).appendChild(t); t._plNew=1; }
+return t;
+}
+PL.toast=function(msg,ms){
+var t=toastEl(), wait=t._plNew?40:0; t._plNew=0;
+setTimeout(function(){ clearTimeout(tt); clearTimeout(tc); t.textContent=msg; t.classList.add('show');
+tt=setTimeout(function(){ t.classList.remove('show'); tc=setTimeout(function(){ t.textContent=''; },400); },ms||2600); },wait);
+};
+var box=null;
+function field(s){
+if(!box){
+box=D.createElement('div'); box.className='pl-cpf'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Copy it from here');
+box.setAttribute('data-pl-keep','');
+box.innerHTML='<input class="pl-cpf-i" readonly aria-label="The text to copy"><button type="button" class="pl-pill pl-cpf-x">Done</button>';
+D.body.appendChild(box);
+box.querySelector('button').addEventListener('click',shut);
+box.addEventListener('keydown',function(e){ if(e.key==='Escape'){ e.preventDefault(); e.stopPropagation(); shut(); } });
+}
+var i=box.querySelector('input');
+if(box.hidden!==false||!box._back) box._back=D.activeElement;
+i.value=s; box.hidden=false; i.focus(); i.select(); try{ i.setSelectionRange(0,s.length); }catch(e){}
+}
+function shut(){ if(!box) return; box.hidden=true; var b=box._back; box._back=null; if(b&&b.focus&&D.documentElement.contains(b)) b.focus(); }
+function linkish(s){ return /^(https?:|mailto:|\.{0,2}\/|[\w.-]+\.html\b)/i.test(s); }
+PL.copyText=function(s,msg){
+s=String(s); var lk=linkish(s);
+return new Promise(function(res){
+function ok(){ PL.toast(msg||(lk?'Link copied':'Copied')); res(true); }
+function legacy(){
+var a=D.activeElement, ta=D.createElement('textarea'), did=false;
+ta.value=s; ta.setAttribute('readonly',''); ta.style.cssText='position:fixed;left:-9999px;top:0;opacity:0';
+D.body.appendChild(ta); ta.select();
+try{ did=D.execCommand('copy'); }catch(e){}
+D.body.removeChild(ta);
+if(a&&a.focus){ try{ a.focus({preventScroll:true}); }catch(e){} }
+if(did){ ok(); return; }
+field(s);
+PL.toast('Couldn’t copy: '+(lk?'the link':'the text')+' is selected, '+(coarse()?'press and hold it to copy':'copy it with your keyboard'),7000);
+res(false);
+}
+if(navigator.clipboard&&navigator.clipboard.writeText){ try{ navigator.clipboard.writeText(s).then(ok,legacy); }catch(e){ legacy(); } }
+else legacy();
+});
+};
+PL.focusTo=function(el,o){
+o=o||{}; if(typeof el==='string') el=D.querySelector(el); if(!el) return null;
+var H='h1,h2,h3,h4,h5,h6,[role=heading]', t=el.matches&&el.matches(H)?el:[].filter.call(el.querySelectorAll(H),function(h){ return h.getClientRects().length; })[0]||el;
+if(!t.hasAttribute('tabindex')) t.setAttribute('tabindex','-1');
+t.focus({preventScroll:true});
+if(o.scroll){ var r=D.querySelector('.rail'), h=r&&getComputedStyle(r).position==='sticky'?r.offsetHeight:0;
+window.scrollTo({top:Math.max(0,t.getBoundingClientRect().top+window.scrollY-h-12),behavior:'instant'}); }
+return t;
+};
+var SITE='https://jcurry44.github.io/public-ledger/';
+function siteRoot(){
+var m=D.querySelector('header.pl-mast[data-root]'), here=location.href.split('#')[0].split('?')[0];
+if(m) return new URL(m.getAttribute('data-root')||'./',here);
+var c=D.querySelector('link[rel=canonical]'), h=c&&c.getAttribute('href')||'';
+if(h.indexOf(SITE)!==0) return null;
+var path=h.slice(SITE.length), lp=new URL(here).pathname;
+if(!path) return new URL(lp.replace(/[^\/]*$/,''),here);
+return lp.slice(-path.length)===path?new URL(lp.slice(0,lp.length-path.length),here):null;
+}
+PL.canonURL=function(u){
+var here=location.href, x;
+try{ x=new URL(u||here,here); }catch(e){ return u||here; }
+if(x.href.indexOf(SITE)===0) return x.href;
+var r=null; try{ r=siteRoot(); }catch(e){ r=null; }
+if(!r||x.protocol!==r.protocol||x.host!==r.host||x.pathname.indexOf(r.pathname)!==0) return x.href;
+var rel=x.pathname.slice(r.pathname.length);
+return SITE+(rel==='index.html'?'':rel)+x.search+x.hash;
+};
+PL.share=function(o){
+o=o||{};
+var url=PL.canonURL(o.url||location.href), data={title:o.title||D.title,url:url}, sheet=!!navigator.share&&!navigator.webdriver&&coarse();
+if(o.text) data.text=o.text;
+try{ if(sheet&&navigator.canShare&&!navigator.canShare(data)) sheet=false; }catch(e){ sheet=false; }
+function copy(){ return PL.copyText(url,'Link copied').then(function(k){ return k?'copied':'selected'; }); }
+if(!sheet) return copy();
+return navigator.share(data).then(function(){ PL.toast('Shared'); return 'shared'; },
+function(e){ return e&&e.name==='AbortError'?'cancelled':copy(); });
+};
+PL.shareLink=function(title,url){ return PL.share({title:title,url:url||location.href}); };      
+var ON='This part of the page didn’t load: the connection may have dropped.', OFF='You’re offline: this part needs a connection.';
+function said(){ return navigator.onLine===false?OFF:ON; }
+var KEEP=/^(TABLE|TBODY|THEAD|TFOOT|TR|UL|OL|DL|SELECT|svg|g)$/;
+PL.dataFail=function(el,retry,o){
+if(typeof el==='string') el=D.querySelector(el);
+el=el||D.getElementById('main')||D.body; o=o||{};
+var b=D.createElement('div'), p=D.createElement('p'), k=D.createElement('button'), beside=!o.head&&KEEP.test(el.tagName);
+b.className='pl-fail'; b.setAttribute('role','status'); p.className='pl-fail-t'; p.textContent=said();
+k.type='button'; k.className='pl-pill pl-fail-b'; k.textContent='Try again'; b.appendChild(p); b.appendChild(k);
+function reset(){ if(b.isConnected){ k.disabled=false; k.textContent='Try again'; p.textContent=said(); } }
+k.addEventListener('click',function(){
+if(typeof retry!=='function'){ location.reload(); return; }
+k.disabled=true; k.textContent='Trying again…';
+var t=setTimeout(reset,10000), r;
+try{ r=retry(); }catch(e){ clearTimeout(t); reset(); return; }
+if(r&&typeof r.then==='function') r.then(function(){ clearTimeout(t); if(beside&&b.isConnected) b.remove(); },function(){ clearTimeout(t); reset(); });
+else if(beside&&el.childNodes.length){ clearTimeout(t); b.remove(); }
+});
+if(o.head) el.insertBefore(b,el.firstChild);
+else if(beside){ var at=/^(TBODY|THEAD|TFOOT|TR)$/.test(el.tagName)?el.closest('table'):el.tagName==='g'?el.ownerSVGElement:el; at=at||el;
+var x=at.previousElementSibling; if(x&&x.className==='pl-fail') x.remove(); el.innerHTML=''; at.parentNode.insertBefore(b,at); }
+else{ el.innerHTML=''; el.appendChild(b); }
+try{ b.dispatchEvent(new CustomEvent('pl:fail',{bubbles:true})); }catch(e){}
+return b;
+};
+PL.LOADMS=15000;
+PL.getJSON=function(url){
+var ac=typeof AbortController==='function'?new AbortController():null, tm=null;
+var late=new Promise(function(res,rej){ tm=setTimeout(function(){ try{ if(ac) ac.abort(); }catch(e){}
+rej(new Error(url+' did not arrive in '+Math.round(PL.LOADMS/1000)+' s')); },PL.LOADMS); });
+var got=fetch(url,ac?{signal:ac.signal}:undefined).then(function(r){ if(!r.ok) throw new Error(url+' '+r.status); return r.json(); });
+return Promise.race([got,late]).then(function(v){ clearTimeout(tm); return v; },function(e){ clearTimeout(tm); throw e; });
+};
+PL.loadJSON=function(url,part,retry){
+function go(){ if(location.protocol==='file:') return Promise.reject(new Error(url));
+return PL.getJSON(url); }
+return go().catch(function(e){ if(part) PL.dataFail(part,typeof retry==='function'?retry:null); throw e; });
+};
+function reword(){ [].forEach.call(D.querySelectorAll('.pl-fail'),function(b){ var k=b.querySelector('button'), p=b.querySelector('.pl-fail-t');
+if(p&&!(k&&k.disabled)) p.textContent=said(); }); }
+addEventListener('online',reword); addEventListener('offline',reword);
+var miss=[], tm=null;
+function sweep(){
+tm=null; var list=miss; miss=[];
+if(!list.length||D.querySelector('.pl-fail,[data-pl-retry]')||D.documentElement.hasAttribute('data-pl-failed')) return;
+var main=D.getElementById('main')||D.querySelector('main'), done=[];
+list.forEach(function(s){ var t=(s.closest&&(s.closest('[data-part]')||s.closest('main section')))||main;
+if(!t||done.indexOf(t)>=0) return; done.push(t); place(t); });
+}
+function layerOpen(){ var a=D.querySelectorAll('[aria-modal=true]'), i, r;
+for(i=0;i<a.length;i++){ r=a[i].getBoundingClientRect(); if(r.width>0&&r.height>0&&getComputedStyle(a[i]).visibility!=='hidden') return a[i]; } return null; }
+function place(t){
+var m=layerOpen();
+if(!m||m.contains(t)){ PL.dataFail(t,null,{head:true}); return; }
+var c=[m].concat([].slice.call(m.querySelectorAll('div,section,article'))).filter(function(e){ return /(auto|scroll)/.test(getComputedStyle(e).overflowY); })[0]||m;
+var b=PL.dataFail(c,null,{head:true}), iv=setInterval(function(){
+if(!b.isConnected){ clearInterval(iv); return; }
+if(!b.getClientRects().length){ clearInterval(iv); t.insertBefore(b,t.firstChild); } },400);
+}
+function noop(){}
+function stand(){
+if(!PL.tip){ PL.tip=function(){ return {show:noop,move:noop,hide:noop,visible:function(){ return false; }}; }; PL.tip.plStub=1; }
+if(!PL.hl) PL.hl={set:noop,clear:noop,on:{},off:{},bind:function(){ return noop; },plStub:1,
+hoverable:function(){ try{ return matchMedia('(hover:hover)').matches; }catch(e){ return false; } }};
+if(!PL.layer){ PL.layer=function(o){
+o=o||{}; var real=null, L={o:o};
+function R(){ if(!real&&PL.layer&&!PL.layer.plStub) real=PL.layer(o); return real; }
+try{ Object.defineProperty(L,'pushed',{enumerable:true,get:function(){ var r=R(); return r?r.pushed:false; },set:function(v){ var r=R(); if(r) r.pushed=v; }}); }catch(e){}
+['push','pop','swallow','sub','subBack','modal','unmodal','open','close'].forEach(function(k){ L[k]=function(){ var r=R(); return r?r[k].apply(r,arguments):false; }; });
+(PL._layers=PL._layers||[]).push(L);
+return L; };
+PL.layer.plStub=1; }
+if(!PL.hydrate){ PL.hydrate=function(id,html){ var el=D.getElementById(id); if(el) el.innerHTML=html; }; PL.hydrate.report=noop; }
+if(!PL.jump) PL.jump=function(el,block){ if(el&&el.scrollIntoView) el.scrollIntoView({block:block||'start'}); };
+if(!PL.say) PL.say=noop;
+if(!PL.scrubber) PL.scrubber=noop;
+if(!PL.sparks){ PL.sparks=noop; PL.sparks.axis=PL.sparks.brk=function(){ return ''; }; }
+if(!PL.chartSpot) PL.chartSpot=function(){ return null; };
+if(!PL.refLabel) PL.refLabel=function(o){ return {svg:'',key:(o&&o.text)||''}; };
+if(!PL.trendTab) PL.trendTab=noop;
+if(!PL.mixTab) PL.mixTab=noop;
+if(!PL.fitMin) PL.fitMin=function(){ return 0; };
+if(!PL.refit) PL.refit=function(fn){ try{ fn(); }catch(e){} };
+if(!PL.numword) PL.numword=function(n){      
+var O='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),
+T='  twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+n=Math.round(n); if(!(n>=0&&n<100)) return String(n); return n<20?O[n]:T[Math.floor(n/10)]+(n%10?'-'+O[n%10]:''); };
+if(!PL.capword) PL.capword=function(s){ s=String(s); return s.charAt(0).toUpperCase()+s.slice(1); };
+}
+addEventListener('error',function(e){
+var s=e.target, src=s&&s.tagName==='SCRIPT'?s.getAttribute('src')||'':null;
+if(src===null||!(s.hasAttribute('data-pl-payload')||/(^|\/)assets\/x-[^\/?#]+\.js([?#]|$)/.test(src))) return;
+try{ stand(); }catch(x){}
+miss.push(s);
+if(!tm) tm=setTimeout(sweep,D.readyState==='complete'?600:2500);
+},true);
+})();
+</script>
+<link rel="stylesheet" href="assets/x-project.765162807f.css" data-pl-css="full"><link rel="alternate" type="application/atom+xml" title="Public Ledger updates" href="../updates.xml"><link rel="alternate" type="application/json" title="Public Ledger updates (JSON)" href="../updates.json">
+<link rel="canonical" href="https://jcurry44.github.io/public-ledger/projects/oliver-street-walkability.html">
+<link rel="stylesheet" href="../assets/x-edition-ledger.b800fb4794.css" data-pl-edition>
+</head><body>
+<div class="page">
+<a class="pl-skip" href="#main">Skip to content</a><header class="pl-mast" data-variant="sheet" data-root="../"><div class="wrap pl-mast-in"><div class="pl-brand"><div class="pl-brandrow"><a class="pl-mark" href="../index.html">Public <b>Ledger</b></a><span class="pl-edition">Capital projects</span></div></div><div class="pl-side"><div class="pl-dateline"><span>Bills through Dec 1</span><span><span data-pl-built="2026-12-12" data-pl-short="updated">updated <b>Dec 12</b></span></span><span class="pl-dk"><a class="pl-fol" href="../follow.html" title="Each new warrant and county meeting, newest first, and the feed for a reader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4.5 11a8.5 8.5 0 0 1 8.5 8.5M4.5 4.5a15 15 0 0 1 15 15"/><circle cx="5.5" cy="18.5" r="1.4" fill="currentColor" stroke="none"/></svg><span>Follow updates</span></a></span></div><div class="pl-dateline pl-dl-ph"><span>Bills through Dec 1</span><span><span data-pl-built="2026-12-12" data-pl-short="updated">updated <b>Dec 12</b></span></span></div><div class="pl-acts"><a class="pl-homebtn" href="../index.html" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11.2 12 4l8.5 7.2"/><path d="M5.8 9.4V20h12.4V9.4"/><path d="M10 20v-5.2h4V20"/></svg></a><form class="pl-omni" role="search" action="../search.html" method="get"><label class="pl-vh" for="plQ">Search Public Ledger</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input id="plQ" type="search" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="plQL" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Search everything"><kbd aria-hidden="true">/</kbd><div class="pl-om-l" id="plQL" role="listbox" aria-label="Search results" hidden></div><p class="pl-vh" id="plQLS" role="status" aria-live="polite"></p></form><a class="pl-searchbtn" href="../search.html" data-sx aria-label="Search Public Ledger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></a><nav class="pl-switch" id="plSwitch" aria-label="Public Ledger pages" data-pl-foot><div class="pl-group"><button class="pl-verb" type="button" aria-expanded="false" aria-controls="plm-city">City<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pl-menu" id="plm-city" role="group" aria-label="City"><div class="pl-kick">City</div><a class="pl-dest" href="../index.html" data-parts><span class="pl-dl">City money</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">North Tonawanda<span class="pl-ds2"> &middot; filings 1995–2024 · claims through Dec 1</span></span></a><div class="pl-subs" role="group" aria-label="Parts of City money"><a class="pl-part" href="../claims.html">Every claim</a><a class="pl-part" href="../taxes.html">Tax estimate</a><a class="pl-part" href="../finances.html">Annual filings</a><a class="pl-part" href="../budget.html">City budget</a></div><a class="pl-dest" href="../projects/index.html" aria-current="page"><span class="pl-dl">Capital projects</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">follow a project, see new approvals and check the bills</span></a><a class="pl-dest" href="../briefs/index.html"><span class="pl-dl">Council briefs</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">55 warrants<span class="pl-ds2"> &middot; one printable page each</span></span></a><a class="pl-dest" href="../payees/index.html"><span class="pl-dl">Every payee</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">903 named payees<span class="pl-ds2"> &middot; a page for each</span></span></a><a class="pl-dest" href="../audit.html"><span class="pl-dl">Exception report</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">questions, not findings<span class="pl-ds2"> &middot; independent, from the public record</span></span></a></div></div><div class="pl-group"><button class="pl-verb" type="button" aria-expanded="false" aria-controls="plm-county">County<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pl-menu" id="plm-county" role="group" aria-label="County"><div class="pl-kick">County</div><a class="pl-dest" href="../decisions.html"><span class="pl-dl">Every resolution</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">the County's 6,164 resolutions<span class="pl-ds2"> &middot; votes read through Nov 24 · Dec 8 agenda posted</span></span></a><a class="pl-dest" href="../legislators.html"><span class="pl-dl">The legislators</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">every member's record<span class="pl-ds2"> &middot; votes since 2015</span></span></a><a class="pl-dest" href="../county.html"><span class="pl-dl">County money</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">Niagara County<span class="pl-ds2"> &middot; filings 1995–2025</span></span></a><a class="pl-dest" href="../atlas.html"><span class="pl-dl">Towns &amp; cities</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">the county and 20 cities, towns and villages<span class="pl-ds2"> &middot; each from its own filings</span></span></a><a class="pl-dest" href="../school.html"><span class="pl-dl">School district</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">North Tonawanda City School District<span class="pl-ds2"> &middot; FY2026</span></span></a></div></div><div class="pl-group pl-half"><button class="pl-verb" type="button" aria-expanded="false" aria-controls="plm-checks">How it’s checked<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="pl-menu" id="plm-checks" role="group" aria-label="How it’s checked"><div class="pl-kick">How it’s checked</div><a class="pl-part pl-xp" href="../checks.html"><span class="pl-dl">How it’s checked</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">55 of 55 warrants tie to the penny<span class="pl-ds2"> &middot; 6 read from scans</span></span></a><a class="pl-dest" href="../corrections.html"><span class="pl-dl">Corrections</span><span class="pl-dg" aria-hidden="true">&rarr;</span><span class="pl-ds">how an error is fixed<span class="pl-ds2"> &middot; every correction so far</span></span></a></div></div><a class="pl-about" href="../about.html">About</a><div class="pl-sheet-fresh" role="group" aria-label="How current this page is"><span class="pl-kick">Data as of</span><div class="pl-dateline pl-dl-sheet"><span>Bills through Dec 1</span><span><span data-pl-built="2026-12-12" data-pl-short="updated">updated <b>Dec 12</b></span></span></div></div><div class="pl-sheet-bar"><a class="pl-sheet-primary" href="../search.html" data-sx><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>Search</a><button class="pl-theme pl-theme-ic" type="button" aria-label="Switch theme"><svg class="pl-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z"/></svg><svg class="pl-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg></button><button class="pl-close pl-sheet-done" type="button">Done</button></div></nav><div class="pl-scrim" id="plScrim" hidden data-pl-keep></div><button class="pl-theme" id="theme" type="button" aria-label="Switch theme" title="Light / dark"><svg class="pl-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2A8.3 8.3 0 0 1 9.8 3.6a8.3 8.3 0 1 0 10.6 10.6z"/></svg><svg class="pl-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg></button><button class="pl-go" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="plSwitch" aria-label="Go to any Public Ledger page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></div></header>
+<main id="main" class="wrap read">
+<article class="pj pj-detail"><div class="pj-top"><div class="pj-path"><a href="index.html"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m10 5-7 7 7 7M3 12h18"/></svg> Capital projects</a> <span aria-hidden="true">/</span> Fund 623</div><div class="pj-actions" hidden><button class="pl-pill" type="button" id="pjFollow" data-key="623|OLIVER STREET WALKABILITY" aria-pressed="false" aria-describedby="pjPrivacy"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg><span>Follow</span></button><button type="button" class="pl-pill" id="pjCopy" data-url="https://jcurry44.github.io/public-ledger/projects/oliver-street-walkability.html" aria-label="Copy link"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-3 2-2a5 5 0 0 1 7 7l-3 3m-4 4-2 2a5 5 0 0 1-7-7l3-3"/></svg><span>Copy link</span></button></div><h1 class="pl-h1">Oliver Street Walkability</h1></div><div class="pj-followed" hidden><span id="pjPrivacy">Saved on this device only.</span> <a href="index.html#following">View followed projects →</a></div><span role="status" class="pj-status"></span><section class="pj-totals" aria-label="Council approvals"><div class="pj-total"><span>Total approved</span><strong>$116,229.67</strong><small>11 bills since Feb 18, 2025</small></div><div class="pj-latest"><span>Latest meeting</span><strong>+$33,107.67</strong><small>Nov 4, 2026 · 1 bill</small></div><div class="pj-history" data-points="[[&quot;Feb 18, 2025&quot;,&quot;$40,975.07&quot;,0.0,62.683],[&quot;Apr 15, 2025&quot;,&quot;$49,551.07&quot;,10.0,56.966],[&quot;May 6, 2025&quot;,&quot;$61,097.88&quot;,20.0,49.268],[&quot;Aug 5, 2025&quot;,&quot;$66,271.46&quot;,30.0,45.819],[&quot;Nov 5, 2025&quot;,&quot;$67,887.58&quot;,40.0,44.742],[&quot;Mar 17, 2026&quot;,&quot;$69,170.52&quot;,50.0,43.886],[&quot;May 5, 2026&quot;,&quot;$70,910.91&quot;,60.0,42.726],[&quot;June 2, 2026&quot;,&quot;$73,483.98&quot;,70.0,41.011],[&quot;July 7, 2026&quot;,&quot;$80,510.53&quot;,80.0,36.326],[&quot;Oct 20, 2026&quot;,&quot;$83,122.00&quot;,90.0,34.585],[&quot;Nov 4, 2026&quot;,&quot;$116,229.67&quot;,100.0,12.514]]"><div class="pj-histhead"><span>Running total by meeting</span><span class="pj-readout" aria-hidden="true"></span></div><div class="pj-plot"><div class="pj-scale"><span>$120K</span><span>$60K</span><span>$0</span></div><div class="pj-graph"><svg aria-hidden="true" viewBox="0 0 480 100" preserveAspectRatio="none"><defs><linearGradient id="pjWash" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#efbb72" stop-opacity=".32"/><stop offset="1" stop-color="#efbb72" stop-opacity=".02"/></linearGradient></defs><path d="M0 10H480 M0 50H480 M0 90H480" stroke="#c8dce7" stroke-opacity=".32" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/><path d="M0.00,62.68 L48.00,56.97 L96.00,49.27 L144.00,45.82 L192.00,44.74 L240.00,43.89 L288.00,42.73 L336.00,41.01 L384.00,36.33 L432.00,34.59 L480.00,12.51 L480 90H0Z" fill="url(#pjWash)"/><path d="M0.00,62.68 L48.00,56.97 L96.00,49.27 L144.00,45.82 L192.00,44.74 L240.00,43.89 L288.00,42.73 L336.00,41.01 L384.00,36.33 L432.00,34.59 L480.00,12.51" fill="none" stroke="#fac77d" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="pj-dots" aria-hidden="true"><i style="left:0.0%;top:62.683%"></i><i style="left:10.0%;top:56.966%"></i><i style="left:20.0%;top:49.268%"></i><i style="left:30.0%;top:45.819%"></i><i style="left:40.0%;top:44.742%"></i><i style="left:50.0%;top:43.886%"></i><i style="left:60.0%;top:42.726%"></i><i style="left:70.0%;top:41.011%"></i><i style="left:80.0%;top:36.326%"></i><i style="left:90.0%;top:34.585%"></i><i style="left:100.0%;top:12.514%"></i></span><button class="pj-scrub" type="button" hidden aria-controls="pj-meetings" aria-label="Explore the meetings" aria-describedby="pjInstructions"></button><span class="pl-vh" id="pjInstructions">Use the arrow keys to choose a meeting and Enter to open its bills.</span></div><div class="pj-dates"><span>Feb 18, 2025</span><span>Mar 17, 2026</span><span>Nov 4, 2026</span></div></div></div></section><div class="pj-body pj-norank"><div class="pj-bills"><div class="pj-switch" role="group" aria-label="View approvals" hidden><button type="button" data-view="latest" aria-controls="pj-latest">Latest bills</button><button type="button" data-view="meetings" aria-controls="pj-meetings">11 meetings</button><button type="button" data-view="payees" aria-controls="pj-payees">1 payee</button></div><section id="pj-latest" data-panel="latest" aria-label="Latest bills"><h2 class="pj-title">Latest bills</h2><details class="pj-entry" open><summary><span class="pj-label"><b>LaBELLA ASSOCIATES</b><span class="pj-meta">City record · page 11 of 30</span></span><b class="pj-num">$33,107.67</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg></summary><div class="pj-evidence"><a class="pj-receipt" href="../receipt.html?d=warrant-report-11-4-26&amp;po=V6-03741&amp;i=1#page=11"><span class="pj-document"><span><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6m-6 4h5"/></svg> Warrant report · Nov 4, 2026</span><span>PO V6-03741 · Line 1</span></span><span class="pj-scan" aria-hidden="true"><span style="aspect-ratio:792/33.80"><img alt="" src="../receipts/warrant-report-11-4-26/p11.webp" loading="lazy" style="top:-1591.124%"></span></span><span class="pj-document"><span>Account 623-5997-0245</span><b>Open page 11 <svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></b></span></a></div></details></section><section id="pj-meetings" data-panel="meetings" aria-label="11 meetings"><h2 class="pj-title">11 meetings</h2><details class="pj-entry"><summary><span class="pj-label"><b>Nov 4, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$33,107.67</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:80.800%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-11-4-26&amp;po=V6-03741&amp;i=1#page=11"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$33,107.67</b><span class="pj-meta">PO V6-03741 · Line 1 · <b>Open page 11 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-11-4-26.html">Council brief · Nov 4, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Oct 20, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$2,611.47</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:6.373%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-10-20-26b&amp;po=V6-03529&amp;i=1#page=9"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$2,611.47</b><span class="pj-meta">PO V6-03529 · Line 1 · <b>Open page 9 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-10-20-26b.html">Council brief · Oct 20, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>July 7, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$7,026.55</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:17.148%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-7-7-26&amp;po=V6-02002&amp;i=1#page=5"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$7,026.55</b><span class="pj-meta">PO V6-02002 · Line 1 · <b>Open page 5 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-7-7-26.html">Council brief · July 7, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>June 2, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$2,573.07</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:6.280%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-6-2-26&amp;po=V6-01598&amp;i=1#page=8"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$2,573.07</b><span class="pj-meta">PO V6-01598 · Line 1 · <b>Open page 8 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-6-2-26.html">Council brief · June 2, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>May 5, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$1,740.39</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:4.247%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-5-5-26&amp;po=V6-01237&amp;i=1#page=10"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$1,740.39</b><span class="pj-meta">PO V6-01237 · Line 1 · <b>Open page 10 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-5-5-26.html">Council brief · May 5, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Mar 17, 2026</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$1,282.94</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:3.131%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-3-17-26&amp;po=V6-00662&amp;i=1#page=14"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$1,282.94</b><span class="pj-meta">PO V6-00662 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-3-17-26.html">Council brief · Mar 17, 2026 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Nov 5, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$1,616.12</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:3.944%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-11-5-25&amp;po=V5-04086&amp;i=2#page=10"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$1,616.12</b><span class="pj-meta">PO V5-04086 · Line 2 · <b>Open page 10 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-11-5-25.html">Council brief · Nov 5, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Aug 5, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$5,173.58</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:12.626%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-8-5-25&amp;po=V5-02675&amp;i=2#page=5"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$5,173.58</b><span class="pj-meta">PO V5-02675 · Line 2 · <b>Open page 5 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-8-5-25.html">Council brief · Aug 5, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>May 6, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$11,546.81</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:28.180%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-5-6-25-b&amp;po=V5-01526&amp;i=2#page=18"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$11,546.81</b><span class="pj-meta">PO V5-01526 · Line 2 · scanned page · <b>Open page 18 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-5-6-25-b.html">Council brief · May 6, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Apr 15, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$8,576.00</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:20.930%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-4-15-25&amp;po=V5-01266&amp;i=2#page=14"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$8,576.00</b><span class="pj-meta">PO V5-01266 · Line 2 · scanned page · <b>Open page 14 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-4-15-25.html">Council brief · Apr 15, 2025 →</a></div></details><details class="pj-entry"><summary><span class="pj-label"><b>Feb 18, 2025</b><span class="pj-meta">1 bill</span></span><b class="pj-num">$40,975.07</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:100.000%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-2-18-25-2025&amp;po=V5-00379&amp;i=2#page=10"><span>LaBELLA ASSOCIATES</span><b class="pj-num">$40,975.07</b><span class="pj-meta">PO V5-00379 · Line 2 · <b>Open page 10 →</b></span></a><a class="pj-more" href="../briefs/warrant-report-2-18-25-2025.html">Council brief · Feb 18, 2025 →</a></div></details></section><section id="pj-payees" data-panel="payees" aria-label="1 payee"><h2 class="pj-title">1 payee</h2><details class="pj-entry"><summary><span class="pj-label"><b>LaBELLA ASSOCIATES</b><span class="pj-meta">11 bills</span></span><b class="pj-num">$116,229.67</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg><span class="pj-track" aria-hidden="true"><span style="width:100.000%"></span></span></summary><div class="pj-evidence"><a class="pj-line" href="../receipt.html?d=warrant-report-11-4-26&amp;po=V6-03741&amp;i=1#page=11"><span>Nov 4, 2026</span><b class="pj-num">$33,107.67</b><span class="pj-meta">PO V6-03741 · Line 1 · <b>Open page 11 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-10-20-26b&amp;po=V6-03529&amp;i=1#page=9"><span>Oct 20, 2026</span><b class="pj-num">$2,611.47</b><span class="pj-meta">PO V6-03529 · Line 1 · <b>Open page 9 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-7-7-26&amp;po=V6-02002&amp;i=1#page=5"><span>July 7, 2026</span><b class="pj-num">$7,026.55</b><span class="pj-meta">PO V6-02002 · Line 1 · <b>Open page 5 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-6-2-26&amp;po=V6-01598&amp;i=1#page=8"><span>June 2, 2026</span><b class="pj-num">$2,573.07</b><span class="pj-meta">PO V6-01598 · Line 1 · <b>Open page 8 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-5-5-26&amp;po=V6-01237&amp;i=1#page=10"><span>May 5, 2026</span><b class="pj-num">$1,740.39</b><span class="pj-meta">PO V6-01237 · Line 1 · <b>Open page 10 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-3-17-26&amp;po=V6-00662&amp;i=1#page=14"><span>Mar 17, 2026</span><b class="pj-num">$1,282.94</b><span class="pj-meta">PO V6-00662 · Line 1 · <b>Open page 14 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-11-5-25&amp;po=V5-04086&amp;i=2#page=10"><span>Nov 5, 2025</span><b class="pj-num">$1,616.12</b><span class="pj-meta">PO V5-04086 · Line 2 · <b>Open page 10 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-8-5-25&amp;po=V5-02675&amp;i=2#page=5"><span>Aug 5, 2025</span><b class="pj-num">$5,173.58</b><span class="pj-meta">PO V5-02675 · Line 2 · <b>Open page 5 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-5-6-25-b&amp;po=V5-01526&amp;i=2#page=18"><span>May 6, 2025</span><b class="pj-num">$11,546.81</b><span class="pj-meta">PO V5-01526 · Line 2 · scanned page · <b>Open page 18 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-4-15-25&amp;po=V5-01266&amp;i=2#page=14"><span>Apr 15, 2025</span><b class="pj-num">$8,576.00</b><span class="pj-meta">PO V5-01266 · Line 2 · scanned page · <b>Open page 14 →</b></span></a><a class="pj-line" href="../receipt.html?d=warrant-report-2-18-25-2025&amp;po=V5-00379&amp;i=2#page=10"><span>Feb 18, 2025</span><b class="pj-num">$40,975.07</b><span class="pj-meta">PO V5-00379 · Line 2 · <b>Open page 10 →</b></span></a><a class="pj-more" href="../payees/labella-associates.html">Payee profile →</a></div></details></section><div class="pj-links"><a href="../claims.html?proj=623%7COLIVER%20STREET%20WALKABILITY">All 11 bills in the register <svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div></div><aside class="pj-note"><svg class="pj-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 8 12 3l8 5M4 9h16M6 12v5m6-5v5m6-5v5M3 20h18"/></svg><span>These bills show what the council approved. Payments, project budgets and final costs are separate records.</span></aside><p class="po">North Tonawanda · https://jcurry44.github.io/public-ledger/projects/oliver-street-walkability.html</p></article><footer class="pl-foot wrap" id="about">
+<p class="pl-foot-c"><span>Also on Public Ledger:</span><a href="../index.html">City money</a><a href="../projects/index.html">Capital projects</a><a href="../claims.html">Every claim</a><a href="../payees/index.html">Every payee</a><a href="../brief.html">Council briefs</a></p>
+<details class="pl-fold"><summary>How this page was built</summary><p>These totals include credits and all approvals recorded here under fund 623, “OLIVER STREET WALKABILITY”, from Feb 18, 2025 through Nov 4, 2026. The City may shorten a name on its forms. The register groups matching descriptions within a fund.</p><p>Each bill opens on the page of the City’s report where it appears. A scanned report has no outline around the line. <a href="../checks.html">How the totals are verified</a></p></details>
+<p><b><a href="../about.html">About this site</a>.</b> Built by Joe Curry<span class="pl-foot-indep">, a North Tonawanda resident, from public records published by the City of North Tonawanda and Niagara County. Not affiliated with, endorsed by, or produced for either</span>. No one has paid for any of this site: no sponsor, no donations, and GitHub Pages hosts it for free. Every figure links to its source &mdash; <span class="pl-cx"><a class="pl-correct" href="../corrections.html" data-pl-correct>Report a correction</a> <button type="button" class="pl-cx-copy" data-pl-correct-copy>or copy it</button><span class="pl-cx-said" role="status" aria-live="polite"></span></span>.</p>
+<p class="pl-foot-x"><a class="pl-fol" href="../follow.html" title="Each new warrant and county meeting, newest first, and the feed for a reader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4.5 11a8.5 8.5 0 0 1 8.5 8.5M4.5 4.5a15 15 0 0 1 15 15"/><circle cx="5.5" cy="18.5" r="1.4" fill="currentColor" stroke="none"/></svg><span>Follow updates</span></a><a href="../words.html">Plain words</a></p><p class="pl-foot-x"><span class="pl-foot-xk">Explore:</span><a href="../contested.html">A quiz on the record</a><a href="../poster.html">Every resolution, one mark each</a></p>
+<p class="pl-foot-u pl-foot-np">No ads, no analytics, no cookies.</p>
+</footer>
+</main>
+</div>
+<script src="assets/x-project.b621ace630.js" data-pl-bundle="x"></script>
+<script>
+/* Project pages need no data requests. Without JS all three views remain readable. */
+(function () {
+  'use strict';
+  const root = document.querySelector('.pj');
+  const storageKey = 'pl-follow-projects';
+  const ret = window.PL && PL.ret;
+  const saved = (ret && ret.saved && ret.saved.s) || {};
+  const status = root.querySelector('.pj-status');
+  const follow = root.querySelector('#pjFollow');
+  function followed() {
+    try {
+      const value = JSON.parse(localStorage.getItem(storageKey) || '[]');
+      return new Set(Array.isArray(value) ? value.filter(k => typeof k === 'string') : []);
+    } catch (_) {
+      return new Set();
+    }
+  }
+  function refreshOnReturn(update) {
+    window.addEventListener('pageshow', update);
+    window.addEventListener('storage', e => {
+      if (e.key === storageKey || !e.key) update();
+    });
+  }
+  if (follow) {
+    const copy = root.querySelector('#pjCopy');
+    const buttons = [...root.querySelectorAll('[data-view]')];
+    const panels = [...root.querySelectorAll('[data-panel]')];
+    const key = follow.dataset.key;
+    let view;
+    function choose(requested) {
+      view = buttons.some(b => b.dataset.view === requested) ? requested : 'latest';
+      for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.view === view));
+      for (const panel of panels) {
+        panel.hidden = panel.dataset.panel !== view;
+        panel.querySelector('.pj-title').hidden = true;
+      }
+    }
+    for (const b of buttons) b.addEventListener('click', () => choose(b.dataset.view));
+    function showGroup(viewName, i) {
+      choose(viewName);
+      const panel = root.querySelector('#pj-' + viewName);
+      const entries = [...panel.querySelectorAll('details')];
+      const target = entries[i];
+      if (!target) return;
+      entries.forEach(el => { el.open = el === target; });
+      const summary = target.querySelector('summary');
+      summary.focus({preventScroll:true});
+      const r = summary.getBoundingClientRect();
+      if (r.top < 100 || r.bottom + 90 > window.innerHeight) {
+        summary.scrollIntoView({block:'center'});
+      }
+    }
+    for (const link of root.querySelectorAll('.pj-rank a')) {
+      link.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+        e.preventDefault();
+        if (link.dataset.recipient !== undefined) showGroup('payees', +link.dataset.recipient);
+        else {
+          choose('payees');
+          root.querySelector('button[data-view="payees"]').focus();
+        }
+      });
+    }
+    const historyChart = root.querySelector('.pj-history');
+    if (historyChart) {
+      const points = JSON.parse(historyChart.dataset.points);
+      const marks = historyChart.querySelectorAll('.pj-dots i');
+      const scrub = historyChart.querySelector('.pj-scrub');
+      const output = historyChart.querySelector('.pj-readout');
+      const last = points.length - 1;
+      let index = last;
+      function highlight(i, active=true) {
+        marks[index].classList.remove('is-current');
+        index = Math.max(0, Math.min(last, i));
+        const [day, amount, x] = points[index];
+        historyChart.style.setProperty('--pj-x', x + '%');
+        marks[index].classList.add('is-current');
+        output.classList.toggle('is-active', active);
+        output.textContent = active ? day + ' · ' + amount : points.length + ' meetings';
+        scrub.setAttribute('aria-label', day + ', cumulative approvals ' + amount + '. Open this meeting’s bills');
+      }
+      function nearest(e) {
+        const box = scrub.getBoundingClientRect();
+        return Math.round((e.clientX - box.left) * last / box.width);
+      }
+      scrub.hidden = false;
+      highlight(last, false);
+      scrub.addEventListener('pointermove', e => {
+        if (e.pointerType !== 'touch') highlight(nearest(e));
+      });
+      scrub.addEventListener('pointerleave', () => {
+        if (!scrub.matches(':focus-visible')) highlight(last, false);
+      });
+      scrub.addEventListener('focus', () => highlight(index));
+      scrub.addEventListener('blur', () => highlight(last, false));
+      scrub.addEventListener('keydown', e => {
+        const next = {ArrowRight:index+1,ArrowLeft:index-1,Home:0,End:last}[e.key];
+        if (next !== undefined) { e.preventDefault(); highlight(next); }
+      });
+      scrub.addEventListener('click', e => {
+        if (e.detail) highlight(nearest(e));
+        showGroup('meetings', last - index);
+      });
+    }
+    choose(saved.view || new URLSearchParams(location.search).get('view'));
+    if (ret) ret.keep(() => ({view}));
+    root.querySelector('.pj-switch').hidden = false;
+    function refresh() {
+      const on = followed().has(key);
+      follow.setAttribute('aria-pressed', String(on));
+      follow.querySelector('span').textContent = on ? 'Following' : 'Follow';
+      follow.title = on ? 'Stop following this project' : 'Follow this project on this device';
+      root.querySelector('.pj-followed').hidden = !on;
+    }
+    follow.addEventListener('click', () => {
+      const selection = followed();
+      const wasOn = selection.has(key);
+      if (wasOn) selection.delete(key);
+      else selection.add(key);
+      try {
+        localStorage.setItem(storageKey, JSON.stringify([...selection]));
+        status.textContent = '';
+        refresh();
+        if (window.PL && PL.toast) PL.toast(wasOn ? 'Project removed from Following' : 'Following on this device');
+      } catch (_) {
+        status.textContent = 'This browser can’t save your selection. Bookmark this page to return to it.';
+      }
+    });
+    copy.addEventListener('click', () => {
+      const url = copy.dataset.url + (view === 'latest' ? '' : '?view=' + view);
+      PL.copyText(url, 'Project link copied');
+    });
+    copy.hidden = !(window.PL && PL.copyText);
+    refresh();
+    refreshOnReturn(refresh);
+    root.querySelector('.pj-actions').hidden = false;
+    return;
+  }
+
+  const query = root.querySelector('#pjSearch');
+  const filters = [...root.querySelectorAll('[data-filter]')];
+  const list = [...root.querySelectorAll('.pj-list li')];
+  const empty = root.querySelector('.pj-empty');
+  const normalize = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const labels = list.map(row => normalize(row.dataset.key + ' ' + row.querySelector('b').textContent));
+  let onlyFollowing = location.hash === '#following';
+  function filter() {
+    const set = followed();
+    const terms = normalize(query.value).split(' ');
+    let matches = 0, count = 0;
+    list.forEach((row, i) => {
+      const on = set.has(row.dataset.key);
+      if (on) count++;
+      row.hidden = (onlyFollowing && !on) || !terms.every(word => labels[i].includes(word));
+      if (!row.hidden) matches++;
+    });
+    filters.forEach(b => b.setAttribute('aria-pressed', String((b.dataset.filter === 'following') === onlyFollowing)));
+    filters[1].textContent = 'Following (' + count + ')';
+    status.textContent = matches + (matches === 1 ? ' project' : ' projects') + ' shown';
+    empty.hidden = matches > 0;
+    empty.querySelector('span').textContent = onlyFollowing && !count
+      ? 'Open a project and select Follow to keep it here on this device.' : 'No projects match this search.';
+  }
+  function select(following) {
+    onlyFollowing = following;
+    try { history.replaceState(history.state, '', location.pathname + location.search + (following ? '#following' : '')); }
+    catch (_) { /* file: browsing can disallow updates to the address. */ }
+    filter();
+  }
+  filters.forEach(b => b.addEventListener('click', () => select(b.dataset.filter === 'following')));
+  empty.querySelector('button').addEventListener('click', () => {
+    query.value = '';
+    select(false);
+    query.focus();
+  });
+  query.value = saved.query || '';
+  query.addEventListener('input', filter);
+  window.addEventListener('hashchange', () => {
+    onlyFollowing = location.hash === '#following';
+    filter();
+  });
+  if (ret) ret.keep(() => ({query: query.value}));
+  status.classList.add('pl-vh');
+  root.querySelector('.pj-tools').hidden = false;
+  refreshOnReturn(filter);
+  filter();
+})();
+
+</script>
+</body></html>

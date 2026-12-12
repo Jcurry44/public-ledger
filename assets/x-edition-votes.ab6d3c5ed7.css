@@ -1,0 +1,193 @@
+@media screen{
+/* Shared ink, paper and data accents. The print styles keep their own palette. */
+:root {
+  --pl-navy:#102b47;
+  --pl-lede:linear-gradient(106deg,#102b47 0%,#173c58 63%,#16505d 125%);
+  --pl-white:#fffcf6;
+  --pl-pale:#d7e6ee;
+  --pl-mint:#9fe4d7;
+  --pl-gold:#fac77d;
+  --pl-hairline:#e1f1fa42;
+  --pl-teal:#12696b;
+  --pl-amber:#995b0b;
+  --pl-edge:inset 0 0 0 1px #cedce71c,0 2px 3px #102b4712;
+}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme="light"]) {--pl-teal:var(--pl-mint);--pl-amber:var(--pl-gold)}
+}
+:root[data-theme="dark"] {--pl-teal:var(--pl-mint);--pl-amber:var(--pl-gold)}
+.pl-mast .pl-edition {
+  color:var(--pl-teal);
+  border-color:color-mix(in srgb,var(--pl-teal) 32%,transparent);
+  background:color-mix(in srgb,var(--pl-teal) 6%,var(--card));
+}
+.pl-mast .pl-dateline .pl-fol {text-decoration-color:var(--pl-amber)}
+main .pl-kick,main .pl-kick a {color:var(--pl-amber)}
+main h1.pl-h1 {letter-spacing:-.035em}
+main .pl-toc a[aria-current],main .pl-toc .on>a {border-color:var(--pl-amber)}
+main .pl-btns .pl-btn {border-radius:9px}
+@media (hover:hover) {
+  .pl-mast .pl-mark:hover,.pl-foot a:hover {color:var(--pl-teal)}
+}
+
+/* County records. This sheet is included only on the six voting surfaces, inside @media screen. */
+main .pl-kick,main .pl-kick a{color:var(--pl-amber)}
+main .pl-h1{letter-spacing:-.034em;text-wrap:balance;overflow-wrap:anywhere}
+main .pl-h2{letter-spacing:-.018em}
+main .pl-lede b{color:var(--pl-teal)}
+main .pl-row::after{color:var(--pl-amber)}
+main .pl-row-v b.num{color:var(--pl-teal)}
+main :is(.macts,.racts,.sortrow) .pl-pill{min-height:44px;border-radius:10px}
+main :is(.macts,.racts) .pl-pill:first-child{background:var(--accent);border-color:var(--accent);color:var(--card)}
+main .pl-btns .pl-btn{border-radius:10px}
+main :is(.find,.mk,.rtally,#heroRows,.plate,.score:not(:empty)){
+  border-radius:15px;background:var(--pl-lede);box-shadow:0 2px 3px #102b4714}
+main :is(.find,.mk,.rtally,#heroRows,.plate){border:0}
+@media(max-width:640px){
+  main h1.pl-h1{font-size:clamp(25px,7.3vw,32px);line-height:1.15}
+  main .pl-lede{font-size:16px;line-height:1.45}
+  main :is(.find,.mk,.rtally,#heroRows,.plate,.score:not(:empty)){border-radius:12px}
+  main .pl-kick{font-size:12px}
+  main .rhero,main .mhero,main .hero{padding-top:17px}
+}
+
+/* Decisions. Keep the three links available with or without a posted tally. */
+main .hero-grid{column-gap:clamp(24px,3vw,48px)}
+main #heroRows{max-width:none;padding:4px clamp(14px,1.5vw,22px)}
+main #heroRows .pl-row{border-color:var(--pl-hairline);color:var(--pl-white);padding-block:13px;column-gap:8px}
+main #heroRows .pl-row-l{color:var(--pl-white)}
+main #heroRows .pl-row-s{color:var(--pl-pale)}
+main #heroRows .pl-row-v{font:600 23px/1.16 var(--font-serif);color:var(--pl-mint)}
+main #heroRows .pl-row::after{color:var(--pl-gold)}
+main #heroRows .pl-row:focus-visible{outline:2px solid var(--pl-gold);outline-offset:2px;border-radius:4px}
+main .hero-side .pl-check{background:var(--card);border-color:var(--rule-strong);border-radius:12px;color:var(--pl-teal)}
+main .hero-side .pl-check :is(b,i){color:var(--pl-teal)}
+main .hero-side .pl-check span{color:var(--muted)}
+main .hero-side .hmoney,main .dec-aside .asm li b.num:first-child{color:var(--pl-teal)}
+main .dec-aside .asm li{border-color:var(--pl-teal)}
+@media(min-width:980px){
+  main .hero .hero-grid{grid-template-columns:minmax(0,1fr) minmax(235px,35%);row-gap:0}
+  main .hero-grid .hero-main{display:contents}
+  main .hero-grid .hero-side{grid-column:2;grid-row:1/4}
+  main .hero-grid :is(.pl-kick,.pl-h1,.pl-lede){grid-column:1}
+  main .hero-grid :is(#heroRows,.pl-btns,.pl-indep){grid-column:1/-1}
+  main .hero-grid .pl-indep{max-width:none}
+  main #heroRows{display:grid;grid-template-columns:1.2fr 1fr .84fr;padding:18px 0}
+  main #heroRows .pl-row{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px;
+    border-top:0;padding:0 clamp(14px,1.3vw,22px);position:relative}
+  main #heroRows .pl-row+.pl-row{border-left:1px solid var(--pl-hairline)}
+  main #heroRows .pl-row-l{padding-right:12px}
+  main #heroRows .pl-row::after{position:absolute;right:12px;top:0}
+  main #heroRows .pl-row-v{font-size:27px}
+  main #heroRows .pl-row:focus-visible{outline-offset:-2px}
+}
+@media(hover:hover){
+  main #heroRows .pl-row:hover{background:transparent}
+  main #heroRows .pl-row:hover .pl-row-l{color:var(--pl-gold);text-decoration:underline;text-underline-offset:3px}
+  main .hero-side .pl-check:hover{border-color:var(--pl-teal)}
+}
+@media(max-width:640px){
+  main #heroRows .pl-row-l{font-size:16px}
+  main #heroRows .pl-row-v{font-size:20px}
+  main #heroRows .pl-row{padding-block:11px}
+  main .hero .pl-btns .pl-btn{padding-inline:8px;font-size:16px}
+}
+
+/* District finder. Its suggestions and answer retain their own paper and theme. */
+main .find .findr{border-color:var(--pl-hairline)}
+main .find .findl>.pl-h2,main .findr>.findq{color:var(--pl-white)}
+main .find .findl>.pl-sub,main .find .afind>label{color:var(--pl-pale)}
+main .find .afind>label{color:var(--pl-mint)}
+main .find .dchip{border-color:#d7e6ee80;color:var(--pl-white);background:#ffffff08}
+main .find .dchip:is([aria-current],:focus-visible){background:var(--pl-mint);border-color:var(--pl-mint);color:var(--pl-navy)}
+main .find .dchip:focus-visible,main .find .combo input:focus{outline:3px solid var(--pl-gold);outline-offset:2px}
+main .find .combo input{background:var(--pl-white);color:var(--pl-navy);border:1px solid transparent}
+main .find .combo input::placeholder{color:#536573;opacity:1}
+main .find .fres{border-left-color:var(--pl-amber)}
+@media(min-width:900px){
+  main .find{grid-template-columns:minmax(0,1fr) minmax(432px,.94fr);column-gap:26px;padding:24px}
+  main .findr{padding-left:24px}
+}
+@media(hover:hover){
+  main .find .dchip:hover{color:var(--pl-navy);background:var(--pl-gold);border-color:var(--pl-gold)}
+}
+@media(max-width:640px){
+  main .findsec{padding-top:14px}
+  main .find .findl>.pl-sub{font-size:16px}
+}
+
+/* Member record. Keep a single grid and a consistent order at every width. */
+main .mhero .mk{max-width:none;gap:0;padding:22px 0}
+main .mk .mkc{min-width:0;background:transparent;border:0;border-radius:0;padding:0 clamp(16px,2vw,32px)}
+main .mk .mkc+.mkc{border-left:1px solid var(--pl-hairline)}
+main .mk .mkc span{font-size:13px;font-weight:600;letter-spacing:.065em;text-transform:uppercase;color:var(--pl-pale)}
+main .mk .mkc b{color:var(--pl-white);font-size:clamp(30px,3vw,42px);letter-spacing:-.035em;line-height:1.15;margin:4px 0}
+main .mk .mkc:nth-child(2) b{color:var(--pl-mint)}
+main .mk .mkc small{color:var(--pl-pale)}
+main .mk .mkc .mcmp{color:var(--pl-gold)}
+@media(max-width:760px){
+  main .mhero .mk{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px;margin-top:14px}
+  main .mk .mkc{padding:13px 0}
+  main .mk .mkc:nth-child(odd){border-left:0;padding-right:10px}
+  main .mk .mkc:nth-child(even){padding-left:12px}
+  main .mk .mkc:nth-child(n+3){border-top:1px solid var(--pl-hairline)}
+  main .mk .mkc span{font-size:12px;letter-spacing:.045em}
+  main .mk .mkc .mcmp{margin-top:3px}
+  main .mk .mkc b{font-size:27px;margin:2px 0}
+}
+
+/* Resolution. Separate the recorded tally, any missing vote and the original minutes. */
+main .rhero .rtally{padding:18px 24px;gap:5px 20px;color:var(--pl-white)}
+main .rtally .rout,main .rtally .rnum{font:600 clamp(26px,3vw,35px)/1.18 var(--font-serif);letter-spacing:-.02em;color:var(--pl-white)}
+main .rtally .rnum{color:var(--pl-mint);border-left:1px solid var(--pl-hairline);padding-left:20px}
+main .rtally .rab{color:var(--pl-pale)}
+main .rtally .rout:only-child,main .rtally .rout.fail{color:var(--pl-gold);border-color:var(--pl-gold)}
+main .rhero .rline{margin-top:14px}
+main .rsec .vroll .vt:not(.no,.ab){border-left-color:var(--pl-teal)}
+main .rsec .vroll .vt.no{border-left-color:var(--pl-amber)}
+main .rsec .vroll .vt.no span{color:var(--pl-amber)}
+main .rsec .vroll .vt{border-radius:8px}
+main .rsec .rfl b.num{color:var(--pl-teal)}
+@media(max-width:640px){
+  main .rhero .rtally{padding:14px 16px;gap:4px 12px}
+  main .rtally .rnum{padding-left:12px}
+  main .rtally .rab{font-size:15px}
+  main .rsec{padding-top:23px}
+}
+
+/* Quiz. A continuous score and question panel without changing the answer states. */
+html[data-pl-page="contested"] main #score:not(:empty){
+  border-radius:14px 14px 0 0;color:var(--pl-mint);padding:14px 18px 0;font-size:15px;letter-spacing:.02em}
+main #stage .qq#yrl{background:var(--pl-lede);color:var(--pl-white);margin:0;border-radius:0 0 14px 14px;
+  padding:6px 18px 16px;font:600 clamp(20px,2vw,25px)/1.3 var(--font-serif);letter-spacing:-.01em}
+main #stage .qq .num{color:var(--pl-gold)}
+main #stage:empty{display:none}
+main #stage .rnote{margin-top:10px}
+main #stage .card .cn{color:var(--pl-teal);border-color:var(--pl-teal)}
+main #stage .card:not(.show) .pick:focus-visible{outline:3px solid var(--pl-amber);outline-offset:3px}
+@media(hover:hover){
+  main #stage .card:not(.show):hover{border-color:var(--pl-teal)}
+}
+@media(max-width:640px){
+  html[data-pl-page="contested"] main.wrap{padding-top:16px}
+  main #stage .card .pick{padding-block:12px}
+}
+
+/* Poster. Preserve hollow vs solid marks, mobile and desktop hit boxes and every tooltip. */
+@media(forced-colors:none){
+  main .plate :is(.an,.yl){fill:var(--pl-white)}
+  main .plate .yc{fill:var(--pl-pale)}
+  main .plate .axis{stroke:var(--pl-hairline)}
+  main .plate .q{stroke:var(--pl-mint)}
+  main .plate .u{stroke:var(--pl-pale)}
+  main .plate .lead{stroke:var(--pl-pale)}
+  main .plate :is(.co,.c){stroke:var(--pl-gold)}
+  main .plate .f{fill:var(--pl-gold)}
+  main .plate .h{stroke:var(--pl-gold);fill:var(--pl-navy)}
+  main .legend .lg .lq{background:var(--pl-teal)}
+  main .legend .lg .lc{background:var(--pl-amber);box-shadow:0 0 0 1px var(--pl-amber)}
+  main .legend .lg .lc::after{border-color:var(--pl-amber)}
+  main .legend .lg .lf::after{background:var(--pl-amber)}
+}
+
+}

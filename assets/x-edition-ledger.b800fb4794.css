@@ -1,0 +1,161 @@
+@media screen{
+/* Shared ink, paper and data accents. The print styles keep their own palette. */
+:root {
+  --pl-navy:#102b47;
+  --pl-lede:linear-gradient(106deg,#102b47 0%,#173c58 63%,#16505d 125%);
+  --pl-white:#fffcf6;
+  --pl-pale:#d7e6ee;
+  --pl-mint:#9fe4d7;
+  --pl-gold:#fac77d;
+  --pl-hairline:#e1f1fa42;
+  --pl-teal:#12696b;
+  --pl-amber:#995b0b;
+  --pl-edge:inset 0 0 0 1px #cedce71c,0 2px 3px #102b4712;
+}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme="light"]) {--pl-teal:var(--pl-mint);--pl-amber:var(--pl-gold)}
+}
+:root[data-theme="dark"] {--pl-teal:var(--pl-mint);--pl-amber:var(--pl-gold)}
+.pl-mast .pl-edition {
+  color:var(--pl-teal);
+  border-color:color-mix(in srgb,var(--pl-teal) 32%,transparent);
+  background:color-mix(in srgb,var(--pl-teal) 6%,var(--card));
+}
+.pl-mast .pl-dateline .pl-fol {text-decoration-color:var(--pl-amber)}
+main .pl-kick,main .pl-kick a {color:var(--pl-amber)}
+main h1.pl-h1 {letter-spacing:-.035em}
+main .pl-toc a[aria-current],main .pl-toc .on>a {border-color:var(--pl-amber)}
+main .pl-btns .pl-btn {border-radius:9px}
+@media (hover:hover) {
+  .pl-mast .pl-mark:hover,.pl-foot a:hover {color:var(--pl-teal)}
+}
+
+/* Municipal, City and reference pages. */
+main :is(.strip,.bt-row,.bx-new,.pj-tools,.py-top>.py-kpi:first-child,.py-sum,.hcard,
+          .cx-act,.pl-aside:has(.ask),.pl-aside:has(.asgo),.rline:not(:empty),.rempty .pl-lede) {
+  --ink:var(--pl-white);
+  --muted:var(--pl-pale);
+  --faint:var(--pl-pale);
+  --accent:var(--pl-mint);
+  --accent-soft:#ffffff12;
+  --rule:var(--pl-hairline);
+  --rule-strong:#e1f1fa70;
+  --ok:var(--pl-mint);
+  --exp-ink:var(--pl-gold);
+  --link:var(--pl-mint);
+  background:var(--pl-lede);
+  color:var(--pl-white);
+  border:0;
+  border-radius:15px;
+  box-shadow:var(--pl-edge);
+}
+main :is(.strip,.bt-row,.bx-new,.pj-tools,.hcard,.pl-aside,.cx-act) :focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:2px;
+}
+main :is(.ab-lede,.wd-lede),main:has(.first5)>.pl-lede {
+  padding-left:16px;
+  border-left:3px solid var(--pl-amber);
+}
+main :is(.ab-row,.wd-list) dt,main .py-what b,main .pl-lede b,main .bg-h1 b,
+main .pl-aside .ar dd.num,main .pj-list .pj-num,main .bsub a:not(.pl-dfn) {
+  color:var(--pl-teal);
+}
+main .pl-aside .ar dd.num {font-variant-numeric:tabular-nums}
+main :is(.py-row .bar i,.vt i) {background:var(--pl-teal)}
+main :is(.bc,.py-mo,.pl-aside) {border-radius:14px}
+
+/* A warrant, its usual size, rank and reconciliation. Preserve the 2 x 2 phone grid. */
+main .strip>.cell,main .bt-row :is(.pl-stat-u,.pl-stat-l) {color:var(--pl-pale)}
+main .strip .fig,main .strip .fig a,main .bt-row .bt-n {color:var(--pl-white)}
+main .strip .st-typ .fig a,main .bt-row #tPay .bt-n {color:var(--pl-gold)}
+main .strip .okpill a,main .bt-row #tChg .bt-n {color:var(--pl-mint)}
+@media (max-width:400px),(min-width:701px) and (max-width:800px) {
+  main .strip>.cell {padding:12px}
+  main .strip :is(.okpill,.fig) {font-size:var(--fs-21);line-height:var(--lh-28)}
+}
+@media (max-width:355px) {
+  main .strip>.cell {padding:11px 9px}
+  main .strip :is(.okpill,.fig) {font-size:19px;letter-spacing:-.025em}
+}
+main .bt-row .bt {background:none;border-color:var(--pl-hairline)}
+main .bx-new .bx-k {color:var(--pl-gold)}
+main .bx-new .bx-v {color:var(--pl-white);letter-spacing:-.025em}
+main .bx-new .bx-s {color:var(--pl-pale)}
+main :is(.bx-new .bx-go,.cx-act .pl-btn.pri) {background:var(--pl-mint);color:var(--pl-navy);border:0}
+main :is(.g-tl,.map) {--bar:var(--pl-teal)}
+main .bk .tabs [aria-selected=true] {background:var(--accent);color:var(--card)}
+main .bk .tabs {border-radius:11px}
+main .bk .tabs button {border-radius:9px}
+
+/* Make the search and saved-project switch one control strip. */
+main .pj .pj-tools {padding:12px 20px;margin-bottom:3px;gap:6px 16px}
+main .pj-tools .pj-switch button {min-height:44px;color:var(--pl-pale)}
+main .pj-tools .pj-switch button[aria-pressed=true] {color:var(--pl-white);border-color:var(--pl-gold)}
+main .pj-tools #pjSearch {
+  min-height:44px;
+  margin:0;
+  background:#ffffff0c;
+  color:var(--pl-white);
+  border-color:#d7e6ee88;
+  border-radius:9px;
+  color-scheme:dark;
+}
+main .pj-tools #pjSearch::placeholder {color:var(--pl-pale);opacity:1}
+main .pj-list a {padding-inline:4px}
+main .pj-list .pj-label b {color:var(--ink)}
+main .pj-list .pj-num {font-variant-numeric:tabular-nums}
+@media(max-width:700px) {
+  main .pj .pj-tools {padding:13px 13px 6px}
+  main .pj-tools .pj-switch {gap:14px}
+  main .pj-tools .pj-switch button {font-size:14px}
+}
+@media(max-width:360px) {
+  main .pj-tools .pj-switch {gap:8px}
+  main .pj-tools .pj-switch button {font-size:13px}
+  main .pj-tools #pjSearch::placeholder {font-size:14px}
+}
+
+/* The payee's approved total leads. Month and individual claim amounts stay distinct. */
+main .py-top>.py-kpi {border-radius:12px}
+main .py-top>.py-kpi:first-child {padding:13px 15px}
+main .py-top>.py-kpi:first-child>span {color:var(--pl-gold)}
+main .py-top>.py-kpi>b {font-family:var(--font-serif);font-weight:600;letter-spacing:-.025em;overflow-wrap:anywhere}
+main .py-top>a.py-kpi b,main .py-go {color:var(--pl-teal)}
+main .py-sum {padding:15px 20px}
+main .py-sum b {color:var(--pl-mint)}
+main .py-find input {border-radius:9px}
+@media(max-width:410px) {
+  main .py-top>.py-kpi,main .py-top>.py-kpi:first-child {padding:12px 10px}
+  main .py-top>.py-kpi>b {font-size:clamp(16px,5vw,20px);letter-spacing:-.035em}
+}
+@media(min-width:1180px) {
+  main .py-top>.py-kpi:first-child>b {font-size:var(--fs-26);line-height:var(--lh-32)}
+}
+
+/* Annual filings and their context. Links in this block also work when a prior year is selected. */
+main .hcard .hreg,main .hcard .hreg-t b {color:var(--pl-gold)}
+main .hcard #hNetV {color:var(--pl-mint);border-color:var(--pl-mint)}
+main .hcard .hmove {background:#ffffff08}
+main .hcard .hreset {color:var(--pl-white);background:#ffffff12;border-color:var(--rule-strong)}
+main .hcard :is(.hproof,.hfoot,.hus) {color:var(--pl-pale)}
+main .pl-aside:has(.asgo) .ar dd.num,main .pl-aside .ask {color:var(--pl-gold)}
+main .pl-aside:has(.ask) .num {color:var(--pl-mint)}
+main .pl-aside:has(.asgo) .pl-check {background:#ffffff0c;color:var(--pl-white)}
+main .cx-top .cx-act {padding:clamp(16px,2vw,22px)}
+main .cx-act .pl-cx-copy {color:var(--pl-mint)}
+main .cx-act .cx-ak {color:var(--pl-white)}
+main .rline:not(:empty),main .rempty .pl-lede {padding:14px 18px}
+main .rline .num {color:var(--pl-mint)}
+main .racts .pl-pill {border-radius:9px}
+main .racts #rOrig {background:var(--accent);color:var(--card)}
+@media(hover:hover) {
+  main .bt-row .bt:hover,main .hcard .hmove:hover {background:#ffffff14}
+  main .bx-new:hover .bx-go,main .cx-act .pl-btn.pri:hover {background:var(--pl-white)}
+  main .pj-list a:hover {background:var(--card)}
+}
+@media(forced-colors:active) {
+  main :is(.strip,.bt-row,.bx-new,.pj-tools,.py-kpi,.py-sum,.hcard,.cx-act,.pl-aside,.rline:not(:empty)) {border:1px solid CanvasText}
+}
+
+}

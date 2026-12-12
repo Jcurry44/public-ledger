@@ -6,9 +6,9 @@
    bus most wants (the front, every claim, every resolution) and their files are kept ahead of time, about 3 MB before compression, and
    never on a Save-Data or a slow connection. Everything else is kept when it is opened. The page says when it is showing a kept copy
    (the chrome script's offline strip). Bump VERSION to drop every kept copy at once. */
-var VERSION = 'pl-v2', PAGES = VERSION + '-pages', FILES = VERSION + '-files', KEEP = 160;      // r8 F-15: v2 - the offline page lists what is kept
+var VERSION = 'pl-v3', PAGES = VERSION + '-pages', FILES = VERSION + '-files', KEEP = 160;      // r8 F-15: v2 - the offline page lists what is kept
 
-var SHELL = ['index.html', 'claims.html', 'decisions.html'], SHELL_DATA = ['data/home.js', 'data/register.js'], SHELL_WAIT = 20000;
+var SHELL = ['index.html', 'claims.html', 'decisions.html'], SHELL_DATA = ['data/home.js', 'data/register.js', 'data/osc-data.js', 'data/page-data.js'], SHELL_WAIT = 20000;
 
 // r10 F-36: one file at a time at low priority; a failure costs nothing (that page is still kept when it is opened). The worker takes over
 // after this or SHELL_WAIT, whichever is first: the page that registered it is not controlled yet, so its loading never waits on this.

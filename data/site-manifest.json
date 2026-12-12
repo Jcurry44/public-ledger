@@ -1,6 +1,6 @@
 {
- "built": "2026-12-07",
- "builtLabel": "12/07/2026",
+ "built": "2026-12-12",
+ "builtLabel": "12/12/2026",
  "site": "https://jcurry44.github.io/public-ledger",
  "pageFeed": {
   "index": "warrants",
@@ -640,7 +640,7 @@
      "exact": true
     }
    ],
-   "grammar": "Through Dec 1, 2026 \u00b7 built Dec 7, 2026"
+   "grammar": "Through Dec 1, 2026 \u00b7 built Dec 12, 2026"
   },
   "decisions": {
    "id": "decisions",
@@ -656,8 +656,8 @@
     {
      "id": "2026-12-08",
      "date": "2026-12-08",
-     "title": "Dec 8, 2026: the county legislature took up 9 resolutions",
-     "summary": "On the agenda; the votes are read from the minutes once the county posts them.",
+     "title": "Dec 8, 2026: 9 resolutions on the county legislature\u2019s agenda",
+     "summary": "No outcomes verified yet. Public Ledger checks the county minutes for votes.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-12-08",
      "n": 9
@@ -665,8 +665,8 @@
     {
      "id": "2026-11-24",
      "date": "2026-11-24",
-     "title": "Nov 24, 2026: the county legislature took up 4 resolutions",
-     "summary": "4 adopted; no votes against.",
+     "title": "Nov 24, 2026: county legislature results for 4 resolutions",
+     "summary": "4 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-11-24",
      "n": 4
@@ -674,8 +674,8 @@
     {
      "id": "2026-11-17",
      "date": "2026-11-17",
-     "title": "Nov 17, 2026: the county legislature took up 52 resolutions",
-     "summary": "52 adopted; no votes against.",
+     "title": "Nov 17, 2026: county legislature results for 52 resolutions",
+     "summary": "52 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-11-17",
      "n": 52
@@ -683,8 +683,8 @@
     {
      "id": "2026-10-20",
      "date": "2026-10-20",
-     "title": "Oct 20, 2026: the county legislature took up 54 resolutions",
-     "summary": "54 adopted; 1 with votes against.",
+     "title": "Oct 20, 2026: county legislature results for 54 resolutions",
+     "summary": "54 adopted. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-10-20",
      "n": 54
@@ -692,8 +692,8 @@
     {
      "id": "2026-09-22",
      "date": "2026-09-22",
-     "title": "Sept 22, 2026: the county legislature took up 97 resolutions",
-     "summary": "95 adopted, 2 with no vote recorded; no votes against.",
+     "title": "Sept 22, 2026: partial county legislature results for 97 resolutions",
+     "summary": "95 adopted, 2 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-09-22",
      "n": 97
@@ -701,8 +701,8 @@
     {
      "id": "2026-08-04",
      "date": "2026-08-04",
-     "title": "Aug 4, 2026: the county legislature took up 62 resolutions",
-     "summary": "61 adopted, 1 with no vote recorded; no votes against.",
+     "title": "Aug 4, 2026: partial county legislature results for 62 resolutions",
+     "summary": "61 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-08-04",
      "n": 62
@@ -710,8 +710,8 @@
     {
      "id": "2026-06-16",
      "date": "2026-06-16",
-     "title": "June 16, 2026: the county legislature took up 54 resolutions",
-     "summary": "53 adopted, 1 with no vote recorded; 1 with votes against.",
+     "title": "June 16, 2026: partial county legislature results for 54 resolutions",
+     "summary": "53 adopted, 1 with an unverified outcome. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-06-16",
      "n": 54
@@ -719,8 +719,8 @@
     {
      "id": "2026-05-28",
      "date": "2026-05-28",
-     "title": "May 28, 2026: the county legislature took up 3 resolutions",
-     "summary": "2 adopted, 1 with no vote recorded; no votes against.",
+     "title": "May 28, 2026: partial county legislature results for 3 resolutions",
+     "summary": "2 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-05-28",
      "n": 3
@@ -728,8 +728,8 @@
     {
      "id": "2026-05-19",
      "date": "2026-05-19",
-     "title": "May 19, 2026: the county legislature took up 38 resolutions",
-     "summary": "38 adopted; no votes against.",
+     "title": "May 19, 2026: county legislature results for 38 resolutions",
+     "summary": "38 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-05-19",
      "n": 38
@@ -737,8 +737,8 @@
     {
      "id": "2026-05-05",
      "date": "2026-05-05",
-     "title": "May 5, 2026: the county legislature took up 10 resolutions",
-     "summary": "10 adopted; no votes against.",
+     "title": "May 5, 2026: county legislature results for 10 resolutions",
+     "summary": "10 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-05-05",
      "n": 10
@@ -746,8 +746,8 @@
     {
      "id": "2026-04-21",
      "date": "2026-04-21",
-     "title": "Apr 21, 2026: the county legislature took up 67 resolutions",
-     "summary": "67 adopted; no votes against.",
+     "title": "Apr 21, 2026: county legislature results for 67 resolutions",
+     "summary": "67 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-04-21",
      "n": 67
@@ -755,8 +755,8 @@
     {
      "id": "2026-03-24",
      "date": "2026-03-24",
-     "title": "Mar 24, 2026: the county legislature took up 82 resolutions",
-     "summary": "82 adopted; no votes against.",
+     "title": "Mar 24, 2026: county legislature results for 82 resolutions",
+     "summary": "82 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-03-24",
      "n": 82
@@ -764,8 +764,8 @@
     {
      "id": "2026-02-17",
      "date": "2026-02-17",
-     "title": "Feb 17, 2026: the county legislature took up 74 resolutions",
-     "summary": "74 adopted; no votes against.",
+     "title": "Feb 17, 2026: county legislature results for 74 resolutions",
+     "summary": "74 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-02-17",
      "n": 74
@@ -773,8 +773,8 @@
     {
      "id": "2026-01-20",
      "date": "2026-01-20",
-     "title": "Jan 20, 2026: the county legislature took up 45 resolutions",
-     "summary": "45 adopted; no votes against.",
+     "title": "Jan 20, 2026: county legislature results for 45 resolutions",
+     "summary": "45 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2026-01-20",
      "n": 45
@@ -782,8 +782,8 @@
     {
      "id": "2025-12-09",
      "date": "2025-12-09",
-     "title": "Dec 9, 2025: the county legislature took up 13 resolutions",
-     "summary": "12 adopted, 1 rejected; 2 with votes against.",
+     "title": "Dec 9, 2025: county legislature results for 13 resolutions",
+     "summary": "12 adopted, 1 rejected. 2 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-12-09",
      "n": 13
@@ -791,8 +791,8 @@
     {
      "id": "2025-12-02",
      "date": "2025-12-02",
-     "title": "Dec 2, 2025: the county legislature took up 21 resolutions",
-     "summary": "21 adopted; no votes against.",
+     "title": "Dec 2, 2025: county legislature results for 21 resolutions",
+     "summary": "21 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-12-02",
      "n": 21
@@ -800,8 +800,8 @@
     {
      "id": "2025-11-18",
      "date": "2025-11-18",
-     "title": "Nov 18, 2025: the county legislature took up 54 resolutions",
-     "summary": "54 adopted; no votes against.",
+     "title": "Nov 18, 2025: county legislature results for 54 resolutions",
+     "summary": "54 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-11-18",
      "n": 54
@@ -809,8 +809,8 @@
     {
      "id": "2025-10-21",
      "date": "2025-10-21",
-     "title": "Oct 21, 2025: the county legislature took up 50 resolutions",
-     "summary": "50 adopted; no votes against.",
+     "title": "Oct 21, 2025: county legislature results for 50 resolutions",
+     "summary": "50 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-10-21",
      "n": 50
@@ -818,8 +818,8 @@
     {
      "id": "2025-09-16",
      "date": "2025-09-16",
-     "title": "Sept 16, 2025: the county legislature took up 60 resolutions",
-     "summary": "59 adopted, 1 with no vote recorded; no votes against.",
+     "title": "Sept 16, 2025: partial county legislature results for 60 resolutions",
+     "summary": "59 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-09-16",
      "n": 60
@@ -827,8 +827,8 @@
     {
      "id": "2025-08-18",
      "date": "2025-08-18",
-     "title": "Aug 18, 2025: the county legislature took up 1 resolution",
-     "summary": "1 adopted; no votes against.",
+     "title": "Aug 18, 2025: county legislature results for 1 resolution",
+     "summary": "1 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-08-18",
      "n": 1
@@ -836,8 +836,8 @@
     {
      "id": "2025-08-05",
      "date": "2025-08-05",
-     "title": "Aug 5, 2025: the county legislature took up 62 resolutions",
-     "summary": "62 adopted; no votes against.",
+     "title": "Aug 5, 2025: county legislature results for 62 resolutions",
+     "summary": "62 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-08-05",
      "n": 62
@@ -845,8 +845,8 @@
     {
      "id": "2025-06-17",
      "date": "2025-06-17",
-     "title": "June 17, 2025: the county legislature took up 49 resolutions",
-     "summary": "49 adopted; 1 with votes against.",
+     "title": "June 17, 2025: county legislature results for 49 resolutions",
+     "summary": "49 adopted. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-06-17",
      "n": 49
@@ -854,8 +854,8 @@
     {
      "id": "2025-05-20",
      "date": "2025-05-20",
-     "title": "May 20, 2025: the county legislature took up 30 resolutions",
-     "summary": "30 adopted; 2 with votes against.",
+     "title": "May 20, 2025: county legislature results for 30 resolutions",
+     "summary": "30 adopted. 2 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-05-20",
      "n": 30
@@ -863,8 +863,8 @@
     {
      "id": "2025-05-06",
      "date": "2025-05-06",
-     "title": "May 6, 2025: the county legislature took up 56 resolutions",
-     "summary": "56 adopted; no votes against.",
+     "title": "May 6, 2025: county legislature results for 56 resolutions",
+     "summary": "56 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-05-06",
      "n": 56
@@ -872,8 +872,8 @@
     {
      "id": "2025-04-08",
      "date": "2025-04-08",
-     "title": "Apr 8, 2025: the county legislature took up 25 resolutions",
-     "summary": "25 adopted; 1 with votes against.",
+     "title": "Apr 8, 2025: county legislature results for 25 resolutions",
+     "summary": "25 adopted. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-04-08",
      "n": 25
@@ -881,8 +881,8 @@
     {
      "id": "2025-03-18",
      "date": "2025-03-18",
-     "title": "Mar 18, 2025: the county legislature took up 78 resolutions",
-     "summary": "78 adopted; no votes against.",
+     "title": "Mar 18, 2025: county legislature results for 78 resolutions",
+     "summary": "78 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-03-18",
      "n": 78
@@ -890,8 +890,8 @@
     {
      "id": "2025-02-18",
      "date": "2025-02-18",
-     "title": "Feb 18, 2025: the county legislature took up 70 resolutions",
-     "summary": "70 adopted; 1 with votes against.",
+     "title": "Feb 18, 2025: county legislature results for 70 resolutions",
+     "summary": "70 adopted. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-02-18",
      "n": 70
@@ -899,8 +899,8 @@
     {
      "id": "2025-01-21",
      "date": "2025-01-21",
-     "title": "Jan 21, 2025: the county legislature took up 59 resolutions",
-     "summary": "58 adopted, 1 with no vote recorded; no votes against.",
+     "title": "Jan 21, 2025: partial county legislature results for 59 resolutions",
+     "summary": "58 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-01-21",
      "n": 59
@@ -908,8 +908,8 @@
     {
      "id": "2025-01-07",
      "date": "2025-01-07",
-     "title": "Jan 7, 2025: the county legislature took up 2 resolutions",
-     "summary": "1 adopted, 1 with no vote recorded; no votes against.",
+     "title": "Jan 7, 2025: partial county legislature results for 2 resolutions",
+     "summary": "1 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2025-01-07",
      "n": 2
@@ -917,8 +917,8 @@
     {
      "id": "2024-12-10",
      "date": "2024-12-10",
-     "title": "Dec 10, 2024: the county legislature took up 14 resolutions",
-     "summary": "13 adopted, 1 rejected; 2 with votes against.",
+     "title": "Dec 10, 2024: county legislature results for 14 resolutions",
+     "summary": "13 adopted, 1 rejected. 2 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-12-10",
      "n": 14
@@ -926,8 +926,8 @@
     {
      "id": "2024-12-03",
      "date": "2024-12-03",
-     "title": "Dec 3, 2024: the county legislature took up 59 resolutions",
-     "summary": "59 adopted; no votes against.",
+     "title": "Dec 3, 2024: county legislature results for 59 resolutions",
+     "summary": "59 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-12-03",
      "n": 59
@@ -935,8 +935,8 @@
     {
      "id": "2024-11-12",
      "date": "2024-11-12",
-     "title": "Nov 12, 2024: the county legislature took up 61 resolutions",
-     "summary": "61 adopted; no votes against.",
+     "title": "Nov 12, 2024: county legislature results for 61 resolutions",
+     "summary": "61 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-11-12",
      "n": 61
@@ -944,8 +944,8 @@
     {
      "id": "2024-10-15",
      "date": "2024-10-15",
-     "title": "Oct 15, 2024: the county legislature took up 80 resolutions",
-     "summary": "80 adopted; 1 with votes against.",
+     "title": "Oct 15, 2024: county legislature results for 80 resolutions",
+     "summary": "80 adopted. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-10-15",
      "n": 80
@@ -953,8 +953,8 @@
     {
      "id": "2024-09-17",
      "date": "2024-09-17",
-     "title": "Sept 17, 2024: the county legislature took up 60 resolutions",
-     "summary": "59 adopted, 1 with no vote recorded; no votes against.",
+     "title": "Sept 17, 2024: partial county legislature results for 60 resolutions",
+     "summary": "59 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-09-17",
      "n": 60
@@ -962,8 +962,8 @@
     {
      "id": "2024-08-06",
      "date": "2024-08-06",
-     "title": "Aug 6, 2024: the county legislature took up 41 resolutions",
-     "summary": "39 adopted, 2 with no vote recorded; no votes against.",
+     "title": "Aug 6, 2024: partial county legislature results for 41 resolutions",
+     "summary": "39 adopted, 2 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-08-06",
      "n": 41
@@ -971,8 +971,8 @@
     {
      "id": "2024-07-15",
      "date": "2024-07-15",
-     "title": "July 15, 2024: the county legislature took up 2 resolutions",
-     "summary": "2 adopted; no votes against.",
+     "title": "July 15, 2024: county legislature results for 2 resolutions",
+     "summary": "2 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-07-15",
      "n": 2
@@ -980,8 +980,8 @@
     {
      "id": "2024-06-18",
      "date": "2024-06-18",
-     "title": "June 18, 2024: the county legislature took up 67 resolutions",
-     "summary": "67 adopted; 1 with votes against.",
+     "title": "June 18, 2024: county legislature results for 67 resolutions",
+     "summary": "67 adopted. 1 had votes against.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-06-18",
      "n": 67
@@ -989,8 +989,8 @@
     {
      "id": "2024-05-14",
      "date": "2024-05-14",
-     "title": "May 14, 2024: the county legislature took up 61 resolutions",
-     "summary": "60 adopted, 1 with no vote recorded; no votes against.",
+     "title": "May 14, 2024: partial county legislature results for 61 resolutions",
+     "summary": "60 adopted, 1 with an unverified outcome. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-05-14",
      "n": 61
@@ -998,8 +998,8 @@
     {
      "id": "2024-04-23",
      "date": "2024-04-23",
-     "title": "Apr 23, 2024: the county legislature took up 62 resolutions",
-     "summary": "62 adopted; no votes against.",
+     "title": "Apr 23, 2024: county legislature results for 62 resolutions",
+     "summary": "62 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-04-23",
      "n": 62
@@ -1007,14 +1007,14 @@
     {
      "id": "2024-03-19",
      "date": "2024-03-19",
-     "title": "Mar 19, 2024: the county legislature took up 71 resolutions",
-     "summary": "71 adopted; no votes against.",
+     "title": "Mar 19, 2024: county legislature results for 71 resolutions",
+     "summary": "71 adopted. No opposing votes among the verified results.",
      "kind": "meeting",
      "url": "decisions.html#m-2024-03-19",
      "n": 71
     }
    ],
-   "grammar": "Through Dec 8, 2026 \u00b7 built Dec 7, 2026"
+   "grammar": "Through Dec 8, 2026 \u00b7 built Dec 12, 2026"
   },
   "osc": {
    "id": "osc",
@@ -1112,7 +1112,7 @@
      "url": "county.html#y=2013"
     }
    ],
-   "grammar": "Through 2024 \u00b7 built Dec 7, 2026"
+   "grammar": "Through 2024 \u00b7 built Dec 12, 2026"
   }
  }
 }
